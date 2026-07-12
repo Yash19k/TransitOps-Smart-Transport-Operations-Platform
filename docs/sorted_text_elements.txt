@@ -1,0 +1,4615 @@
+=== Element 0 (x=-1565.0, y=-998.7) ===
+0. Authentication (RBAC)
+
+=== Element 1 (x=-85.0, y=-998.7) ===
+1. Dashboard
+
+=== Element 2 (x=1395.0, y=-998.7) ===
+2. Vehicle Registry
+
+=== Element 3 (x=1055.0, y=-946.7) ===
+Raven K.
+
+=== Element 4 (x=2535.0, y=-946.7) ===
+Raven K.
+
+=== Element 5 (x=1163.0, y=-945.7) ===
+Dispatcher
+
+=== Element 6 (x=2643.0, y=-945.7) ===
+Dispatcher
+
+=== Element 7 (x=137.0, y=-944.7) ===
+Search...
+
+=== Element 8 (x=1617.0, y=-944.7) ===
+Search...
+
+=== Element 9 (x=1223.0, y=-943.7) ===
+RK
+
+=== Element 10 (x=2703.0, y=-943.7) ===
+RK
+
+=== Element 11 (x=-67.0, y=-940.7) ===
+TransitOps
+
+=== Element 12 (x=1413.0, y=-940.7) ===
+TransitOps
+
+=== Element 13 (x=125.0, y=-888.7) ===
+FILTERS
+
+=== Element 14 (x=-63.0, y=-884.7) ===
+Dashboard
+
+=== Element 15 (x=1417.0, y=-884.7) ===
+Dashboard
+
+=== Element 16 (x=1615.0, y=-881.7) ===
+Type: All
+
+=== Element 17 (x=1745.0, y=-881.7) ===
+▾
+
+=== Element 18 (x=1791.0, y=-881.7) ===
+Status: All
+
+=== Element 19 (x=1921.0, y=-881.7) ===
+▾
+
+=== Element 20 (x=1967.0, y=-881.7) ===
+Search reg. no...
+
+=== Element 21 (x=2623.4, y=-878.7) ===
++ Add Vehicle
+
+=== Element 22 (x=135.0, y=-867.7) ===
+Vehicle Type: All
+
+=== Element 23 (x=285.0, y=-867.7) ===
+▾
+
+=== Element 24 (x=331.0, y=-867.7) ===
+Status: All
+
+=== Element 25 (x=461.0, y=-867.7) ===
+▾
+
+=== Element 26 (x=507.0, y=-867.7) ===
+Region: All
+
+=== Element 27 (x=637.0, y=-867.7) ===
+▾
+
+=== Element 28 (x=-790.0, y=-854.7) ===
+Sign in to your account
+
+=== Element 29 (x=-63.0, y=-840.7) ===
+Fleet
+
+=== Element 30 (x=1417.0, y=-840.7) ===
+Fleet
+
+=== Element 31 (x=-1505.0, y=-834.7) ===
+TransitOps
+
+=== Element 32 (x=1613.0, y=-832.7) ===
+REG. NO. (UNIQUE)
+
+=== Element 33 (x=1816.0, y=-832.7) ===
+NAME/MODEL
+
+=== Element 34 (x=1996.0, y=-832.7) ===
+TYPE
+
+=== Element 35 (x=2120.0, y=-832.7) ===
+CAPACITY
+
+=== Element 36 (x=2255.0, y=-832.7) ===
+ODOMETER
+
+=== Element 37 (x=2401.0, y=-832.7) ===
+ACQ. COST
+
+=== Element 38 (x=2559.0, y=-832.7) ===
+STATUS
+
+=== Element 39 (x=-790.0, y=-822.7) ===
+Enter your credentials to continue
+
+=== Element 40 (x=467.8, y=-814.7) ===
+VEHICLES IN
+MAINTENANCE
+
+=== Element 41 (x=141.0, y=-812.7) ===
+ACTIVE VEHICLES
+
+=== Element 42 (x=304.4, y=-812.7) ===
+AVAILABLE VEHICLES
+
+=== Element 43 (x=631.3, y=-812.7) ===
+ACTIVE TRIPS
+
+=== Element 44 (x=794.7, y=-812.7) ===
+PENDING TRIPS
+
+=== Element 45 (x=958.1, y=-812.7) ===
+DRIVERS ON DUTY
+
+=== Element 46 (x=1121.5, y=-812.7) ===
+FLEET UTILIZATION
+
+=== Element 47 (x=-1505.0, y=-799.7) ===
+Smart Transport Operations Platform
+
+=== Element 48 (x=1613.0, y=-798.7) ===
+GJ01AB4521
+
+=== Element 49 (x=1816.0, y=-798.7) ===
+VAN-05
+
+=== Element 50 (x=1996.0, y=-798.7) ===
+Van
+
+=== Element 51 (x=2120.0, y=-798.7) ===
+500 kg
+
+=== Element 52 (x=2255.0, y=-798.7) ===
+74,000
+
+=== Element 53 (x=2401.0, y=-798.7) ===
+6,20,000
+
+=== Element 54 (x=2569.0, y=-797.7) ===
+Available
+
+=== Element 55 (x=-63.0, y=-796.7) ===
+Drivers
+
+=== Element 56 (x=1417.0, y=-796.7) ===
+Drivers
+
+=== Element 57 (x=141.0, y=-790.7) ===
+53
+
+=== Element 58 (x=304.4, y=-790.7) ===
+42
+
+=== Element 59 (x=467.8, y=-790.7) ===
+05
+
+=== Element 60 (x=631.3, y=-790.7) ===
+18
+
+=== Element 61 (x=794.7, y=-790.7) ===
+09
+
+=== Element 62 (x=958.1, y=-790.7) ===
+26
+
+=== Element 63 (x=1121.5, y=-790.7) ===
+81%
+
+=== Element 64 (x=-790.0, y=-784.7) ===
+EMAIL
+
+=== Element 65 (x=-354.0, y=-770.7) ===
+Error state
+
+=== Element 66 (x=1613.0, y=-764.7) ===
+GJ01AB9981
+
+=== Element 67 (x=1816.0, y=-764.7) ===
+TRUCK-11
+
+=== Element 68 (x=1996.0, y=-764.7) ===
+Truck
+
+=== Element 69 (x=2120.0, y=-764.7) ===
+5 Ton
+
+=== Element 70 (x=2255.0, y=-764.7) ===
+182,000
+
+=== Element 71 (x=2401.0, y=-764.7) ===
+24,50,000
+
+=== Element 72 (x=2569.0, y=-763.7) ===
+On Trip
+
+=== Element 73 (x=-780.0, y=-760.7) ===
+Raven.k@transitops.in
+
+=== Element 74 (x=-63.0, y=-752.7) ===
+Trips
+
+=== Element 75 (x=1417.0, y=-752.7) ===
+Trips
+
+=== Element 76 (x=-354.0, y=-750.7) ===
+❌ Invalid credentials.
+
+=== Element 77 (x=-354.0, y=-732.7) ===
+Account locked after 5
+
+=== Element 78 (x=1613.0, y=-730.7) ===
+GJ01AB1120
+
+=== Element 79 (x=1816.0, y=-730.7) ===
+MINI-03
+
+=== Element 80 (x=1996.0, y=-730.7) ===
+Mini
+
+=== Element 81 (x=2120.0, y=-730.7) ===
+1 Ton
+
+=== Element 82 (x=2255.0, y=-730.7) ===
+66,000
+
+=== Element 83 (x=2401.0, y=-730.7) ===
+4,10,000
+
+=== Element 84 (x=2569.0, y=-729.7) ===
+In Shop
+
+=== Element 85 (x=-790.0, y=-726.7) ===
+PASSWORD
+
+=== Element 86 (x=-354.0, y=-716.7) ===
+failed attempts.
+
+=== Element 87 (x=125.0, y=-714.7) ===
+RECENT TRIPS
+
+=== Element 88 (x=849.6, y=-714.7) ===
+VEHICLE STATUS
+
+=== Element 89 (x=-689.5, y=-711.8) ===
+0. Authentication (RBAC)
+
+=== Element 90 (x=790.5, y=-711.8) ===
+1. Dashboard
+
+=== Element 91 (x=2270.5, y=-711.8) ===
+2. Vehicle Registry
+
+=== Element 92 (x=-63.0, y=-708.7) ===
+Maintenance
+
+=== Element 93 (x=1417.0, y=-708.7) ===
+Maintenance
+
+=== Element 94 (x=-780.0, y=-702.7) ===
+••••••••
+
+=== Element 95 (x=1613.0, y=-696.7) ===
+GJ01AB0087
+
+=== Element 96 (x=1816.0, y=-696.7) ===
+VAN-09
+
+=== Element 97 (x=1996.0, y=-696.7) ===
+Van
+
+=== Element 98 (x=2120.0, y=-696.7) ===
+750 kg
+
+=== Element 99 (x=2255.0, y=-696.7) ===
+241,900
+
+=== Element 100 (x=2401.0, y=-696.7) ===
+5,90,000
+
+=== Element 101 (x=2569.0, y=-695.7) ===
+Retired
+
+=== Element 102 (x=133.0, y=-684.7) ===
+TRIP
+
+=== Element 103 (x=231.0, y=-684.7) ===
+VEHICLE
+
+=== Element 104 (x=357.0, y=-684.7) ===
+DRIVER
+
+=== Element 105 (x=483.0, y=-684.7) ===
+STATUS
+
+=== Element 106 (x=707.0, y=-684.7) ===
+ETA
+
+=== Element 107 (x=849.6, y=-684.7) ===
+Available
+
+=== Element 108 (x=-790.0, y=-668.7) ===
+ROLE (RBAC)
+
+=== Element 109 (x=-63.0, y=-664.7) ===
+Fuel & Expenses
+
+=== Element 110 (x=1417.0, y=-664.7) ===
+Fuel & Expenses
+
+=== Element 111 (x=1930.5, y=-659.8) ===
+Raven K.
+
+=== Element 112 (x=3410.5, y=-659.8) ===
+Raven K.
+
+=== Element 113 (x=2038.5, y=-658.8) ===
+Dispatcher
+
+=== Element 114 (x=3518.5, y=-658.8) ===
+Dispatcher
+
+=== Element 115 (x=1605.0, y=-658.7) ===
+Rule: Registration No. must be unique · Retired/In Shop vehicles are hidden from Trip Dispatcher
+
+=== Element 116 (x=1012.5, y=-657.8) ===
+Search...
+
+=== Element 117 (x=2492.5, y=-657.8) ===
+Search...
+
+=== Element 118 (x=2098.5, y=-656.8) ===
+RK
+
+=== Element 119 (x=3578.5, y=-656.8) ===
+RK
+
+=== Element 120 (x=849.6, y=-654.7) ===
+On Trip
+
+=== Element 121 (x=808.5, y=-653.8) ===
+TransitOps
+
+=== Element 122 (x=2288.5, y=-653.8) ===
+TransitOps
+
+=== Element 123 (x=133.0, y=-650.7) ===
+TR001
+
+=== Element 124 (x=231.0, y=-650.7) ===
+VAN-05
+
+=== Element 125 (x=357.0, y=-650.7) ===
+Alex
+
+=== Element 126 (x=707.0, y=-650.7) ===
+45 min
+
+=== Element 127 (x=493.0, y=-649.7) ===
+On Trip
+
+=== Element 128 (x=-780.0, y=-645.7) ===
+Dispatcher
+
+=== Element 129 (x=-430.0, y=-645.7) ===
+▾
+
+=== Element 130 (x=-1505.0, y=-644.7) ===
+One login, four roles:
+
+=== Element 131 (x=849.6, y=-624.7) ===
+In Shop
+
+=== Element 132 (x=-63.0, y=-620.7) ===
+Analytics
+
+=== Element 133 (x=1417.0, y=-620.7) ===
+Analytics
+
+=== Element 134 (x=-1487.0, y=-616.7) ===
+Fleet Manager
+
+=== Element 135 (x=133.0, y=-616.7) ===
+TR002
+
+=== Element 136 (x=231.0, y=-616.7) ===
+TRK-12
+
+=== Element 137 (x=357.0, y=-616.7) ===
+John
+
+=== Element 138 (x=707.0, y=-616.7) ===
+—
+
+=== Element 139 (x=493.0, y=-615.7) ===
+Completed
+
+=== Element 140 (x=-520.0, y=-607.7) ===
+Forgot password?
+
+=== Element 141 (x=-766.0, y=-605.7) ===
+Remember me
+
+=== Element 142 (x=1000.5, y=-601.8) ===
+FILTERS
+
+=== Element 143 (x=812.5, y=-597.8) ===
+Dashboard
+
+=== Element 144 (x=2292.5, y=-597.8) ===
+Dashboard
+
+=== Element 145 (x=2490.5, y=-594.8) ===
+Type: All
+
+=== Element 146 (x=2620.5, y=-594.8) ===
+▾
+
+=== Element 147 (x=2666.5, y=-594.8) ===
+Status: All
+
+=== Element 148 (x=2796.5, y=-594.8) ===
+▾
+
+=== Element 149 (x=2842.5, y=-594.8) ===
+Search reg. no...
+
+=== Element 150 (x=849.6, y=-594.7) ===
+Retired
+
+=== Element 151 (x=3498.9, y=-591.8) ===
++ Add Vehicle
+
+=== Element 152 (x=-1487.0, y=-588.7) ===
+Dispatcher
+
+=== Element 153 (x=133.0, y=-582.7) ===
+TR003
+
+=== Element 154 (x=231.0, y=-582.7) ===
+MINI-08
+
+=== Element 155 (x=357.0, y=-582.7) ===
+Priya
+
+=== Element 156 (x=707.0, y=-582.7) ===
+1h 10m
+
+=== Element 157 (x=493.0, y=-581.7) ===
+Dispatched
+
+=== Element 158 (x=1010.5, y=-580.8) ===
+Vehicle Type: All
+
+=== Element 159 (x=1160.5, y=-580.8) ===
+▾
+
+=== Element 160 (x=1206.5, y=-580.8) ===
+Status: All
+
+=== Element 161 (x=1336.5, y=-580.8) ===
+▾
+
+=== Element 162 (x=1382.5, y=-580.8) ===
+Region: All
+
+=== Element 163 (x=1512.5, y=-580.8) ===
+▾
+
+=== Element 164 (x=-63.0, y=-576.7) ===
+Settings
+
+=== Element 165 (x=1417.0, y=-576.7) ===
+Settings
+
+=== Element 166 (x=85.5, y=-567.8) ===
+Sign in to your account
+
+=== Element 167 (x=-1487.0, y=-560.7) ===
+Safety Officer
+
+=== Element 168 (x=-622.4, y=-560.7) ===
+Sign In
+
+=== Element 169 (x=812.5, y=-553.8) ===
+Fleet
+
+=== Element 170 (x=2292.5, y=-553.8) ===
+Fleet
+
+=== Element 171 (x=133.0, y=-548.7) ===
+TR006
+
+=== Element 172 (x=231.0, y=-548.7) ===
+—
+
+=== Element 173 (x=357.0, y=-548.7) ===
+—
+
+=== Element 174 (x=707.0, y=-548.7) ===
+Awaiting vehicle
+
+=== Element 175 (x=-629.5, y=-547.8) ===
+TransitOps
+
+=== Element 176 (x=493.0, y=-547.7) ===
+Draft
+
+=== Element 177 (x=2488.5, y=-545.8) ===
+REG. NO. (UNIQUE)
+
+=== Element 178 (x=2691.5, y=-545.8) ===
+NAME/MODEL
+
+=== Element 179 (x=2871.5, y=-545.8) ===
+TYPE
+
+=== Element 180 (x=2995.5, y=-545.8) ===
+CAPACITY
+
+=== Element 181 (x=3130.5, y=-545.8) ===
+ODOMETER
+
+=== Element 182 (x=3276.5, y=-545.8) ===
+ACQ. COST
+
+=== Element 183 (x=3434.5, y=-545.8) ===
+STATUS
+
+=== Element 184 (x=85.5, y=-535.8) ===
+Enter your credentials to continue
+
+=== Element 185 (x=-1487.0, y=-532.7) ===
+Financial Analyst
+
+=== Element 186 (x=1016.5, y=-525.8) ===
+ACTIVE VEHICLES
+
+=== Element 187 (x=1179.9, y=-525.8) ===
+AVAILABLE VEHICLES
+
+=== Element 188 (x=1343.3, y=-525.8) ===
+VEHICLES IN
+MAINTENANCE
+
+=== Element 189 (x=1506.8, y=-525.8) ===
+ACTIVE TRIPS
+
+=== Element 190 (x=1670.2, y=-525.8) ===
+PENDING TRIPS
+
+=== Element 191 (x=1833.6, y=-525.8) ===
+DRIVERS ON DUTY
+
+=== Element 192 (x=1997.0, y=-525.8) ===
+FLEET UTILIZATION
+
+=== Element 193 (x=-629.5, y=-512.8) ===
+Smart Transport Operations Platform
+
+=== Element 194 (x=2488.5, y=-511.8) ===
+GJ01AB4521
+
+=== Element 195 (x=2691.5, y=-511.8) ===
+VAN-05
+
+=== Element 196 (x=2871.5, y=-511.8) ===
+Van
+
+=== Element 197 (x=2995.5, y=-511.8) ===
+500 kg
+
+=== Element 198 (x=3130.5, y=-511.8) ===
+74,000
+
+=== Element 199 (x=3276.5, y=-511.8) ===
+6,20,000
+
+=== Element 200 (x=3444.5, y=-510.8) ===
+Available
+
+=== Element 201 (x=812.5, y=-509.8) ===
+Drivers
+
+=== Element 202 (x=2292.5, y=-509.8) ===
+Drivers
+
+=== Element 203 (x=1016.5, y=-503.8) ===
+53
+
+=== Element 204 (x=1179.9, y=-503.8) ===
+42
+
+=== Element 205 (x=1343.3, y=-503.8) ===
+05
+
+=== Element 206 (x=1506.8, y=-503.8) ===
+18
+
+=== Element 207 (x=1670.2, y=-503.8) ===
+09
+
+=== Element 208 (x=1833.6, y=-503.8) ===
+26
+
+=== Element 209 (x=1997.0, y=-503.8) ===
+81%
+
+=== Element 210 (x=-790.0, y=-498.7) ===
+Access is scoped by role after login:
+
+=== Element 211 (x=85.5, y=-497.8) ===
+EMAIL
+
+=== Element 212 (x=521.5, y=-483.8) ===
+Error state
+
+=== Element 213 (x=-790.0, y=-478.7) ===
+• Fleet Manager → Fleet, Maintenance
+
+=== Element 214 (x=2488.5, y=-477.8) ===
+GJ01AB9981
+
+=== Element 215 (x=2691.5, y=-477.8) ===
+TRUCK-11
+
+=== Element 216 (x=2871.5, y=-477.8) ===
+Truck
+
+=== Element 217 (x=2995.5, y=-477.8) ===
+5 Ton
+
+=== Element 218 (x=3130.5, y=-477.8) ===
+182,000
+
+=== Element 219 (x=3276.5, y=-477.8) ===
+24,50,000
+
+=== Element 220 (x=3444.5, y=-476.8) ===
+On Trip
+
+=== Element 221 (x=95.5, y=-473.8) ===
+raven.k@transitops.in
+
+=== Element 222 (x=812.5, y=-465.8) ===
+Trips
+
+=== Element 223 (x=2292.5, y=-465.8) ===
+Trips
+
+=== Element 224 (x=521.5, y=-463.8) ===
+❌ Invalid credentials.
+
+=== Element 225 (x=-790.0, y=-460.7) ===
+• Dispatcher → Dashboard, Trips
+
+=== Element 226 (x=521.5, y=-445.8) ===
+Account locked after 5
+
+=== Element 227 (x=2488.5, y=-443.8) ===
+GJ01AB1120
+
+=== Element 228 (x=2691.5, y=-443.8) ===
+MINI-03
+
+=== Element 229 (x=2871.5, y=-443.8) ===
+Mini
+
+=== Element 230 (x=2995.5, y=-443.8) ===
+1 Ton
+
+=== Element 231 (x=3130.5, y=-443.8) ===
+66,000
+
+=== Element 232 (x=3276.5, y=-443.8) ===
+4,10,000
+
+=== Element 233 (x=3444.5, y=-442.8) ===
+In Shop
+
+=== Element 234 (x=-790.0, y=-442.7) ===
+• Safety Officer → Drivers, Compliance
+
+=== Element 235 (x=85.5, y=-439.8) ===
+PASSWORD
+
+=== Element 236 (x=521.5, y=-429.8) ===
+failed attempts.
+
+=== Element 237 (x=1000.5, y=-427.8) ===
+RECENT TRIPS
+
+=== Element 238 (x=1725.1, y=-427.8) ===
+VEHICLE STATUS
+
+=== Element 239 (x=-790.0, y=-424.7) ===
+• Financial Analyst → Fuel & Expenses, Analytics
+
+=== Element 240 (x=812.5, y=-421.8) ===
+Maintenance
+
+=== Element 241 (x=2292.5, y=-421.8) ===
+Maintenance
+
+=== Element 242 (x=95.5, y=-415.8) ===
+••••••••
+
+=== Element 243 (x=2488.5, y=-409.8) ===
+GJ01AB0087
+
+=== Element 244 (x=2691.5, y=-409.8) ===
+VAN-09
+
+=== Element 245 (x=2871.5, y=-409.8) ===
+Van
+
+=== Element 246 (x=2995.5, y=-409.8) ===
+750 kg
+
+=== Element 247 (x=3130.5, y=-409.8) ===
+241,900
+
+=== Element 248 (x=3276.5, y=-409.8) ===
+5,90,000
+
+=== Element 249 (x=3444.5, y=-408.8) ===
+Retired
+
+=== Element 250 (x=1008.5, y=-397.8) ===
+TRIP
+
+=== Element 251 (x=1106.5, y=-397.8) ===
+VEHICLE
+
+=== Element 252 (x=1232.5, y=-397.8) ===
+DRIVER
+
+=== Element 253 (x=1358.5, y=-397.8) ===
+STATUS
+
+=== Element 254 (x=1582.5, y=-397.8) ===
+ETA
+
+=== Element 255 (x=1725.1, y=-397.8) ===
+Available
+
+=== Element 256 (x=85.5, y=-381.8) ===
+ROLE (RBAC)
+
+=== Element 257 (x=812.5, y=-377.8) ===
+Fuel & Expenses
+
+=== Element 258 (x=2292.5, y=-377.8) ===
+Fuel & Expenses
+
+=== Element 259 (x=2480.5, y=-371.8) ===
+Rule: Registration No. must be unique · Retired/In Shop vehicles are hidden from Trip Dispatcher
+
+=== Element 260 (x=1725.1, y=-367.8) ===
+On Trip
+
+=== Element 261 (x=1008.5, y=-363.8) ===
+TR001
+
+=== Element 262 (x=1106.5, y=-363.8) ===
+VAN-05
+
+=== Element 263 (x=1232.5, y=-363.8) ===
+Alex
+
+=== Element 264 (x=1582.5, y=-363.8) ===
+45 min
+
+=== Element 265 (x=1368.5, y=-362.8) ===
+On Trip
+
+=== Element 266 (x=95.5, y=-358.8) ===
+Dispatcher
+
+=== Element 267 (x=445.5, y=-358.8) ===
+▾
+
+=== Element 268 (x=-629.5, y=-357.8) ===
+One login, four roles:
+
+=== Element 269 (x=1725.1, y=-337.8) ===
+In Shop
+
+=== Element 270 (x=812.5, y=-333.8) ===
+Analytics
+
+=== Element 271 (x=2292.5, y=-333.8) ===
+Analytics
+
+=== Element 272 (x=-611.5, y=-329.8) ===
+Fleet Manager
+
+=== Element 273 (x=1008.5, y=-329.8) ===
+TR002
+
+=== Element 274 (x=1106.5, y=-329.8) ===
+TRK-12
+
+=== Element 275 (x=1232.5, y=-329.8) ===
+John
+
+=== Element 276 (x=1582.5, y=-329.8) ===
+—
+
+=== Element 277 (x=1368.5, y=-328.8) ===
+Completed
+
+=== Element 278 (x=355.5, y=-320.8) ===
+Forgot password?
+
+=== Element 279 (x=109.5, y=-318.8) ===
+Remember me
+
+=== Element 280 (x=1725.1, y=-307.8) ===
+Retired
+
+=== Element 281 (x=-611.5, y=-301.8) ===
+Dispatcher
+
+=== Element 282 (x=1008.5, y=-295.8) ===
+TR003
+
+=== Element 283 (x=1106.5, y=-295.8) ===
+MINI-08
+
+=== Element 284 (x=1232.5, y=-295.8) ===
+Priya
+
+=== Element 285 (x=1582.5, y=-295.8) ===
+1h 10m
+
+=== Element 286 (x=1368.5, y=-294.8) ===
+Dispatched
+
+=== Element 287 (x=812.5, y=-289.8) ===
+Settings
+
+=== Element 288 (x=2292.5, y=-289.8) ===
+Settings
+
+=== Element 289 (x=-611.5, y=-273.8) ===
+Safety Officer
+
+=== Element 290 (x=253.1, y=-273.8) ===
+Sign In
+
+=== Element 291 (x=1008.5, y=-261.8) ===
+TR006
+
+=== Element 292 (x=1106.5, y=-261.8) ===
+—
+
+=== Element 293 (x=1232.5, y=-261.8) ===
+—
+
+=== Element 294 (x=1582.5, y=-261.8) ===
+Awaiting vehicle
+
+=== Element 295 (x=1368.5, y=-260.8) ===
+Draft
+
+=== Element 296 (x=-611.5, y=-245.8) ===
+Financial Analyst
+
+=== Element 297 (x=85.5, y=-211.8) ===
+Access is scoped by role after login:
+
+=== Element 298 (x=85.5, y=-191.8) ===
+• Fleet Manager → Fleet, Maintenance
+
+=== Element 299 (x=85.5, y=-173.8) ===
+• Dispatcher → Dashboard, Trips
+
+=== Element 300 (x=85.5, y=-155.8) ===
+• Safety Officer → Drivers, Compliance
+
+=== Element 301 (x=85.5, y=-137.8) ===
+• Financial Analyst → Fuel & Expenses, Analytics
+
+=== Element 302 (x=-1505.0, y=-134.7) ===
+TRANSITOPS © 2026 · RBAC ENABLED
+
+=== Element 303 (x=3154.0, y=20.0) ===
+🔍 Search
+
+=== Element 304 (x=-1565.0, y=81.3) ===
+3. Drivers & Safety Profiles
+
+=== Element 305 (x=-85.0, y=81.3) ===
+4. Trip Dispatcher
+
+=== Element 306 (x=1395.0, y=81.3) ===
+5. Maintenance
+
+=== Element 307 (x=-425.0, y=133.3) ===
+Raven K.
+
+=== Element 308 (x=1055.0, y=133.3) ===
+Raven K.
+
+=== Element 309 (x=2535.0, y=133.3) ===
+Raven K.
+
+=== Element 310 (x=-317.0, y=134.3) ===
+Dispatcher
+
+=== Element 311 (x=1163.0, y=134.3) ===
+Dispatcher
+
+=== Element 312 (x=2643.0, y=134.3) ===
+Dispatcher
+
+=== Element 313 (x=-1343.0, y=135.3) ===
+Search...
+
+=== Element 314 (x=137.0, y=135.3) ===
+Search...
+
+=== Element 315 (x=1617.0, y=135.3) ===
+Search...
+
+=== Element 316 (x=-257.0, y=136.3) ===
+RK
+
+=== Element 317 (x=1223.0, y=136.3) ===
+RK
+
+=== Element 318 (x=2703.0, y=136.3) ===
+RK
+
+=== Element 319 (x=-1547.0, y=139.3) ===
+TransitOps
+
+=== Element 320 (x=-67.0, y=139.3) ===
+TransitOps
+
+=== Element 321 (x=1413.0, y=139.3) ===
+TransitOps
+
+=== Element 322 (x=-629.5, y=152.2) ===
+TRANSITOPS © 2026 
+
+=== Element 323 (x=2946.0, y=184.0) ===
+Environmental Goals
+
+=== Element 324 (x=125.0, y=191.3) ===
+TRIP LIFECYCLE
+
+=== Element 325 (x=545.0, y=191.3) ===
+LIVE BOARD
+
+=== Element 326 (x=1605.0, y=191.3) ===
+LOG SERVICE RECORD
+
+=== Element 327 (x=2025.0, y=191.3) ===
+SERVICE LOG
+
+=== Element 328 (x=-1543.0, y=195.3) ===
+Dashboard
+
+=== Element 329 (x=-63.0, y=195.3) ===
+Dashboard
+
+=== Element 330 (x=1417.0, y=195.3) ===
+Dashboard
+
+=== Element 331 (x=-333.4, y=201.3) ===
++ Add Driver
+
+=== Element 332 (x=2946.0, y=214.0) ===
+• Target vs current CO₂ per dept
+• Progress bars
+• Deadline & status flags
+• Compares against Carbon Transactions
+
+=== Element 333 (x=1605.0, y=215.3) ===
+VEHICLE
+
+=== Element 334 (x=2033.0, y=221.3) ===
+VEHICLE
+
+=== Element 335 (x=2230.0, y=221.3) ===
+SERVICE
+
+=== Element 336 (x=2455.0, y=221.3) ===
+COST
+
+=== Element 337 (x=2596.0, y=221.3) ===
+STATUS
+
+=== Element 338 (x=559.0, y=225.3) ===
+TR001
+
+=== Element 339 (x=1071.0, y=225.3) ===
+VAN-05 / ALEX
+
+=== Element 340 (x=-1543.0, y=239.3) ===
+Fleet
+
+=== Element 341 (x=-63.0, y=239.3) ===
+Fleet
+
+=== Element 342 (x=161.0, y=239.3) ===
+Draft
+
+=== Element 343 (x=249.5, y=239.3) ===
+Dispatched
+
+=== Element 344 (x=357.8, y=239.3) ===
+Completed
+
+=== Element 345 (x=462.8, y=239.3) ===
+Cancelled
+
+=== Element 346 (x=1417.0, y=239.3) ===
+Fleet
+
+=== Element 347 (x=1615.0, y=239.3) ===
+VAN-05
+
+=== Element 348 (x=-1347.0, y=247.3) ===
+DRIVER
+
+=== Element 349 (x=-1212.0, y=247.3) ===
+LICENSE NO.
+
+=== Element 350 (x=-1066.0, y=247.3) ===
+CATEGORY
+
+=== Element 351 (x=-953.0, y=247.3) ===
+EXPIRY
+
+=== Element 352 (x=-784.0, y=247.3) ===
+CONTACT
+
+=== Element 353 (x=-638.0, y=247.3) ===
+TRIP COMPL.
+
+=== Element 354 (x=-503.0, y=247.3) ===
+SAFETY
+
+=== Element 355 (x=-379.0, y=247.3) ===
+STATUS
+
+=== Element 356 (x=559.0, y=249.3) ===
+Gandhinagar Depot -> Ahmedabad Hub
+
+=== Element 357 (x=2033.0, y=255.3) ===
+VAN-05
+
+=== Element 358 (x=2230.0, y=255.3) ===
+Oil Change
+
+=== Element 359 (x=2455.0, y=255.3) ===
+2,500
+
+=== Element 360 (x=2606.0, y=256.3) ===
+In Shop
+
+=== Element 361 (x=125.0, y=271.3) ===
+CREATE TRIP
+
+=== Element 362 (x=1605.0, y=273.3) ===
+SERVICE TYPE
+
+=== Element 363 (x=1091.0, y=277.3) ===
+45 min
+
+=== Element 364 (x=569.0, y=278.3) ===
+Dispatched
+
+=== Element 365 (x=-1347.0, y=281.3) ===
+Alex
+
+=== Element 366 (x=-1212.0, y=281.3) ===
+DL-88213
+
+=== Element 367 (x=-1066.0, y=281.3) ===
+LMV
+
+=== Element 368 (x=-953.0, y=281.3) ===
+12/2028
+
+=== Element 369 (x=-784.0, y=281.3) ===
+98765xxxxx
+
+=== Element 370 (x=-638.0, y=281.3) ===
+96%
+
+=== Element 371 (x=-493.0, y=282.3) ===
+Available
+
+=== Element 372 (x=-369.0, y=282.3) ===
+Available
+
+=== Element 373 (x=-1543.0, y=283.3) ===
+Drivers
+
+=== Element 374 (x=-63.0, y=283.3) ===
+Drivers
+
+=== Element 375 (x=1417.0, y=283.3) ===
+Drivers
+
+=== Element 376 (x=2033.0, y=289.3) ===
+TRUCK-11
+
+=== Element 377 (x=2230.0, y=289.3) ===
+Engine Repair
+
+=== Element 378 (x=2455.0, y=289.3) ===
+18,000
+
+=== Element 379 (x=2606.0, y=290.3) ===
+Completed
+
+=== Element 380 (x=125.0, y=295.3) ===
+SOURCE
+
+=== Element 381 (x=1615.0, y=297.3) ===
+Oil Change
+
+=== Element 382 (x=-1347.0, y=315.3) ===
+John
+
+=== Element 383 (x=-1212.0, y=315.3) ===
+DL-44120
+
+=== Element 384 (x=-1066.0, y=315.3) ===
+HMV
+
+=== Element 385 (x=-953.0, y=315.3) ===
+03/2025 EXPIRED
+
+=== Element 386 (x=-784.0, y=315.3) ===
+98220xxxxx
+
+=== Element 387 (x=-638.0, y=315.3) ===
+81%
+
+=== Element 388 (x=-493.0, y=316.3) ===
+Suspended
+
+=== Element 389 (x=-369.0, y=316.3) ===
+Suspended
+
+=== Element 390 (x=842.5, y=318.4) ===
+EcoSphere — ESG Platform Wireframes
+
+=== Element 391 (x=135.0, y=319.3) ===
+Gandhinagar Depot
+
+=== Element 392 (x=2033.0, y=323.3) ===
+MINI-03
+
+=== Element 393 (x=2230.0, y=323.3) ===
+Tyre Replace
+
+=== Element 394 (x=2455.0, y=323.3) ===
+6,200
+
+=== Element 395 (x=2606.0, y=324.3) ===
+In Shop
+
+=== Element 396 (x=-1543.0, y=327.3) ===
+Trips
+
+=== Element 397 (x=-63.0, y=327.3) ===
+Trips
+
+=== Element 398 (x=1417.0, y=327.3) ===
+Trips
+
+=== Element 399 (x=2824.6, y=330.4) ===
+Goal Progress
+63%
+Target 900t by Mar
+
+=== Element 400 (x=3199.4, y=330.4) ===
+Active Challenges
+12
+340 participating
+
+=== Element 401 (x=3574.2, y=330.4) ===
+Compliance Alerts
+3
+1 high-risk, due 4d
+
+=== Element 402 (x=1605.0, y=331.3) ===
+COST
+
+=== Element 403 (x=559.0, y=333.3) ===
+TR004
+
+=== Element 404 (x=1071.0, y=333.3) ===
+TRUCK-04 / SURESH
+
+=== Element 405 (x=-1347.0, y=349.3) ===
+Priya
+
+=== Element 406 (x=-1212.0, y=349.3) ===
+DL-77031
+
+=== Element 407 (x=-1066.0, y=349.3) ===
+LMV
+
+=== Element 408 (x=-953.0, y=349.3) ===
+08/2027
+
+=== Element 409 (x=-784.0, y=349.3) ===
+99110xxxxx
+
+=== Element 410 (x=-638.0, y=349.3) ===
+99%
+
+=== Element 411 (x=-493.0, y=350.3) ===
+On Trip
+
+=== Element 412 (x=-369.0, y=350.3) ===
+On Trip
+
+=== Element 413 (x=125.0, y=353.3) ===
+DESTINATION
+
+=== Element 414 (x=1615.0, y=355.3) ===
+2500
+
+=== Element 415 (x=559.0, y=357.3) ===
+Vatva Industrial Area -> Sanand Warehouse
+
+=== Element 416 (x=-689.5, y=368.2) ===
+3. Drivers & Safety Profiles
+
+=== Element 417 (x=790.5, y=368.2) ===
+4. Trip Dispatcher
+
+=== Element 418 (x=2270.5, y=368.2) ===
+5. Maintenance
+
+=== Element 419 (x=842.5, y=368.4) ===
+One frame per navigation tab — boxes are low-fidelity placeholders describing what each area shows.
+
+=== Element 420 (x=-1543.0, y=371.3) ===
+Maintenance
+
+=== Element 421 (x=-63.0, y=371.3) ===
+Maintenance
+
+=== Element 422 (x=1417.0, y=371.3) ===
+Maintenance
+
+=== Element 423 (x=135.0, y=377.3) ===
+Ahmedabad Hub
+
+=== Element 424 (x=-1347.0, y=383.3) ===
+Suresh
+
+=== Element 425 (x=-1212.0, y=383.3) ===
+DL-90045
+
+=== Element 426 (x=-1066.0, y=383.3) ===
+HMV
+
+=== Element 427 (x=-953.0, y=383.3) ===
+01/2027
+
+=== Element 428 (x=-784.0, y=383.3) ===
+97440xxxxx
+
+=== Element 429 (x=-638.0, y=383.3) ===
+88%
+
+=== Element 430 (x=-493.0, y=384.3) ===
+Available
+
+=== Element 431 (x=-369.0, y=384.3) ===
+Off Duty
+
+=== Element 432 (x=1091.0, y=385.3) ===
+Awaiting driver
+
+=== Element 433 (x=569.0, y=386.3) ===
+Draft
+
+=== Element 434 (x=1605.0, y=389.3) ===
+DATE
+
+=== Element 435 (x=125.0, y=411.3) ===
+VEHICLE (AVAILABLE ONLY)
+
+=== Element 436 (x=1615.0, y=413.3) ===
+07/07/2026
+
+=== Element 437 (x=-1543.0, y=415.3) ===
+Fuel & Expenses
+
+=== Element 438 (x=-63.0, y=415.3) ===
+Fuel & Expenses
+
+=== Element 439 (x=1417.0, y=415.3) ===
+Fuel & Expenses
+
+=== Element 440 (x=450.5, y=420.2) ===
+Raven K.
+
+=== Element 441 (x=1930.5, y=420.2) ===
+Raven K.
+
+=== Element 442 (x=3410.5, y=420.2) ===
+Raven K.
+
+=== Element 443 (x=558.5, y=421.2) ===
+Dispatcher
+
+=== Element 444 (x=2038.5, y=421.2) ===
+Dispatcher
+
+=== Element 445 (x=3518.5, y=421.2) ===
+Dispatcher
+
+=== Element 446 (x=-467.5, y=422.2) ===
+Search...
+
+=== Element 447 (x=1012.5, y=422.2) ===
+Search...
+
+=== Element 448 (x=2492.5, y=422.2) ===
+Search...
+
+=== Element 449 (x=618.5, y=423.2) ===
+RK
+
+=== Element 450 (x=2098.5, y=423.2) ===
+RK
+
+=== Element 451 (x=3578.5, y=423.2) ===
+RK
+
+=== Element 452 (x=-671.5, y=426.2) ===
+TransitOps
+
+=== Element 453 (x=808.5, y=426.2) ===
+TransitOps
+
+=== Element 454 (x=2288.5, y=426.2) ===
+TransitOps
+
+=== Element 455 (x=3020.0, y=428.0) ===
+Compliance Alerts
+
+=== Element 456 (x=135.0, y=435.3) ===
+VAN-05 - 500 kg capacity
+
+=== Element 457 (x=-1355.0, y=441.3) ===
+TOGGLE STATUS
+
+=== Element 458 (x=559.0, y=441.3) ===
+TR006
+
+=== Element 459 (x=1071.0, y=441.3) ===
+Unassigned
+
+=== Element 460 (x=1605.0, y=447.3) ===
+STATUS
+
+=== Element 461 (x=3036.0, y=458.0) ===
+Fleet fuel-card data missing — Logistics
+
+=== Element 462 (x=-1543.0, y=459.3) ===
+Analytics
+
+=== Element 463 (x=-63.0, y=459.3) ===
+Analytics
+
+=== Element 464 (x=1417.0, y=459.3) ===
+Analytics
+
+=== Element 465 (x=-1345.0, y=464.3) ===
+Available
+
+=== Element 466 (x=-1215.0, y=464.3) ===
+On Trip
+
+=== Element 467 (x=-1085.0, y=464.3) ===
+Off Duty
+
+=== Element 468 (x=-955.0, y=464.3) ===
+Suspended
+
+=== Element 469 (x=559.0, y=465.3) ===
+Mansa -> Kalol Depot
+
+=== Element 470 (x=125.0, y=469.3) ===
+DRIVER (AVAILABLE ONLY)
+
+=== Element 471 (x=1615.0, y=471.3) ===
+Active
+
+=== Element 472 (x=3036.0, y=476.0) ===
+High · Audit A-114 · due Jul 12
+
+=== Element 473 (x=1000.5, y=478.2) ===
+TRIP LIFECYCLE
+
+=== Element 474 (x=1420.5, y=478.2) ===
+LIVE BOARD
+
+=== Element 475 (x=2480.5, y=478.2) ===
+LOG SERVICE RECORD
+
+=== Element 476 (x=2900.5, y=478.2) ===
+SERVICE LOG
+
+=== Element 477 (x=-667.5, y=482.2) ===
+Dashboard
+
+=== Element 478 (x=812.5, y=482.2) ===
+Dashboard
+
+=== Element 479 (x=2292.5, y=482.2) ===
+Dashboard
+
+=== Element 480 (x=542.1, y=488.2) ===
++ Add Driver
+
+=== Element 481 (x=135.0, y=493.3) ===
+Alex
+
+=== Element 482 (x=1091.0, y=493.3) ===
+Vehicle went to shop
+
+=== Element 483 (x=569.0, y=494.3) ===
+Cancelled
+
+=== Element 484 (x=862.5, y=494.4) ===
+EcoSphere — Dashboard
+
+=== Element 485 (x=2662.5, y=494.4) ===
+EcoSphere — Environmental
+
+=== Element 486 (x=882.5, y=498.4) ===
+EcoSphere — UI / Screen Map (ERP-style structure)
+
+=== Element 487 (x=2196.5, y=498.4) ===
+🔍 Search
+
+=== Element 488 (x=-1355.0, y=501.3) ===
+Rule: Expired license or Suspended status → blocked from trip assignment
+
+=== Element 489 (x=2480.5, y=502.2) ===
+VEHICLE
+
+=== Element 490 (x=-1543.0, y=503.3) ===
+Settings
+
+=== Element 491 (x=-63.0, y=503.3) ===
+Settings
+
+=== Element 492 (x=1417.0, y=503.3) ===
+Settings
+
+=== Element 493 (x=3036.0, y=506.0) ===
+Policy v3.2 acknowledgement < 80%
+
+=== Element 494 (x=2908.5, y=508.2) ===
+VEHICLE
+
+=== Element 495 (x=3105.5, y=508.2) ===
+SERVICE
+
+=== Element 496 (x=3330.5, y=508.2) ===
+COST
+
+=== Element 497 (x=3471.5, y=508.2) ===
+STATUS
+
+=== Element 498 (x=902.5, y=508.4) ===
+EcoSphere Challenge — ESG Engagement Platform: End-to-End Workflow
+
+=== Element 499 (x=1434.5, y=512.2) ===
+TR001
+
+=== Element 500 (x=1946.5, y=512.2) ===
+VAN-05 / ALEX
+
+=== Element 501 (x=902.5, y=518.4) ===
+EcoSphere ESG Platform — Full UI Wireframe & Feature Spec
+
+=== Element 502 (x=3036.0, y=524.0) ===
+Medium · Governance · due Jul 18
+
+=== Element 503 (x=-667.5, y=526.2) ===
+Fleet
+
+=== Element 504 (x=812.5, y=526.2) ===
+Fleet
+
+=== Element 505 (x=1036.5, y=526.2) ===
+Draft
+
+=== Element 506 (x=1125.0, y=526.2) ===
+Dispatched
+
+=== Element 507 (x=1233.3, y=526.2) ===
+Completed
+
+=== Element 508 (x=1338.3, y=526.2) ===
+Cancelled
+
+=== Element 509 (x=2292.5, y=526.2) ===
+Fleet
+
+=== Element 510 (x=2490.5, y=526.2) ===
+VAN-05
+
+=== Element 511 (x=125.0, y=527.3) ===
+CARGO WEIGHT (KG)
+
+=== Element 512 (x=1782.2, y=527.3) ===
+Save
+
+=== Element 513 (x=-471.5, y=534.2) ===
+DRIVER
+
+=== Element 514 (x=-336.5, y=534.2) ===
+LICENSE NO.
+
+=== Element 515 (x=-190.5, y=534.2) ===
+CATEGORY
+
+=== Element 516 (x=-77.5, y=534.2) ===
+EXPIRY
+
+=== Element 517 (x=91.5, y=534.2) ===
+CONTACT
+
+=== Element 518 (x=237.5, y=534.2) ===
+TRIP COMPL.
+
+=== Element 519 (x=372.5, y=534.2) ===
+SAFETY
+
+=== Element 520 (x=496.5, y=534.2) ===
+STATUS
+
+=== Element 521 (x=882.5, y=534.4) ===
+Low-fidelity wireframes of every core screen, wired together the way the app actually navigates.
+
+=== Element 522 (x=1434.5, y=536.2) ===
+Gandhinagar Depot -> Ahmedabad Hub
+
+=== Element 523 (x=2908.5, y=542.2) ===
+VAN-05
+
+=== Element 524 (x=3105.5, y=542.2) ===
+Oil Change
+
+=== Element 525 (x=3330.5, y=542.2) ===
+2,500
+
+=== Element 526 (x=3481.5, y=543.2) ===
+In Shop
+
+=== Element 527 (x=902.5, y=548.4) ===
+Color key:  Blue = Administrator   Green = Employee   Orange = System / Automation   Yellow = Decision
+
+=== Element 528 (x=545.0, y=549.3) ===
+On Complete: odometer -> fuel log -> expenses -> Vehicle & Driver Available
+
+=== Element 529 (x=135.0, y=551.3) ===
+700
+
+=== Element 530 (x=878.5, y=553.4) ===
+Dashboard
+
+=== Element 531 (x=2678.5, y=553.4) ===
+Dashboard
+
+=== Element 532 (x=3036.0, y=554.0) ===
+Manufacturing emission factor outdated
+
+=== Element 533 (x=1000.5, y=558.2) ===
+CREATE TRIP
+
+=== Element 534 (x=2480.5, y=560.2) ===
+SERVICE TYPE
+
+=== Element 535 (x=902.5, y=560.4) ===
+Shared shell (icon rail + module sidebar + topbar) wraps every screen below. Screens are reached via the view-tab bar under the topbar.
+
+=== Element 536 (x=1966.5, y=564.2) ===
+45 min
+
+=== Element 537 (x=1068.5, y=564.4) ===
+ESG Score Gauge
+
+=== Element 538 (x=1388.5, y=564.4) ===
+Total CO₂ (MTD)
+
+=== Element 539 (x=1648.5, y=564.4) ===
+Active Challenges
+
+=== Element 540 (x=1908.5, y=564.4) ===
+Compliance Alerts
+
+=== Element 541 (x=2168.5, y=564.4) ===
+Dept. Rank Leader
+
+=== Element 542 (x=1444.5, y=565.2) ===
+Dispatched
+
+=== Element 543 (x=-471.5, y=568.2) ===
+Alex
+
+=== Element 544 (x=-336.5, y=568.2) ===
+DL-88213
+
+=== Element 545 (x=-190.5, y=568.2) ===
+LMV
+
+=== Element 546 (x=-77.5, y=568.2) ===
+12/2028
+
+=== Element 547 (x=91.5, y=568.2) ===
+98765xxxxx
+
+=== Element 548 (x=237.5, y=568.2) ===
+96%
+
+=== Element 549 (x=2875.5, y=568.4) ===
+Search
+
+=== Element 550 (x=2949.5, y=568.4) ===
+Filter
+
+=== Element 551 (x=3023.5, y=568.4) ===
+Group By
+
+=== Element 552 (x=3111.5, y=568.4) ===
+Create
+
+=== Element 553 (x=3185.5, y=568.4) ===
+Import
+
+=== Element 554 (x=3259.5, y=568.4) ===
+Export
+
+=== Element 555 (x=3333.5, y=568.4) ===
+List/Kanban
+
+=== Element 556 (x=382.5, y=569.2) ===
+Available
+
+=== Element 557 (x=506.5, y=569.2) ===
+Available
+
+=== Element 558 (x=-667.5, y=570.2) ===
+Drivers
+
+=== Element 559 (x=812.5, y=570.2) ===
+Drivers
+
+=== Element 560 (x=2292.5, y=570.2) ===
+Drivers
+
+=== Element 561 (x=3036.0, y=572.0) ===
+Medium · Environmental · due Jul 22
+
+=== Element 562 (x=1605.0, y=575.3) ===
+Available
+
+=== Element 563 (x=1745.0, y=575.3) ===
+creating active record
+
+=== Element 564 (x=1945.0, y=575.3) ===
+In Shop
+
+=== Element 565 (x=2908.5, y=576.2) ===
+TRUCK-11
+
+=== Element 566 (x=3105.5, y=576.2) ===
+Engine Repair
+
+=== Element 567 (x=3330.5, y=576.2) ===
+18,000
+
+=== Element 568 (x=3481.5, y=577.2) ===
+Completed
+
+=== Element 569 (x=1000.5, y=582.2) ===
+SOURCE
+
+=== Element 570 (x=2490.5, y=584.2) ===
+Oil Change
+
+=== Element 571 (x=125.0, y=585.3) ===
+PLANNED DISTANCE (KM)
+
+=== Element 572 (x=878.5, y=593.4) ===
+Environmental
+
+=== Element 573 (x=2678.5, y=593.4) ===
+Environmental
+
+=== Element 574 (x=1068.5, y=594.4) ===
+• Concentric E / S / G ring chart
+• Center: overall ESG score
+• Legend: E, S, G sub-scores
+
+=== Element 575 (x=1388.5, y=594.4) ===
+• Value + unit
+• Delta vs goal pace
+
+=== Element 576 (x=1648.5, y=594.4) ===
+• Count
+• Closing this week
+
+=== Element 577 (x=1908.5, y=594.4) ===
+• Count
+• High-severity flag
+
+=== Element 578 (x=2168.5, y=594.4) ===
+• Department name
+• Score
+
+=== Element 579 (x=2144.5, y=597.2) ===
+EcoSphere — Sign In
+
+=== Element 580 (x=-471.5, y=602.2) ===
+John
+
+=== Element 581 (x=-336.5, y=602.2) ===
+DL-44120
+
+=== Element 582 (x=-190.5, y=602.2) ===
+HMV
+
+=== Element 583 (x=-77.5, y=602.2) ===
+03/2025 EXPIRED
+
+=== Element 584 (x=91.5, y=602.2) ===
+98220xxxxx
+
+=== Element 585 (x=237.5, y=602.2) ===
+81%
+
+=== Element 586 (x=382.5, y=603.2) ===
+Suspended
+
+=== Element 587 (x=506.5, y=603.2) ===
+Suspended
+
+=== Element 588 (x=1010.5, y=606.2) ===
+Gandhinagar Depot
+
+=== Element 589 (x=135.0, y=609.3) ===
+38
+
+=== Element 590 (x=1605.0, y=609.3) ===
+In Shop
+
+=== Element 591 (x=1745.0, y=609.3) ===
+closing record (not retired)
+
+=== Element 592 (x=1945.0, y=609.3) ===
+Available
+
+=== Element 593 (x=2908.5, y=610.2) ===
+MINI-03
+
+=== Element 594 (x=3105.5, y=610.2) ===
+Tyre Replace
+
+=== Element 595 (x=3330.5, y=610.2) ===
+6,200
+
+=== Element 596 (x=3481.5, y=611.2) ===
+In Shop
+
+=== Element 597 (x=1326.9, y=613.4) ===
+ADMIN
+Create Sustainability Challenge
+(title, category, difficulty, XP, duration,
+evidence requirement)
+
+=== Element 598 (x=-667.5, y=614.2) ===
+Trips
+
+=== Element 599 (x=812.5, y=614.2) ===
+Trips
+
+=== Element 600 (x=2292.5, y=614.2) ===
+Trips
+
+=== Element 601 (x=2864.5, y=615.4) ===
+Emission Factors
+
+=== Element 602 (x=3022.5, y=615.4) ===
+Products
+
+=== Element 603 (x=3116.5, y=615.4) ===
+Carbon Transactions
+
+=== Element 604 (x=3298.5, y=615.4) ===
+Environmental Goals
+
+=== Element 605 (x=2480.5, y=618.2) ===
+COST
+
+=== Element 606 (x=1434.5, y=620.2) ===
+TR004
+
+=== Element 607 (x=1946.5, y=620.2) ===
+TRUCK-04 / SURESH
+
+=== Element 608 (x=948.8, y=632.1) ===
+BONUS: AI-Generated
+Challenge Ideas & Suggestions
+
+=== Element 609 (x=878.5, y=633.4) ===
+Social
+
+=== Element 610 (x=2678.5, y=633.4) ===
+Social
+
+=== Element 611 (x=-471.5, y=636.2) ===
+Priya
+
+=== Element 612 (x=-336.5, y=636.2) ===
+DL-77031
+
+=== Element 613 (x=-190.5, y=636.2) ===
+LMV
+
+=== Element 614 (x=-77.5, y=636.2) ===
+08/2027
+
+=== Element 615 (x=91.5, y=636.2) ===
+99110xxxxx
+
+=== Element 616 (x=237.5, y=636.2) ===
+99%
+
+=== Element 617 (x=382.5, y=637.2) ===
+On Trip
+
+=== Element 618 (x=506.5, y=637.2) ===
+On Trip
+
+=== Element 619 (x=1605.0, y=639.3) ===
+Note: In Shop vehicles are removed from the dispatch pool.
+
+=== Element 620 (x=1000.5, y=640.2) ===
+DESTINATION
+
+=== Element 621 (x=2490.5, y=642.2) ===
+2500
+
+=== Element 622 (x=1434.5, y=644.2) ===
+Vatva Industrial Area -> Sanand Warehouse
+
+=== Element 623 (x=137.0, y=653.3) ===
+Vehicle Capacity: 500 kg
+
+=== Element 624 (x=-667.5, y=658.2) ===
+Maintenance
+
+=== Element 625 (x=812.5, y=658.2) ===
+Maintenance
+
+=== Element 626 (x=2292.5, y=658.2) ===
+Maintenance
+
+=== Element 627 (x=2866.5, y=660.4) ===
+Carbon Transactions
+
+=== Element 628 (x=2206.4, y=660.6) ===
+🌱
+
+=== Element 629 (x=1010.5, y=664.2) ===
+Ahmedabad Hub
+
+=== Element 630 (x=920.5, y=669.4) ===
+Shared Shell — Navigation & Topbar
+
+=== Element 631 (x=2910.5, y=669.4) ===
+Screen 1 — Dashboard
+
+=== Element 632 (x=-471.5, y=670.2) ===
+Suresh
+
+=== Element 633 (x=-336.5, y=670.2) ===
+DL-90045
+
+=== Element 634 (x=-190.5, y=670.2) ===
+HMV
+
+=== Element 635 (x=-77.5, y=670.2) ===
+01/2027
+
+=== Element 636 (x=91.5, y=670.2) ===
+97440xxxxx
+
+=== Element 637 (x=237.5, y=670.2) ===
+88%
+
+=== Element 638 (x=382.5, y=671.2) ===
+Available
+
+=== Element 639 (x=506.5, y=671.2) ===
+Off Duty
+
+=== Element 640 (x=137.0, y=671.3) ===
+Cargo Weight: 700 kg
+
+=== Element 641 (x=1966.5, y=672.2) ===
+Awaiting driver
+
+=== Element 642 (x=1444.5, y=673.2) ===
+Draft
+
+=== Element 643 (x=878.5, y=673.4) ===
+Governance
+
+=== Element 644 (x=2678.5, y=673.4) ===
+Governance
+
+=== Element 645 (x=2480.5, y=676.2) ===
+DATE
+
+=== Element 646 (x=137.0, y=687.3) ===
+❌ Capacity exceeded by 200 kg — dispatch blocked
+
+=== Element 647 (x=2866.5, y=688.4) ===
+Reference  |  Module  |  Product  |  Qty  |  Emission Factor  |  CO₂  |  Dept  |  Date  |  Status
+
+=== Element 648 (x=1000.5, y=698.2) ===
+VEHICLE (AVAILABLE ONLY)
+
+=== Element 649 (x=2490.5, y=700.2) ===
+07/07/2026
+
+=== Element 650 (x=-667.5, y=702.2) ===
+Fuel & Expenses
+
+=== Element 651 (x=812.5, y=702.2) ===
+Fuel & Expenses
+
+=== Element 652 (x=2292.5, y=702.2) ===
+Fuel & Expenses
+
+=== Element 653 (x=3013.0, y=702.8) ===
+Challenge Leaderboard — top 5
+1  Anita Nair     R&D            3,240 XP
+2  Rahul Khanna   HQ Operations  2,910 XP
+3  Sara Peters    Sales          2,705 XP
+4  Marcus Jain    Manufacturing  2,410 XP
+5  Lena Torres    Logistics      2,190 XP
+
+=== Element 654 (x=920.5, y=710.4) ===
+Present on every screen; only the canvas area below it changes
+
+=== Element 655 (x=2910.5, y=710.4) ===
+ESG Overview: live KPIs, trend, alerts, rankings
+
+=== Element 656 (x=878.5, y=713.4) ===
+Gamification
+
+=== Element 657 (x=2678.5, y=713.4) ===
+Gamification
+
+=== Element 658 (x=2130.0, y=715.0) ===
+Welcome to EcoSphere
+
+=== Element 659 (x=1010.5, y=722.2) ===
+VAN-05 - 500 kg capacity
+
+=== Element 660 (x=-479.5, y=728.2) ===
+TOGGLE STATUS
+
+=== Element 661 (x=1434.5, y=728.2) ===
+TR006
+
+=== Element 662 (x=1946.5, y=728.2) ===
+Unassigned
+
+=== Element 663 (x=174.2, y=731.3) ===
+Dispatch (disabled)
+
+=== Element 664 (x=413.8, y=731.3) ===
+Cancel
+
+=== Element 665 (x=2480.5, y=734.2) ===
+STATUS
+
+=== Element 666 (x=2103.6, y=736.5) ===
+Sign in to continue your ESG journey
+
+=== Element 667 (x=922.5, y=738.4) ===
+ICON RAIL (64px, dark) — app switcher
+
+=== Element 668 (x=1242.5, y=738.4) ===
+MODULE SIDEBAR (232px) — scoped to selected app
+
+=== Element 669 (x=1802.5, y=738.4) ===
+TOPBAR
+
+=== Element 670 (x=2912.5, y=738.4) ===
+ESG Overview
+
+=== Element 671 (x=-667.5, y=746.2) ===
+Analytics
+
+=== Element 672 (x=812.5, y=746.2) ===
+Analytics
+
+=== Element 673 (x=2292.5, y=746.2) ===
+Analytics
+
+=== Element 674 (x=-469.5, y=751.2) ===
+Available
+
+=== Element 675 (x=-339.5, y=751.2) ===
+On Trip
+
+=== Element 676 (x=-209.5, y=751.2) ===
+Off Duty
+
+=== Element 677 (x=-79.5, y=751.2) ===
+Suspended
+
+=== Element 678 (x=1434.5, y=752.2) ===
+Mansa -> Kalol Depot
+
+=== Element 679 (x=878.5, y=753.4) ===
+Reports
+
+=== Element 680 (x=2678.5, y=753.4) ===
+Reports
+
+=== Element 681 (x=1000.5, y=756.2) ===
+DRIVER (AVAILABLE ONLY)
+
+=== Element 682 (x=2490.5, y=758.2) ===
+Active
+
+=== Element 683 (x=2912.5, y=758.4) ===
+Live figures across environmental, social, governance and engagement data
+
+=== Element 684 (x=1373.1, y=765.9) ===
+EMPLOYEE
+Browse Active Challenges & Join
+
+=== Element 685 (x=945.2, y=767.1) ===
+BONUS: Personalized
+Sustainability Recommendations
+
+=== Element 686 (x=2052.5, y=767.4) ===
+Email
+
+=== Element 687 (x=1258.5, y=776.4) ===
+EcoSphere · ESG Management
+
+=== Element 688 (x=1010.5, y=780.2) ===
+Alex
+
+=== Element 689 (x=1966.5, y=780.2) ===
+Vehicle went to shop
+
+=== Element 690 (x=1444.5, y=781.2) ===
+Cancelled
+
+=== Element 691 (x=2514.5, y=782.2) ===
+🔔
+
+=== Element 692 (x=2564.7, y=782.2) ===
+⚙
+
+=== Element 693 (x=1819.5, y=782.9) ===
+EcoSphere › Dashboard
+
+=== Element 694 (x=2614.7, y=782.9) ===
+RS
+
+=== Element 695 (x=2067.5, y=783.2) ===
+🔍  Search records, references, employees…
+
+=== Element 696 (x=992.5, y=787.4) ===
+Dashboard
+
+=== Element 697 (x=-479.5, y=788.2) ===
+Rule: Expired license or Suspended status → blocked from trip assignment
+
+=== Element 698 (x=944.6, y=788.5) ===
+DA
+
+=== Element 699 (x=-667.5, y=790.2) ===
+Settings
+
+=== Element 700 (x=812.5, y=790.2) ===
+Settings
+
+=== Element 701 (x=2292.5, y=790.2) ===
+Settings
+
+=== Element 702 (x=878.5, y=793.4) ===
+Settings
+
+=== Element 703 (x=2678.5, y=793.4) ===
+Settings
+
+=== Element 704 (x=2062.5, y=794.4) ===
+you@company.com
+
+=== Element 705 (x=1258.5, y=806.4) ===
+DASHBOARD
+
+=== Element 706 (x=2917.5, y=808.8) ===
+Total CO₂e
+482.6 t
+↓ 6.2% vs last month
+
+=== Element 707 (x=3292.3, y=808.8) ===
+ESG Score
+78 / 100
+↑ 4 pts this quarter
+
+=== Element 708 (x=1000.5, y=814.2) ===
+CARGO WEIGHT (KG)
+
+=== Element 709 (x=2657.7, y=814.2) ===
+Save
+
+=== Element 710 (x=2052.5, y=827.4) ===
+Password
+
+=== Element 711 (x=1258.5, y=830.4) ===
+ENVIRONMENTAL
+
+=== Element 712 (x=1420.5, y=836.2) ===
+On Complete: odometer -> fuel log -> expenses -> Vehicle & Driver Available
+
+=== Element 713 (x=1010.5, y=838.2) ===
+700
+
+=== Element 714 (x=1802.5, y=838.4) ===
+VIEW TABS (per app, e.g. Environmental → Carbon Transactions)
+
+=== Element 715 (x=1066.5, y=842.4) ===
+Carbon Transactions
+
+=== Element 716 (x=992.5, y=843.4) ===
+Environmental
+
+=== Element 717 (x=1938.5, y=844.4) ===
+Environmental Goals
+
+=== Element 718 (x=945.3, y=844.5) ===
+EN
+
+=== Element 719 (x=1266.5, y=848.4) ===
+• Emission Factors
+
+=== Element 720 (x=2613.2, y=852.2) ===
+creating active record
+
+=== Element 721 (x=2062.5, y=854.4) ===
+••••••••
+
+=== Element 722 (x=2480.5, y=862.2) ===
+Available
+
+=== Element 723 (x=2820.5, y=862.2) ===
+In Shop
+
+=== Element 724 (x=1266.5, y=867.4) ===
+• Product ESG Profiles
+
+=== Element 725 (x=546.0, y=868.8) ===
+SYSTEM
+Award XP → Check Level-Up &
+Badge / Streak Unlock
+
+=== Element 726 (x=1066.5, y=870.4) ===
+Reference  |  Module  |  Product  |  Dept  |  Date  |  CO₂  |  Status
+
+=== Element 727 (x=1817.6, y=871.9) ===
+Dashboard
+
+=== Element 728 (x=1925.5, y=871.9) ===
+Carbon Transactions
+
+=== Element 729 (x=2094.9, y=871.9) ===
+Transaction · CT-00842
+
+=== Element 730 (x=2293.0, y=871.9) ===
+Challenges Board
+
+=== Element 731 (x=1000.5, y=872.2) ===
+PLANNED DISTANCE (KM)
+
+=== Element 732 (x=1938.5, y=874.4) ===
+• Target vs current CO₂ per dept
+• Progress bar per goal
+• Deadline & status
+
+=== Element 733 (x=1655.8, y=882.0) ===
+1. A. Sharma — 2,140 XP
+
+=== Element 734 (x=1266.5, y=886.4) ===
+• Carbon Transactions  214
+
+=== Element 735 (x=2608.4, y=887.1) ===
+closing record (not retired)
+
+=== Element 736 (x=1369.3, y=892.1) ===
+EMPLOYEE
+Complete Activity & Upload Proof
+(photo / document / QR check-in)
+
+=== Element 737 (x=2187.4, y=893.2) ===
+Sign In
+
+=== Element 738 (x=1010.5, y=896.2) ===
+38
+
+=== Element 739 (x=2480.5, y=896.2) ===
+In Shop
+
+=== Element 740 (x=2820.5, y=896.2) ===
+Available
+
+=== Element 741 (x=992.5, y=899.4) ===
+Social
+
+=== Element 742 (x=945.2, y=900.5) ===
+SO
+
+=== Element 743 (x=640.0, y=902.0) ===
+□ Badges
+
+=== Element 744 (x=998.8, y=902.1) ===
+BONUS: QR-Based
+Event Check-in
+
+=== Element 745 (x=1266.5, y=905.4) ===
+• Environmental Goals
+
+=== Element 746 (x=1655.8, y=914.0) ===
+2. R. Iyer — 1,980 XP
+
+=== Element 747 (x=2480.5, y=926.2) ===
+Note: In Shop vehicles are removed from the dispatch pool.
+
+=== Element 748 (x=1802.5, y=928.4) ===
+Shell Features
+
+=== Element 749 (x=1258.5, y=930.4) ===
+SOCIAL
+
+=== Element 750 (x=2164.1, y=933.5) ===
+Forgot password?
+
+=== Element 751 (x=640.0, y=936.0) ===
+□ Rewards
+
+=== Element 752 (x=1012.5, y=940.2) ===
+Vehicle Capacity: 500 kg
+
+=== Element 753 (x=1655.8, y=946.0) ===
+3. M. Chen — 1,875 XP
+
+=== Element 754 (x=1266.5, y=948.4) ===
+• CSR Activities
+
+=== Element 755 (x=1802.5, y=948.4) ===
+•  Icon rail = primary app switcher; active app highlighted with left accent bar
+•  Module sidebar tree is scoped to the selected app and shows live record/alert counts (e.g. 214, 3)
+•  Breadcrumb reads App › current view/record; always reflects the active tab
+•  Global search queries across references, products, employees and policies at once
+•  Notification bell badges unread approvals, compliance alerts and mentions
+•  Avatar opens account menu: profile, company switch, log out
+•  View-tab bar lets a user jump between an app's Dashboard, List, Form and Kanban without leaving the module
+
+=== Element 756 (x=992.5, y=955.4) ===
+Governance
+
+=== Element 757 (x=944.2, y=956.5) ===
+GO
+
+=== Element 758 (x=1012.5, y=958.2) ===
+Cargo Weight: 700 kg
+
+=== Element 759 (x=1266.5, y=967.4) ===
+• Employee Participation
+
+=== Element 760 (x=2113.5, y=974.1) ===
+Role auto-detected: Admin / Employee
+
+=== Element 761 (x=1012.5, y=974.2) ===
+❌ Capacity exceeded by 200 kg — dispatch blocked
+
+=== Element 762 (x=1266.5, y=986.4) ===
+• Diversity Dashboard
+
+=== Element 763 (x=2917.5, y=986.4) ===
+CO₂ vs Target — 6-month bar chart
+(Jan-Jun bars + target line overlay)
+
+=== Element 764 (x=1938.5, y=1004.9) ===
+Sign in success
+
+=== Element 765 (x=992.5, y=1011.4) ===
+Gamification
+
+=== Element 766 (x=1258.5, y=1011.4) ===
+GOVERNANCE
+
+=== Element 767 (x=944.6, y=1012.5) ===
+GA
+
+=== Element 768 (x=1049.7, y=1018.2) ===
+Dispatch (disabled)
+
+=== Element 769 (x=1289.3, y=1018.2) ===
+Cancel
+
+=== Element 770 (x=1384.7, y=1027.1) ===
+SYSTEM
+Submission Queued for Review
+(status: pending)
+
+=== Element 771 (x=1266.5, y=1029.4) ===
+• Policies
+
+=== Element 772 (x=1266.5, y=1048.4) ===
+• Policy Acknowledgements
+
+=== Element 773 (x=992.5, y=1067.4) ===
+Reports
+
+=== Element 774 (x=1266.5, y=1067.4) ===
+• Audits
+
+=== Element 775 (x=945.1, y=1068.5) ===
+RE
+
+=== Element 776 (x=1266.5, y=1086.4) ===
+• Compliance Issues  3
+
+=== Element 777 (x=1258.5, y=1111.4) ===
+GAMIFICATION
+
+=== Element 778 (x=992.5, y=1123.4) ===
+Settings
+
+=== Element 779 (x=945.5, y=1124.5) ===
+SE
+
+=== Element 780 (x=2137.4, y=1127.2) ===
+EcoSphere — Dashboard
+
+=== Element 781 (x=1266.5, y=1129.4) ===
+• Challenges  12
+
+=== Element 782 (x=1266.5, y=1148.4) ===
+• Badges
+
+=== Element 783 (x=-1565.0, y=1161.3) ===
+6. Fuel & Expense Management
+
+=== Element 784 (x=-85.0, y=1161.3) ===
+7. Reports & Analytics
+
+=== Element 785 (x=1395.0, y=1161.3) ===
+8. Settings & RBAC
+
+=== Element 786 (x=2868.5, y=1162.4) ===
+Record Form (on row click)
+
+=== Element 787 (x=1068.5, y=1164.4) ===
+Compliance Alerts
+
+=== Element 788 (x=1528.5, y=1164.4) ===
+Leaderboard
+
+=== Element 789 (x=1988.5, y=1164.4) ===
+Open Challenges
+
+=== Element 790 (x=1478.5, y=1166.4) ===
+EcoSphere
+
+=== Element 791 (x=1266.5, y=1167.4) ===
+• Leaderboard
+
+=== Element 792 (x=1706.5, y=1168.4) ===
+Organization ESG Overview
+
+=== Element 793 (x=2837.2, y=1172.5) ===
+This Month ▾
+
+=== Element 794 (x=2917.5, y=1174.2) ===
+Department ESG Ranking — table
+Rank | Dept | Env | Social | Gov | Total
+1  R&D            88  81  90  86
+2  HQ Operations  79  85  88  84
+3  Sales           74  80  77  77
+4  Manufacturing   61  70  75  69
+5  Logistics       58  66  64  63
+
+=== Element 795 (x=1377.5, y=1178.4) ===
+ADMIN
+Review Submission
+Approve or Reject?
+
+=== Element 796 (x=1258.5, y=1192.4) ===
+SYSTEM
+
+=== Element 797 (x=2868.5, y=1192.4) ===
+• Smart buttons: Related Products, linked Transactions
+• Status ribbon: Draft / Validated / Archived
+• Chatter: activity log & internal notes
+
+=== Element 798 (x=1068.5, y=1194.4) ===
+• Severity dot + title
+• Source ref (audit/policy/txn)
+• Sorted by severity
+
+=== Element 799 (x=1528.5, y=1194.4) ===
+• Rank, avatar, name, dept
+• XP total
+• Top 3 highlighted
+
+=== Element 800 (x=1988.5, y=1194.4) ===
+• Category tag (E/S/G)
+• Title + deadline
+• XP reward
+
+=== Element 801 (x=1798.5, y=1195.4) ===
+Reject → notify employee, request resubmission
+
+=== Element 802 (x=1266.5, y=1210.4) ===
+• Reports
+
+=== Element 803 (x=1482.5, y=1210.4) ===
+■ Dashboard
+
+=== Element 804 (x=-425.0, y=1213.3) ===
+Raven K.
+
+=== Element 805 (x=1055.0, y=1213.3) ===
+Raven K.
+
+=== Element 806 (x=2535.0, y=1213.3) ===
+Raven K.
+
+=== Element 807 (x=-317.0, y=1214.3) ===
+Dispatcher
+
+=== Element 808 (x=1163.0, y=1214.3) ===
+Dispatcher
+
+=== Element 809 (x=2643.0, y=1214.3) ===
+Dispatcher
+
+=== Element 810 (x=-1343.0, y=1215.3) ===
+Search...
+
+=== Element 811 (x=137.0, y=1215.3) ===
+Search...
+
+=== Element 812 (x=1617.0, y=1215.3) ===
+Search...
+
+=== Element 813 (x=-257.0, y=1216.3) ===
+RK
+
+=== Element 814 (x=1223.0, y=1216.3) ===
+RK
+
+=== Element 815 (x=2703.0, y=1216.3) ===
+RK
+
+=== Element 816 (x=1718.5, y=1218.4) ===
+Overall ESG Score
+
+=== Element 817 (x=2030.5, y=1218.4) ===
+Active Participants
+
+=== Element 818 (x=2342.5, y=1218.4) ===
+CO₂ Saved (mo.)
+
+=== Element 819 (x=2654.5, y=1218.4) ===
+Challenges Live
+
+=== Element 820 (x=-1547.0, y=1219.3) ===
+TransitOps
+
+=== Element 821 (x=-67.0, y=1219.3) ===
+TransitOps
+
+=== Element 822 (x=1413.0, y=1219.3) ===
+TransitOps
+
+=== Element 823 (x=3154.0, y=1220.0) ===
+🔍 Search
+
+=== Element 824 (x=1266.5, y=1229.4) ===
+• Settings
+
+=== Element 825 (x=1718.5, y=1238.4) ===
+78 / 100
+
+=== Element 826 (x=2030.5, y=1238.4) ===
+1,248
+
+=== Element 827 (x=2342.5, y=1238.4) ===
+3.6 t
+
+=== Element 828 (x=2654.5, y=1238.4) ===
+14
+
+=== Element 829 (x=1482.5, y=1244.4) ===
+□ Challenges
+
+=== Element 830 (x=-1355.0, y=1271.3) ===
+FUEL LOGS
+
+=== Element 831 (x=1605.0, y=1271.3) ===
+GENERAL
+
+=== Element 832 (x=2025.0, y=1271.3) ===
+ROLE-BASED ACCESS (RBAC)
+
+=== Element 833 (x=-1543.0, y=1275.3) ===
+Dashboard
+
+=== Element 834 (x=-63.0, y=1275.3) ===
+Dashboard
+
+=== Element 835 (x=1417.0, y=1275.3) ===
+Dashboard
+
+=== Element 836 (x=1482.5, y=1278.4) ===
+□ My Challenges
+
+=== Element 837 (x=-482.0, y=1281.3) ===
++ Log Fuel
+
+=== Element 838 (x=-336.6, y=1281.3) ===
++ Add Expense
+
+=== Element 839 (x=1153.0, y=1281.3) ===
+Export CSV
+
+=== Element 840 (x=141.0, y=1283.3) ===
+FUEL EFFICIENCY
+
+=== Element 841 (x=427.5, y=1283.3) ===
+FLEET UTILIZATION
+
+=== Element 842 (x=714.0, y=1283.3) ===
+OPERATIONAL COST
+
+=== Element 843 (x=1000.5, y=1283.3) ===
+VEHICLE ROI
+
+=== Element 844 (x=1498.5, y=1287.9) ===
+Approve
+
+=== Element 845 (x=1605.0, y=1295.3) ===
+DEPOT NAME
+
+=== Element 846 (x=-1347.0, y=1301.3) ===
+VEHICLE
+
+=== Element 847 (x=-1031.0, y=1301.3) ===
+DATE
+
+=== Element 848 (x=-715.0, y=1301.3) ===
+LITERS
+
+=== Element 849 (x=-467.0, y=1301.3) ===
+FUEL COST
+
+=== Element 850 (x=2033.0, y=1301.3) ===
+ROLE
+
+=== Element 851 (x=2230.0, y=1301.3) ===
+FLEET
+
+=== Element 852 (x=2342.0, y=1301.3) ===
+DRIVERS
+
+=== Element 853 (x=2454.0, y=1301.3) ===
+TRIPS
+
+=== Element 854 (x=2552.0, y=1301.3) ===
+FUEL/EXP.
+
+=== Element 855 (x=2650.0, y=1301.3) ===
+ANALYTICS
+
+=== Element 856 (x=141.0, y=1305.3) ===
+8.4 km/l
+
+=== Element 857 (x=427.5, y=1305.3) ===
+81%
+
+=== Element 858 (x=714.0, y=1305.3) ===
+34,070
+
+=== Element 859 (x=1000.5, y=1305.3) ===
+14.2%
+
+=== Element 860 (x=1482.5, y=1312.4) ===
+□ Submissions
+
+=== Element 861 (x=-1543.0, y=1319.3) ===
+Fleet
+
+=== Element 862 (x=-63.0, y=1319.3) ===
+Fleet
+
+=== Element 863 (x=1417.0, y=1319.3) ===
+Fleet
+
+=== Element 864 (x=1615.0, y=1319.3) ===
+Gandhinagar Depot GJ4
+
+=== Element 865 (x=1718.5, y=1328.4) ===
+Participation Trend (30 days)
+
+=== Element 866 (x=2498.3, y=1328.4) ===
+Top Contributors
+
+=== Element 867 (x=-1347.0, y=1335.3) ===
+VAN-05
+
+=== Element 868 (x=-1031.0, y=1335.3) ===
+05 Jul 2026
+
+=== Element 869 (x=-715.0, y=1335.3) ===
+42 L
+
+=== Element 870 (x=-467.0, y=1335.3) ===
+3,150
+
+=== Element 871 (x=2033.0, y=1335.3) ===
+Fleet Manager
+
+=== Element 872 (x=2230.0, y=1335.3) ===
+✓
+
+=== Element 873 (x=2342.0, y=1335.3) ===
+✓
+
+=== Element 874 (x=2454.0, y=1335.3) ===
+–
+
+=== Element 875 (x=2552.0, y=1335.3) ===
+–
+
+=== Element 876 (x=2650.0, y=1335.3) ===
+✓
+
+=== Element 877 (x=2912.5, y=1338.4) ===
+Dashboard Features
+
+=== Element 878 (x=1482.5, y=1346.4) ===
+□ Leaderboard
+
+=== Element 879 (x=1605.0, y=1353.3) ===
+CURRENCY
+
+=== Element 880 (x=2912.5, y=1358.4) ===
+•  KPI cards: colour-coded left border per pillar, mono-set numeric value, up/down delta with colour meaning (green=good, red=needs attention)
+•  Bar chart compares monthly CO₂e against the active environmental goal target line
+•  Alerts ranked by risk (red=high, amber=medium) each with owner module and due date; click-through to the Compliance Issue record
+•  Department ranking table sortable by any score column; rank badge highlights top performer
+•  Leaderboard pulls live XP totals from Challenge Participation; avatar + department shown per employee
+•  “View report / See all” links on every panel deep-link to the corresponding List View, filtered
+
+=== Element 881 (x=-1543.0, y=1363.3) ===
+Drivers
+
+=== Element 882 (x=-63.0, y=1363.3) ===
+Drivers
+
+=== Element 883 (x=125.0, y=1363.3) ===
+ROI = (Revenue − (Maintenance + Fuel)) / Acquisition Cost
+
+=== Element 884 (x=1417.0, y=1363.3) ===
+Drivers
+
+=== Element 885 (x=-1846.2, y=1364.8) ===
+6. Fuel & Expense Management
+
+=== Element 886 (x=-1347.0, y=1369.3) ===
+TRUCK-11
+
+=== Element 887 (x=-1031.0, y=1369.3) ===
+06 Jul 2026
+
+=== Element 888 (x=-715.0, y=1369.3) ===
+110 L
+
+=== Element 889 (x=-467.0, y=1369.3) ===
+8,400
+
+=== Element 890 (x=2033.0, y=1369.3) ===
+Dispatcher
+
+=== Element 891 (x=2230.0, y=1369.3) ===
+view
+
+=== Element 892 (x=2342.0, y=1369.3) ===
+–
+
+=== Element 893 (x=2454.0, y=1369.3) ===
+✓
+
+=== Element 894 (x=2552.0, y=1369.3) ===
+–
+
+=== Element 895 (x=2650.0, y=1369.3) ===
+–
+
+=== Element 896 (x=1615.0, y=1377.3) ===
+INR (Rs)
+
+=== Element 897 (x=125.0, y=1391.3) ===
+MONTHLY REVENUE
+
+=== Element 898 (x=710.0, y=1391.3) ===
+TOP COSTLIEST VEHICLES
+
+=== Element 899 (x=-1347.0, y=1403.3) ===
+MINI-08
+
+=== Element 900 (x=-1031.0, y=1403.3) ===
+06 Jul 2026
+
+=== Element 901 (x=-715.0, y=1403.3) ===
+28 L
+
+=== Element 902 (x=-467.0, y=1403.3) ===
+2,050
+
+=== Element 903 (x=2033.0, y=1403.3) ===
+Safety Officer
+
+=== Element 904 (x=2230.0, y=1403.3) ===
+–
+
+=== Element 905 (x=2342.0, y=1403.3) ===
+✓
+
+=== Element 906 (x=2454.0, y=1403.3) ===
+view
+
+=== Element 907 (x=2552.0, y=1403.3) ===
+–
+
+=== Element 908 (x=2650.0, y=1403.3) ===
+–
+
+=== Element 909 (x=-1543.0, y=1407.3) ===
+Trips
+
+=== Element 910 (x=-63.0, y=1407.3) ===
+Trips
+
+=== Element 911 (x=1417.0, y=1407.3) ===
+Trips
+
+=== Element 912 (x=1605.0, y=1411.3) ===
+DISTANCE UNIT
+
+=== Element 913 (x=-706.2, y=1416.8) ===
+Raven K.
+
+=== Element 914 (x=-598.2, y=1417.8) ===
+Dispatcher
+
+=== Element 915 (x=-1624.2, y=1418.8) ===
+Search...
+
+=== Element 916 (x=-538.2, y=1419.8) ===
+RK
+
+=== Element 917 (x=710.0, y=1421.3) ===
+TRUCK-11
+
+=== Element 918 (x=-1828.2, y=1422.8) ===
+TransitOps
+
+=== Element 919 (x=-466.2, y=1428.2) ===
+7. Reports & Analytics
+
+=== Element 920 (x=225.8, y=1428.4) ===
+□ Employees
+
+=== Element 921 (x=1615.0, y=1435.3) ===
+Kilometers
+
+=== Element 922 (x=2033.0, y=1437.3) ===
+Financial Analyst
+
+=== Element 923 (x=2230.0, y=1437.3) ===
+view
+
+=== Element 924 (x=2342.0, y=1437.3) ===
+–
+
+=== Element 925 (x=2454.0, y=1437.3) ===
+–
+
+=== Element 926 (x=2552.0, y=1437.3) ===
+✓
+
+=== Element 927 (x=2650.0, y=1437.3) ===
+✓
+
+=== Element 928 (x=2986.0, y=1444.0) ===
+□ Reports
+
+=== Element 929 (x=2270.5, y=1448.2) ===
+8. Settings & RBAC
+
+=== Element 930 (x=-1543.0, y=1451.3) ===
+Maintenance
+
+=== Element 931 (x=-63.0, y=1451.3) ===
+Maintenance
+
+=== Element 932 (x=1417.0, y=1451.3) ===
+Maintenance
+
+=== Element 933 (x=710.0, y=1455.3) ===
+MINI-03
+
+=== Element 934 (x=2498.3, y=1456.4) ===
+4. P. Fernandes — 1,690 XP
+
+=== Element 935 (x=-1355.0, y=1461.3) ===
+OTHER EXPENSES (TOLL / MISC)
+
+=== Element 936 (x=120.3, y=1462.1) ===
+SYSTEM
+Update Leaderboard, Department
+Ranking & Live Dashboard KPIs
+
+=== Element 937 (x=225.8, y=1462.4) ===
+□ Departments
+
+=== Element 938 (x=-325.7, y=1472.1) ===
+BONUS: Carbon Savings Estimation +
+Dept vs Dept Competitions
+
+=== Element 939 (x=508.6, y=1472.1) ===
+BONUS: Achievement Animation +
+Email / In-App Notification
+
+=== Element 940 (x=-1636.2, y=1474.8) ===
+FUEL LOGS
+
+=== Element 941 (x=-1824.2, y=1478.8) ===
+Dashboard
+
+=== Element 942 (x=673.8, y=1480.2) ===
+Raven K.
+
+=== Element 943 (x=781.8, y=1481.2) ===
+Dispatcher
+
+=== Element 944 (x=-244.2, y=1482.2) ===
+Search...
+
+=== Element 945 (x=841.8, y=1483.2) ===
+RK
+
+=== Element 946 (x=-763.2, y=1484.8) ===
++ Log Fuel
+
+=== Element 947 (x=-617.8, y=1484.8) ===
++ Add Expense
+
+=== Element 948 (x=-448.2, y=1486.2) ===
+TransitOps
+
+=== Element 949 (x=710.0, y=1489.3) ===
+VAN-05
+
+=== Element 950 (x=-1347.0, y=1491.3) ===
+TRIP
+
+=== Element 951 (x=-1167.0, y=1491.3) ===
+VEHICLE
+
+=== Element 952 (x=-987.0, y=1491.3) ===
+TOLL
+
+=== Element 953 (x=-829.0, y=1491.3) ===
+OTHER
+
+=== Element 954 (x=-671.0, y=1491.3) ===
+MAINT. (LINKED)
+
+=== Element 955 (x=-445.0, y=1491.3) ===
+TOTAL
+
+=== Element 956 (x=1656.6, y=1491.3) ===
+Save changes
+
+=== Element 957 (x=-1543.0, y=1495.3) ===
+Fuel & Expenses
+
+=== Element 958 (x=-63.0, y=1495.3) ===
+Fuel & Expenses
+
+=== Element 959 (x=1417.0, y=1495.3) ===
+Fuel & Expenses
+
+=== Element 960 (x=225.8, y=1496.4) ===
+□ Reports
+
+=== Element 961 (x=3410.5, y=1500.2) ===
+Raven K.
+
+=== Element 962 (x=3518.5, y=1501.2) ===
+Dispatcher
+
+=== Element 963 (x=2492.5, y=1502.2) ===
+Search...
+
+=== Element 964 (x=3578.5, y=1503.2) ===
+RK
+
+=== Element 965 (x=2288.5, y=1506.2) ===
+TransitOps
+
+=== Element 966 (x=-1628.2, y=1506.8) ===
+VEHICLE
+
+=== Element 967 (x=-1312.2, y=1508.8) ===
+DATE
+
+=== Element 968 (x=-996.2, y=1508.8) ===
+LITERS
+
+=== Element 969 (x=-756.2, y=1512.8) ===
+FUEL COST
+
+=== Element 970 (x=-1824.2, y=1522.8) ===
+Fleet
+
+=== Element 971 (x=-1347.0, y=1525.3) ===
+TR001
+
+=== Element 972 (x=-1167.0, y=1525.3) ===
+VAN-05
+
+=== Element 973 (x=-987.0, y=1525.3) ===
+120
+
+=== Element 974 (x=-829.0, y=1525.3) ===
+0
+
+=== Element 975 (x=-671.0, y=1525.3) ===
+0
+
+=== Element 976 (x=-435.0, y=1526.3) ===
+Available
+
+=== Element 977 (x=2955.0, y=1528.9) ===
+Reports
+
+=== Element 978 (x=225.8, y=1530.4) ===
+□ Settings
+
+=== Element 979 (x=-1628.2, y=1538.8) ===
+VAN-05
+
+=== Element 980 (x=-1312.2, y=1538.8) ===
+05 Jul 2026
+
+=== Element 981 (x=-996.2, y=1538.8) ===
+42 L
+
+=== Element 982 (x=-748.2, y=1538.8) ===
+3,150
+
+=== Element 983 (x=-1543.0, y=1539.3) ===
+Analytics
+
+=== Element 984 (x=-63.0, y=1539.3) ===
+Analytics
+
+=== Element 985 (x=1417.0, y=1539.3) ===
+Analytics
+
+=== Element 986 (x=-444.2, y=1542.2) ===
+Dashboard
+
+=== Element 987 (x=771.8, y=1548.2) ===
+Export CSV
+
+=== Element 988 (x=-240.2, y=1550.2) ===
+FUEL EFFICIENCY
+
+=== Element 989 (x=46.3, y=1550.2) ===
+FLEET UTILIZATION
+
+=== Element 990 (x=332.8, y=1550.2) ===
+OPERATIONAL COST
+
+=== Element 991 (x=619.3, y=1550.2) ===
+VEHICLE ROI
+
+=== Element 992 (x=461.8, y=1552.4) ===
+Quick Actions
+
+=== Element 993 (x=2480.5, y=1558.2) ===
+GENERAL
+
+=== Element 994 (x=2900.5, y=1558.2) ===
+ROLE-BASED ACCESS (RBAC)
+
+=== Element 995 (x=-1347.0, y=1559.3) ===
+TR002
+
+=== Element 996 (x=-1167.0, y=1559.3) ===
+TRK-12
+
+=== Element 997 (x=-987.0, y=1559.3) ===
+340
+
+=== Element 998 (x=-829.0, y=1559.3) ===
+150
+
+=== Element 999 (x=-671.0, y=1559.3) ===
+18,000
+
+=== Element 1000 (x=-435.0, y=1560.3) ===
+Completed
+
+=== Element 1001 (x=2292.5, y=1562.2) ===
+Dashboard
+
+=== Element 1002 (x=-1824.2, y=1566.8) ===
+Drivers
+
+=== Element 1003 (x=3129.8, y=1571.1) ===
+Export ⬇
+
+=== Element 1004 (x=-240.2, y=1572.2) ===
+8.4 km/l
+
+=== Element 1005 (x=46.3, y=1572.2) ===
+81%
+
+=== Element 1006 (x=332.8, y=1572.2) ===
+34,070
+
+=== Element 1007 (x=619.3, y=1572.2) ===
+14.2%
+
+=== Element 1008 (x=-1628.2, y=1572.8) ===
+TRUCK-11
+
+=== Element 1009 (x=-1312.2, y=1572.8) ===
+06 Jul 2026
+
+=== Element 1010 (x=-996.2, y=1572.8) ===
+110 L
+
+=== Element 1011 (x=-748.2, y=1572.8) ===
+8,400
+
+=== Element 1012 (x=2480.5, y=1582.2) ===
+DEPOT NAME
+
+=== Element 1013 (x=-1543.0, y=1583.3) ===
+Settings
+
+=== Element 1014 (x=-63.0, y=1583.3) ===
+Settings
+
+=== Element 1015 (x=1417.0, y=1583.3) ===
+Settings
+
+=== Element 1016 (x=-444.2, y=1586.2) ===
+Fleet
+
+=== Element 1017 (x=2908.5, y=1588.2) ===
+ROLE
+
+=== Element 1018 (x=3105.5, y=1588.2) ===
+FLEET
+
+=== Element 1019 (x=3217.5, y=1588.2) ===
+DRIVERS
+
+=== Element 1020 (x=3329.5, y=1588.2) ===
+TRIPS
+
+=== Element 1021 (x=3427.5, y=1588.2) ===
+FUEL/EXP.
+
+=== Element 1022 (x=3525.5, y=1588.2) ===
+ANALYTICS
+
+=== Element 1023 (x=492.5, y=1591.2) ===
++ Create Challenge
+
+=== Element 1024 (x=696.5, y=1591.2) ===
+Review Submissions
+
+=== Element 1025 (x=116.5, y=1597.1) ===
+SYSTEM
+Aggregate into Reports:
+Org-wide ESG Score & CO₂ Impact
+
+=== Element 1026 (x=-1347.0, y=1597.3) ===
+TOTAL OPERATIONAL COST (AUTO)  =  FUEL + MAINTENANCE
+
+=== Element 1027 (x=-335.0, y=1597.3) ===
+34,070
+
+=== Element 1028 (x=2292.5, y=1606.2) ===
+Fleet
+
+=== Element 1029 (x=2490.5, y=1606.2) ===
+Gandhinagar Depot GJ4
+
+=== Element 1030 (x=-1628.2, y=1606.8) ===
+MINI-08
+
+=== Element 1031 (x=-1312.2, y=1606.8) ===
+06 Jul 2026
+
+=== Element 1032 (x=-996.2, y=1606.8) ===
+28 L
+
+=== Element 1033 (x=-748.2, y=1606.8) ===
+2,050
+
+=== Element 1034 (x=-1824.2, y=1610.8) ===
+Trips
+
+=== Element 1035 (x=2167.8, y=1611.2) ===
+Generate Report
+
+=== Element 1036 (x=2908.5, y=1622.2) ===
+Fleet Manager
+
+=== Element 1037 (x=3105.5, y=1622.2) ===
+✓
+
+=== Element 1038 (x=3217.5, y=1622.2) ===
+✓
+
+=== Element 1039 (x=3329.5, y=1622.2) ===
+–
+
+=== Element 1040 (x=3427.5, y=1622.2) ===
+–
+
+=== Element 1041 (x=3525.5, y=1622.2) ===
+✓
+
+=== Element 1042 (x=3759.6, y=1629.1) ===
+Discard
+
+=== Element 1043 (x=3857.1, y=1629.1) ===
+Save
+
+=== Element 1044 (x=-444.2, y=1630.2) ===
+Drivers
+
+=== Element 1045 (x=-256.2, y=1630.2) ===
+ROI = (Revenue − (Maintenance + Fuel)) / Acquisition Cost
+
+=== Element 1046 (x=461.8, y=1634.4) ===
+Recent Activity
+
+=== Element 1047 (x=2480.5, y=1640.2) ===
+CURRENCY
+
+=== Element 1048 (x=2292.5, y=1650.2) ===
+Drivers
+
+=== Element 1049 (x=-1824.2, y=1654.8) ===
+Maintenance
+
+=== Element 1050 (x=2908.5, y=1656.2) ===
+Dispatcher
+
+=== Element 1051 (x=3105.5, y=1656.2) ===
+view
+
+=== Element 1052 (x=3217.5, y=1656.2) ===
+–
+
+=== Element 1053 (x=3329.5, y=1656.2) ===
+✓
+
+=== Element 1054 (x=3427.5, y=1656.2) ===
+–
+
+=== Element 1055 (x=3525.5, y=1656.2) ===
+–
+
+=== Element 1056 (x=-256.2, y=1658.2) ===
+MONTHLY REVENUE
+
+=== Element 1057 (x=328.8, y=1658.2) ===
+TOP COSTLIEST VEHICLES
+
+=== Element 1058 (x=461.8, y=1658.4) ===
+• S. Rao submitted proof for 'Bike to Work'
+
+=== Element 1059 (x=2490.5, y=1664.2) ===
+INR (Rs)
+
+=== Element 1060 (x=-1636.2, y=1664.8) ===
+OTHER EXPENSES (TOLL / MISC)
+
+=== Element 1061 (x=-444.2, y=1674.2) ===
+Trips
+
+=== Element 1062 (x=-394.2, y=1674.4) ===
+EcoSphere — Social
+
+=== Element 1063 (x=461.8, y=1682.4) ===
+• T. Nair unlocked badge 'Water Guardian'
+
+=== Element 1064 (x=3005.0, y=1687.6) ===
+2
+Attachments
+
+=== Element 1065 (x=3470.0, y=1687.6) ===
+Logistics
+Department Budget
+
+=== Element 1066 (x=328.8, y=1688.2) ===
+TRUCK-11
+
+=== Element 1067 (x=2908.5, y=1690.2) ===
+Safety Officer
+
+=== Element 1068 (x=3105.5, y=1690.2) ===
+–
+
+=== Element 1069 (x=3217.5, y=1690.2) ===
+✓
+
+=== Element 1070 (x=3329.5, y=1690.2) ===
+view
+
+=== Element 1071 (x=3427.5, y=1690.2) ===
+–
+
+=== Element 1072 (x=3525.5, y=1690.2) ===
+–
+
+=== Element 1073 (x=2292.5, y=1694.2) ===
+Trips
+
+=== Element 1074 (x=2662.5, y=1694.4) ===
+EcoSphere — Governance
+
+=== Element 1075 (x=-1628.2, y=1694.8) ===
+TRIP
+
+=== Element 1076 (x=-1448.2, y=1694.8) ===
+VEHICLE
+
+=== Element 1077 (x=-1268.2, y=1694.8) ===
+TOLL
+
+=== Element 1078 (x=-1110.2, y=1694.8) ===
+OTHER
+
+=== Element 1079 (x=-952.2, y=1694.8) ===
+MAINT. (LINKED)
+
+=== Element 1080 (x=-726.2, y=1694.8) ===
+TOTAL
+
+=== Element 1081 (x=2480.5, y=1698.2) ===
+DISTANCE UNIT
+
+=== Element 1082 (x=2196.5, y=1698.4) ===
+🔍 Search
+
+=== Element 1083 (x=-1824.2, y=1698.8) ===
+Fuel & Expenses
+
+=== Element 1084 (x=461.8, y=1706.4) ===
+• Dept. Engineering overtook Sales on leaderboard
+
+=== Element 1085 (x=-444.2, y=1718.2) ===
+Maintenance
+
+=== Element 1086 (x=328.8, y=1722.2) ===
+MINI-03
+
+=== Element 1087 (x=2490.5, y=1722.2) ===
+Kilometers
+
+=== Element 1088 (x=2908.5, y=1724.2) ===
+Financial Analyst
+
+=== Element 1089 (x=3105.5, y=1724.2) ===
+view
+
+=== Element 1090 (x=3217.5, y=1724.2) ===
+–
+
+=== Element 1091 (x=3329.5, y=1724.2) ===
+–
+
+=== Element 1092 (x=3427.5, y=1724.2) ===
+✓
+
+=== Element 1093 (x=3525.5, y=1724.2) ===
+✓
+
+=== Element 1094 (x=89.5, y=1727.1) ===
+OUTCOME
+Measurable, gamified ESG participation
+across the organization
+
+=== Element 1095 (x=-1628.2, y=1728.8) ===
+TR001
+
+=== Element 1096 (x=-1448.2, y=1728.8) ===
+VAN-05
+
+=== Element 1097 (x=-1268.2, y=1728.8) ===
+120
+
+=== Element 1098 (x=-1110.2, y=1728.8) ===
+0
+
+=== Element 1099 (x=-952.2, y=1728.8) ===
+0
+
+=== Element 1100 (x=-716.2, y=1729.8) ===
+Available
+
+=== Element 1101 (x=-378.2, y=1733.4) ===
+Dashboard
+
+=== Element 1102 (x=2292.5, y=1738.2) ===
+Maintenance
+
+=== Element 1103 (x=2890.8, y=1739.4) ===
+Sales
+
+=== Element 1104 (x=2984.9, y=1739.4) ===
+Marketing
+
+=== Element 1105 (x=3103.8, y=1739.4) ===
+Ops
+
+=== Element 1106 (x=-1824.2, y=1742.8) ===
+Analytics
+
+=== Element 1107 (x=-181.2, y=1748.4) ===
+Search
+
+=== Element 1108 (x=-107.2, y=1748.4) ===
+Filter
+
+=== Element 1109 (x=-33.2, y=1748.4) ===
+Create
+
+=== Element 1110 (x=40.8, y=1748.4) ===
+Export
+
+=== Element 1111 (x=2678.5, y=1753.4) ===
+Dashboard
+
+=== Element 1112 (x=328.8, y=1756.2) ===
+VAN-05
+
+=== Element 1113 (x=3644.0, y=1758.0) ===
+Activity
+
+=== Element 1114 (x=-444.2, y=1762.2) ===
+Fuel & Expenses
+
+=== Element 1115 (x=-1628.2, y=1762.8) ===
+TR002
+
+=== Element 1116 (x=-1448.2, y=1762.8) ===
+TRK-12
+
+=== Element 1117 (x=-1268.2, y=1762.8) ===
+340
+
+=== Element 1118 (x=-1110.2, y=1762.8) ===
+150
+
+=== Element 1119 (x=-952.2, y=1762.8) ===
+18,000
+
+=== Element 1120 (x=-716.2, y=1763.8) ===
+Completed
+
+=== Element 1121 (x=2875.5, y=1768.4) ===
+Search
+
+=== Element 1122 (x=2949.5, y=1768.4) ===
+Filter
+
+=== Element 1123 (x=3023.5, y=1768.4) ===
+Create
+
+=== Element 1124 (x=3097.5, y=1768.4) ===
+Export
+
+=== Element 1125 (x=-378.2, y=1773.4) ===
+Environmental
+
+=== Element 1126 (x=2532.1, y=1778.2) ===
+Save changes
+
+=== Element 1127 (x=3120.0, y=1780.0) ===
+3.6 t
+
+=== Element 1128 (x=2292.5, y=1782.2) ===
+Fuel & Expenses
+
+=== Element 1129 (x=-1824.2, y=1786.8) ===
+Settings
+
+=== Element 1130 (x=3649.0, y=1790.4) ===
+Log a note or send a message…
+
+=== Element 1131 (x=2678.5, y=1793.4) ===
+Environmental
+
+=== Element 1132 (x=479.8, y=1794.4) ===
+Employee Participation
+
+=== Element 1133 (x=-188.2, y=1796.4) ===
+CSR Activities (card grid)
+
+=== Element 1134 (x=-1628.2, y=1800.8) ===
+TOTAL OPERATIONAL COST (AUTO)  =  FUEL + MAINTENANCE
+
+=== Element 1135 (x=-616.2, y=1800.8) ===
+34,070
+
+=== Element 1136 (x=2852.0, y=1802.0) ===
+DEPARTMENT
+
+=== Element 1137 (x=3120.0, y=1806.0) ===
+82%
+
+=== Element 1138 (x=-444.2, y=1806.2) ===
+Analytics
+
+=== Element 1139 (x=-378.2, y=1813.4) ===
+Social
+
+=== Element 1140 (x=2866.5, y=1814.4) ===
+Policies
+
+=== Element 1141 (x=3558.5, y=1816.4) ===
+Policy Acknowledgements
+
+=== Element 1142 (x=2292.5, y=1826.2) ===
+Analytics
+
+=== Element 1143 (x=-188.2, y=1826.4) ===
+• Title, Category, Organizer, Date
+• Points, Max Participants
+• Register button + fill status
+
+=== Element 1144 (x=2857.0, y=1826.8) ===
+Logistics
+
+=== Element 1145 (x=3644.0, y=1830.0) ===
+System  validated this transaction against fleet mileage data.
+
+=== Element 1146 (x=3120.0, y=1832.0) ===
+214
+
+=== Element 1147 (x=2678.5, y=1833.4) ===
+Social
+
+=== Element 1148 (x=1736.5, y=1842.4) ===
+Employee  |  Activity/Challenge  |  Proof  |  Approval Status  |  Points Earned  |  Completion Date
+
+=== Element 1149 (x=2866.5, y=1842.4) ===
+Title  |  Department  |  Version  |  Mandatory  |  Effective Date  |  Status
+
+=== Element 1150 (x=3558.5, y=1846.4) ===
+• % acknowledged per policy
+• Employee list + acknowledged date
+• Reminder action for pending employees
+
+=== Element 1151 (x=-444.2, y=1850.2) ===
+Settings
+
+=== Element 1152 (x=-378.2, y=1853.4) ===
+Governance
+
+=== Element 1153 (x=3644.0, y=1864.0) ===
+Today, 09:14
+
+=== Element 1154 (x=2852.0, y=1868.0) ===
+QUANTITY
+
+=== Element 1155 (x=2292.5, y=1870.2) ===
+Settings
+
+=== Element 1156 (x=2678.5, y=1873.4) ===
+Governance
+
+=== Element 1157 (x=3644.0, y=1892.0) ===
+Riya Shah  confirmed the emission factor mapping for Van #4.
+
+=== Element 1158 (x=2857.0, y=1892.8) ===
+210.00 L
+
+=== Element 1159 (x=-378.2, y=1893.4) ===
+Gamification
+
+=== Element 1160 (x=-128.2, y=1902.4) ===
+□ Challenges
+
+=== Element 1161 (x=411.8, y=1902.4) ===
++ New (from Challenges)
+
+=== Element 1162 (x=2678.5, y=1913.4) ===
+Gamification
+
+=== Element 1163 (x=2208.5, y=1922.4) ===
+□ Submissions
+
+=== Element 1164 (x=2748.5, y=1922.4) ===
+□ Leaderboard
+
+=== Element 1165 (x=3288.5, y=1922.4) ===
+□ Badges / Rewards
+
+=== Element 1166 (x=3644.0, y=1926.0) ===
+Yesterday, 17:02
+
+=== Element 1167 (x=-378.2, y=1933.4) ===
+Reports
+
+=== Element 1168 (x=2852.0, y=1934.0) ===
+FACTOR VALUE
+
+=== Element 1169 (x=2678.5, y=1953.4) ===
+Reports
+
+=== Element 1170 (x=3644.0, y=1954.0) ===
+System  created this record from Fleet Card Import — batch FC-0721.
+
+=== Element 1171 (x=2857.0, y=1958.8) ===
+2.673 kg CO₂e / L
+
+=== Element 1172 (x=-378.2, y=1973.4) ===
+Settings
+
+=== Element 1173 (x=-169.9, y=1987.2) ===
+Challenges
+
+=== Element 1174 (x=348.6, y=1987.2) ===
+Create Challenge
+
+=== Element 1175 (x=3644.0, y=1988.0) ===
+Jul 06, 08:40
+
+=== Element 1176 (x=146.8, y=1992.4) ===
++ New
+
+=== Element 1177 (x=2678.5, y=1993.4) ===
+Settings
+
+=== Element 1178 (x=-336.2, y=1999.4) ===
+Screen 2 — List View
+
+=== Element 1179 (x=2852.0, y=2000.0) ===
+STATUS
+
+=== Element 1180 (x=2141.7, y=2007.2) ===
+Submission Review
+
+=== Element 1181 (x=2703.1, y=2007.2) ===
+Leaderboard
+
+=== Element 1182 (x=3225.3, y=2007.2) ===
+Badges & Rewards
+
+=== Element 1183 (x=56.0, y=2012.0) ===
+Legend
+
+=== Element 1184 (x=2910.5, y=2019.4) ===
+Screen 3 — Form View
+
+=== Element 1185 (x=-358.2, y=2024.4) ===
+All Challenges
+
+=== Element 1186 (x=721.8, y=2024.4) ===
+Pending Approvals (6)
+
+=== Element 1187 (x=2085.0, y=2024.8) ===
+2026-07-06
+
+=== Element 1188 (x=2857.0, y=2024.8) ===
+Validated
+
+=== Element 1189 (x=11.3, y=2027.9) ===
++ New
+
+=== Element 1190 (x=185.8, y=2028.4) ===
+Title
+
+=== Element 1191 (x=130.0, y=2038.0) ===
+Primary user flow / data flow
+
+=== Element 1192 (x=-336.2, y=2040.4) ===
+Carbon Transactions: searchable, filterable record grid
+
+=== Element 1193 (x=3058.5, y=2044.4) ===
+My Badges
+
+=== Element 1194 (x=2543.2, y=2050.5) ===
+Individual
+
+=== Element 1195 (x=2661.2, y=2050.5) ===
+Department
+
+=== Element 1196 (x=3626.1, y=2050.5) ===
+📅 This Month ▾
+
+=== Element 1197 (x=195.8, y=2055.4) ===
+e.g. Bike to Work Week
+
+=== Element 1198 (x=2910.5, y=2060.4) ===
+Transaction record: ribbon, smart buttons, fields, chatter
+
+=== Element 1199 (x=130.0, y=2068.0) ===
+Sidebar navigation (click to open screen)
+
+=== Element 1200 (x=-334.2, y=2068.4) ===
+Carbon Transactions
+
+=== Element 1201 (x=-348.2, y=2070.4) ===
+🔍  Search challenges...
+
+=== Element 1202 (x=2080.0, y=2072.0) ===
+NOTES
+
+=== Element 1203 (x=185.8, y=2086.4) ===
+Category
+
+=== Element 1204 (x=411.8, y=2086.4) ===
+Difficulty
+
+=== Element 1205 (x=-334.2, y=2088.4) ===
+Auto-generated from Purchase, Expense, Fleet and Manufacturing records
+
+=== Element 1206 (x=3610.5, y=2094.4) ===
+Dept. ESG Score Comparison
+
+=== Element 1207 (x=3071.5, y=2094.9) ===
+Water
+Guardian
+
+=== Element 1208 (x=3159.0, y=2094.9) ===
+Streak
+7-Day
+
+=== Element 1209 (x=3235.5, y=2094.9) ===
+Recycler
+Pro
+
+=== Element 1210 (x=3317.5, y=2094.9) ===
+Bike
+Commuter
+
+=== Element 1211 (x=2572.5, y=2096.4) ===
+A. Sharma
+
+=== Element 1212 (x=56.0, y=2100.0) ===
+Each framed box = one screen / route. Sidebar (green shell) is persistent across all Employee & Admin views.
+
+=== Element 1213 (x=1815.4, y=2101.4) ===
+‹  1–8 / 214  ›
+
+=== Element 1214 (x=2530.5, y=2102.4) ===
+#1
+
+=== Element 1215 (x=2892.5, y=2102.4) ===
+2,140 XP
+
+=== Element 1216 (x=90.0, y=2104.0) ===
+8 selected of 214 records
+
+=== Element 1217 (x=2085.0, y=2106.1) ===
+Refuel logged via fleet card; matched automatically to Van #4 mileage record.
+
+=== Element 1218 (x=2926.5, y=2106.4) ===
+CT-00842
+
+=== Element 1219 (x=3105.6, y=2107.8) ===
+Draft
+
+=== Element 1220 (x=3172.1, y=2107.8) ===
+Confirmed
+
+=== Element 1221 (x=3261.0, y=2107.8) ===
+Validated
+
+=== Element 1222 (x=3345.5, y=2107.8) ===
+Posted
+
+=== Element 1223 (x=411.8, y=2112.4) ===
+submit proof
+
+=== Element 1224 (x=2572.5, y=2112.4) ===
+Engineering
+
+=== Element 1225 (x=195.8, y=2113.4) ===
+Mobility
+
+=== Element 1226 (x=421.8, y=2113.4) ===
+Medium
+
+=== Element 1227 (x=-350.2, y=2117.4) ===
+Title
+
+=== Element 1228 (x=-171.0, y=2117.4) ===
+Category
+
+=== Element 1229 (x=-59.0, y=2117.4) ===
+XP
+
+=== Element 1230 (x=8.2, y=2117.4) ===
+Status
+
+=== Element 1231 (x=-329.2, y=2122.5) ===
+🔍 Search reference, product…
+
+=== Element 1232 (x=-64.8, y=2122.6) ===
+All modules
+
+=== Element 1233 (x=35.0, y=2122.6) ===
+Purchase
+
+=== Element 1234 (x=119.6, y=2122.6) ===
+Expense
+
+=== Element 1235 (x=198.4, y=2122.6) ===
+Fleet
+
+=== Element 1236 (x=266.2, y=2122.6) ===
+Manufacturing
+
+=== Element 1237 (x=385.6, y=2122.6) ===
+Filters ▾
+
+=== Element 1238 (x=477.6, y=2122.6) ===
+Group by: Department
+
+=== Element 1239 (x=2099.6, y=2128.5) ===
+[ proof photo / document preview ]
+
+=== Element 1240 (x=2544.9, y=2142.5) ===
+Import
+
+=== Element 1241 (x=2634.5, y=2142.5) ===
+Export
+
+=== Element 1242 (x=2717.7, y=2142.5) ===
++ Create
+
+=== Element 1243 (x=185.8, y=2144.4) ===
+XP Points
+
+=== Element 1244 (x=411.8, y=2144.4) ===
+Duration
+
+=== Element 1245 (x=2572.5, y=2148.4) ===
+R. Iyer
+
+=== Element 1246 (x=-350.2, y=2149.4) ===
+Bike to Work Week
+
+=== Element 1247 (x=-171.0, y=2149.4) ===
+Mobility
+
+=== Element 1248 (x=-59.0, y=2149.4) ===
+150
+
+=== Element 1249 (x=8.2, y=2149.4) ===
+Live
+
+=== Element 1250 (x=80.0, y=2154.0) ===
+List View Features
+
+=== Element 1251 (x=2530.5, y=2154.4) ===
+#2
+
+=== Element 1252 (x=2892.5, y=2154.4) ===
+1,980 XP
+
+=== Element 1253 (x=3058.5, y=2162.4) ===
+Reward Catalog
+
+=== Element 1254 (x=2572.5, y=2164.4) ===
+Sales
+
+=== Element 1255 (x=2917.5, y=2166.0) ===
+561.4 kg
+Calculated CO₂e
+
+=== Element 1256 (x=3382.5, y=2166.0) ===
+Diesel, avg
+Emission Factor Used
+
+=== Element 1257 (x=195.8, y=2171.4) ===
+150
+
+=== Element 1258 (x=421.8, y=2171.4) ===
+7 days
+
+=== Element 1259 (x=-324.2, y=2172.4) ===
+☐
+
+=== Element 1260 (x=-294.2, y=2172.4) ===
+Reference
+
+=== Element 1261 (x=-194.2, y=2172.4) ===
+Module
+
+=== Element 1262 (x=-104.2, y=2172.4) ===
+Product
+
+=== Element 1263 (x=135.8, y=2172.4) ===
+Qty
+
+=== Element 1264 (x=205.8, y=2172.4) ===
+Emission Factor
+
+=== Element 1265 (x=395.8, y=2172.4) ===
+CO₂e kg
+
+=== Element 1266 (x=485.8, y=2172.4) ===
+Department
+
+=== Element 1267 (x=635.8, y=2172.4) ===
+Date
+
+=== Element 1268 (x=715.8, y=2172.4) ===
+Status
+
+=== Element 1269 (x=80.0, y=2174.0) ===
+•  Checkbox column enables bulk actions: archive, export selection, bulk status change
+•  Filter chips scope the Module field instantly; “Filters” opens advanced criteria (date range, department, status, amount)
+•  “Group by” reorganizes rows into collapsible sections (e.g. by Department or Status)
+•  List / Kanban toggle (top right, not shown) renders the same filtered dataset as cards
+•  Status pill colour-codes lifecycle: Draft (grey) → Confirmed (green) → Validated (blue) → Needs review (red)
+•  Create opens a blank Form View record; Import/Export handle CSV/XLSX bulk operations
+•  Pagination footer shows selection count and “x–y / total” with prev/next controls
+
+=== Element 1270 (x=2866.5, y=2174.4) ===
+Audits
+
+=== Element 1271 (x=3558.5, y=2176.4) ===
+Compliance Issues
+
+=== Element 1272 (x=-350.2, y=2181.4) ===
+Zero-Waste Lunch
+
+=== Element 1273 (x=-171.0, y=2181.4) ===
+Waste
+
+=== Element 1274 (x=-59.0, y=2181.4) ===
+80
+
+=== Element 1275 (x=8.2, y=2181.4) ===
+Live
+
+=== Element 1276 (x=3018.5, y=2182.4) ===
+badge unlock
+
+=== Element 1277 (x=2070.0, y=2192.0) ===
+Form View Features
+
+=== Element 1278 (x=2572.5, y=2200.4) ===
+M. Chen
+
+=== Element 1279 (x=185.8, y=2202.4) ===
+Description
+
+=== Element 1280 (x=2866.5, y=2202.4) ===
+Title  |  Department  |  Auditor  |  Due Date  |  Risk Level  |  Status
+
+=== Element 1281 (x=-324.2, y=2204.4) ===
+☐
+
+=== Element 1282 (x=-294.2, y=2204.4) ===
+CT-00842
+
+=== Element 1283 (x=-194.2, y=2204.4) ===
+Fleet
+
+=== Element 1284 (x=-104.2, y=2204.4) ===
+Diesel — Delivery Van #4
+
+=== Element 1285 (x=135.8, y=2204.4) ===
+210L
+
+=== Element 1286 (x=205.8, y=2204.4) ===
+Diesel, avg
+
+=== Element 1287 (x=395.8, y=2204.4) ===
+561.4
+
+=== Element 1288 (x=485.8, y=2204.4) ===
+Logistics
+
+=== Element 1289 (x=635.8, y=2204.4) ===
+Jul 06
+
+=== Element 1290 (x=715.8, y=2204.4) ===
+Validated
+
+=== Element 1291 (x=2530.5, y=2206.4) ===
+#3
+
+=== Element 1292 (x=2892.5, y=2206.4) ===
+1,875 XP
+
+=== Element 1293 (x=3070.5, y=2206.4) ===
+Eco Tote Bag
+
+=== Element 1294 (x=3558.5, y=2206.4) ===
+• Kanban by Severity: Low / Med / High / Critical
+• Owner + Due Date
+• Resolved issues update Governance Score
+
+=== Element 1295 (x=3426.3, y=2207.5) ===
+300 pts
+
+=== Element 1296 (x=2070.0, y=2212.0) ===
+•  Status stepper shows workflow stage; Save re-validates the emission calculation and can advance state
+•  Smart buttons are clickable shortcuts into related records (Emission Factor, Attachments, Department Budget)
+•  Tabs separate core fields from calculation trace (Calculation Details) and linked source document
+•  Measured values render in monospace (tabular figures); descriptive fields render in the UI sans font
+•  Chatter logs both system events and user notes, supports @mentions and internal-only notes
+•  Discard reverts unsaved edits without leaving the record
+
+=== Element 1297 (x=-350.2, y=2213.4) ===
+E-Waste Drive
+
+=== Element 1298 (x=-171.0, y=2213.4) ===
+Waste
+
+=== Element 1299 (x=-59.0, y=2213.4) ===
+200
+
+=== Element 1300 (x=8.2, y=2213.4) ===
+Draft
+
+=== Element 1301 (x=-188.2, y=2216.4) ===
+Diversity Dashboard
+
+=== Element 1302 (x=2572.5, y=2216.4) ===
+Marketing
+
+=== Element 1303 (x=3614.4, y=2217.7) ===
+Engineering
+
+=== Element 1304 (x=3598.5, y=2232.4) ===
+Monthly ESG Summary
+
+=== Element 1305 (x=-324.2, y=2234.4) ===
+☐
+
+=== Element 1306 (x=-294.2, y=2234.4) ===
+CT-00841
+
+=== Element 1307 (x=-194.2, y=2234.4) ===
+Purchase
+
+=== Element 1308 (x=-104.2, y=2234.4) ===
+Recycled Steel Coil
+
+=== Element 1309 (x=135.8, y=2234.4) ===
+4.2t
+
+=== Element 1310 (x=205.8, y=2234.4) ===
+Steel, recycled
+
+=== Element 1311 (x=395.8, y=2234.4) ===
+922.0
+
+=== Element 1312 (x=485.8, y=2234.4) ===
+Manufacturing
+
+=== Element 1313 (x=635.8, y=2234.4) ===
+Jul 06
+
+=== Element 1314 (x=715.8, y=2234.4) ===
+Confirmed
+
+=== Element 1315 (x=721.8, y=2236.4) ===
+Remarks:
+
+=== Element 1316 (x=1978.5, y=2238.4) ===
+Submitted by: S. Rao — Bike to Work Week
+
+=== Element 1317 (x=2926.5, y=2238.4) ===
+General Info
+
+=== Element 1318 (x=3040.5, y=2238.4) ===
+Calculation Details
+
+=== Element 1319 (x=3203.5, y=2238.4) ===
+Source Document
+
+=== Element 1320 (x=-350.2, y=2245.4) ===
+Water Audit Sprint
+
+=== Element 1321 (x=-171.0, y=2245.4) ===
+Water
+
+=== Element 1322 (x=-59.0, y=2245.4) ===
+120
+
+=== Element 1323 (x=8.2, y=2245.4) ===
+Live
+
+=== Element 1324 (x=-188.2, y=2246.4) ===
+• Gender / age / department distribution charts
+• Training completion %
+• Engagement trend over time
+
+=== Element 1325 (x=2572.5, y=2252.4) ===
+P. Fernandes
+
+=== Element 1326 (x=2530.5, y=2258.4) ===
+#4
+
+=== Element 1327 (x=2892.5, y=2258.4) ===
+1,690 XP
+
+=== Element 1328 (x=3598.5, y=2258.4) ===
+Total CO₂ Saved
+
+=== Element 1329 (x=3070.5, y=2262.4) ===
+Coffee Voucher
+
+=== Element 1330 (x=3558.5, y=2262.4) ===
+aggregate
+
+=== Element 1331 (x=3426.3, y=2263.5) ===
+500 pts
+
+=== Element 1332 (x=-324.2, y=2264.4) ===
+☐
+
+=== Element 1333 (x=-294.2, y=2264.4) ===
+CT-00840
+
+=== Element 1334 (x=-194.2, y=2264.4) ===
+Expense
+
+=== Element 1335 (x=-104.2, y=2264.4) ===
+Domestic Flight DEL-BLR
+
+=== Element 1336 (x=135.8, y=2264.4) ===
+1 trip
+
+=== Element 1337 (x=205.8, y=2264.4) ===
+Air travel
+
+=== Element 1338 (x=395.8, y=2264.4) ===
+118.5
+
+=== Element 1339 (x=485.8, y=2264.4) ===
+Sales
+
+=== Element 1340 (x=635.8, y=2264.4) ===
+Jul 05
+
+=== Element 1341 (x=715.8, y=2264.4) ===
+Confirmed
+
+=== Element 1342 (x=2478.5, y=2267.4) ===
+XP awarded
+
+=== Element 1343 (x=2572.5, y=2268.4) ===
+Engineering
+
+=== Element 1344 (x=2922.5, y=2280.4) ===
+MODULE
+
+=== Element 1345 (x=3598.5, y=2284.4) ===
+Participation Rate
+
+=== Element 1346 (x=-324.2, y=2294.4) ===
+☐
+
+=== Element 1347 (x=-294.2, y=2294.4) ===
+CT-00839
+
+=== Element 1348 (x=-194.2, y=2294.4) ===
+Manufacturing
+
+=== Element 1349 (x=-104.2, y=2294.4) ===
+Moulding Batch #221
+
+=== Element 1350 (x=135.8, y=2294.4) ===
+860u
+
+=== Element 1351 (x=205.8, y=2294.4) ===
+Electricity
+
+=== Element 1352 (x=395.8, y=2294.4) ===
+304.7
+
+=== Element 1353 (x=485.8, y=2294.4) ===
+Manufacturing
+
+=== Element 1354 (x=635.8, y=2294.4) ===
+Jul 05
+
+=== Element 1355 (x=715.8, y=2294.4) ===
+Draft
+
+=== Element 1356 (x=218.3, y=2300.5) ===
+☑ Evidence Required
+
+=== Element 1357 (x=2572.5, y=2304.4) ===
+K. Verma
+
+=== Element 1358 (x=2927.5, y=2305.2) ===
+Fleet
+
+=== Element 1359 (x=2530.5, y=2310.4) ===
+#5
+
+=== Element 1360 (x=2892.5, y=2310.4) ===
+1,510 XP
+
+=== Element 1361 (x=3598.5, y=2310.4) ===
+New Badges Unlocked
+
+=== Element 1362 (x=3070.5, y=2318.4) ===
+Extra Day Off
+
+=== Element 1363 (x=3423.3, y=2319.5) ===
+1500 pts
+
+=== Element 1364 (x=2572.5, y=2320.4) ===
+Ops
+
+=== Element 1365 (x=797.6, y=2322.2) ===
+✓ Approve
+
+=== Element 1366 (x=-324.2, y=2324.4) ===
+☐
+
+=== Element 1367 (x=-294.2, y=2324.4) ===
+CT-00838
+
+=== Element 1368 (x=-194.2, y=2324.4) ===
+Fleet
+
+=== Element 1369 (x=-104.2, y=2324.4) ===
+Petrol — Sales Fleet #2
+
+=== Element 1370 (x=135.8, y=2324.4) ===
+96L
+
+=== Element 1371 (x=205.8, y=2324.4) ===
+Petrol, avg
+
+=== Element 1372 (x=395.8, y=2324.4) ===
+220.9
+
+=== Element 1373 (x=485.8, y=2324.4) ===
+Sales
+
+=== Element 1374 (x=635.8, y=2324.4) ===
+Jul 04
+
+=== Element 1375 (x=715.8, y=2324.4) ===
+Validated
+
+=== Element 1376 (x=220.8, y=2338.2) ===
+Discard
+
+=== Element 1377 (x=365.8, y=2338.2) ===
+Publish
+
+=== Element 1378 (x=2289.9, y=2342.2) ===
+✗ Reject
+
+=== Element 1379 (x=2922.5, y=2346.4) ===
+PRODUCT / ASSET
+
+=== Element 1380 (x=721.8, y=2364.4) ===
+Queue: 5 more pending →
+
+=== Element 1381 (x=2927.5, y=2371.2) ===
+Diesel — Delivery Van #4
+
+=== Element 1382 (x=3228.8, y=2380.2) ===
+Redeem Selected
+
+=== Element 1383 (x=2922.5, y=2412.4) ===
+EMISSION FACTOR
+
+=== Element 1384 (x=20.0, y=2416.0) ===
+EcoSphere — Gamification
+
+=== Element 1385 (x=1820.0, y=2416.0) ===
+EcoSphere — Reports
+
+=== Element 1386 (x=1354.0, y=2420.0) ===
+🔍 Search
+
+=== Element 1387 (x=3154.0, y=2420.0) ===
+🔍 Search
+
+=== Element 1388 (x=2927.5, y=2437.2) ===
+Diesel, average (DEFRA 2025)
+
+=== Element 1389 (x=36.0, y=2475.0) ===
+Dashboard
+
+=== Element 1390 (x=1836.0, y=2475.0) ===
+Dashboard
+
+=== Element 1391 (x=2922.5, y=2478.4) ===
+TRANSACTION DATE
+
+=== Element 1392 (x=2026.0, y=2486.0) ===
+Report Selector
+
+=== Element 1393 (x=2346.0, y=2486.0) ===
+Filters
+
+=== Element 1394 (x=233.0, y=2490.0) ===
+Search
+
+=== Element 1395 (x=307.0, y=2490.0) ===
+Filter
+
+=== Element 1396 (x=381.0, y=2490.0) ===
+Create Challenge
+
+=== Element 1397 (x=525.0, y=2490.0) ===
+Export
+
+=== Element 1398 (x=36.0, y=2515.0) ===
+Environmental
+
+=== Element 1399 (x=1836.0, y=2515.0) ===
+Environmental
+
+=== Element 1400 (x=2026.0, y=2516.0) ===
+• Environmental Report
+• Social Report
+• Governance Report
+• Full ESG Report
+• Custom Report Builder
+
+=== Element 1401 (x=2346.0, y=2516.0) ===
+• Date range
+• Department
+• Module (E / S / G / Gamification)
+
+=== Element 1402 (x=894.0, y=2536.0) ===
+Challenge Participation
+
+=== Element 1403 (x=226.0, y=2538.0) ===
+Challenges (card grid)
+
+=== Element 1404 (x=36.0, y=2555.0) ===
+Social
+
+=== Element 1405 (x=1836.0, y=2555.0) ===
+Social
+
+=== Element 1406 (x=894.0, y=2564.0) ===
+Employee  |  Challenge  |  Progress  |  Proof  |  Approval  |  XP Awarded
+
+=== Element 1407 (x=226.0, y=2568.0) ===
+• Title, Category tag (E/S/G)
+• XP, Difficulty, Deadline
+• Evidence Required, Status
+
+=== Element 1408 (x=36.0, y=2595.0) ===
+Governance
+
+=== Element 1409 (x=1836.0, y=2595.0) ===
+Governance
+
+=== Element 1410 (x=36.0, y=2635.0) ===
+Gamification
+
+=== Element 1411 (x=1836.0, y=2635.0) ===
+Gamification
+
+=== Element 1412 (x=2346.0, y=2646.0) ===
+Report Preview
+
+=== Element 1413 (x=36.0, y=2675.0) ===
+Reports
+
+=== Element 1414 (x=1836.0, y=2675.0) ===
+Reports
+
+=== Element 1415 (x=2346.0, y=2676.0) ===
+• Charts: CO₂ trend, ESG score breakdown
+• Summary tables per module
+• Narrative auto-summary block
+
+=== Element 1416 (x=36.0, y=2715.0) ===
+Settings
+
+=== Element 1417 (x=1836.0, y=2715.0) ===
+Settings
+
+=== Element 1418 (x=78.0, y=2891.0) ===
+Screen 4 — Kanban Board
+
+=== Element 1419 (x=2068.0, y=2891.0) ===
+Design System — Shared Components & Tokens
+
+=== Element 1420 (x=78.0, y=2932.0) ===
+Challenges: lifecycle board with drag-and-drop stages
+
+=== Element 1421 (x=2068.0, y=2932.0) ===
+Reused across all four screens for consistency
+
+=== Element 1422 (x=226.0, y=2938.0) ===
+Badges
+
+=== Element 1423 (x=896.0, y=2938.0) ===
+Leaderboard
+
+=== Element 1424 (x=80.0, y=2960.0) ===
+Sustainability Challenges
+
+=== Element 1425 (x=2070.0, y=2960.0) ===
+COLOUR PILLARS
+
+=== Element 1426 (x=2370.0, y=2960.0) ===
+TYPOGRAPHY
+
+=== Element 1427 (x=2800.0, y=2960.0) ===
+STATUS PILLS
+
+=== Element 1428 (x=226.0, y=2968.0) ===
+• Icon grid: unlocked vs locked
+• Unlock rule shown on hover
+• Auto-assigned on milestone
+
+=== Element 1429 (x=896.0, y=2968.0) ===
+• Rank, employee, department, total XP
+• Top 3 highlighted
+• Filter by department / time range
+
+=== Element 1430 (x=80.0, y=2980.0) ===
+Gamified initiatives driving employee participation across E, S and G goals
+
+=== Element 1431 (x=2370.0, y=2984.0) ===
+Space Grotesk — headings & panel titles
+
+=== Element 1432 (x=2096.0, y=2985.0) ===
+Environmental
+
+=== Element 1433 (x=2812.1, y=2989.4) ===
+Draft
+
+=== Element 1434 (x=2370.0, y=3006.0) ===
+Inter — UI text, labels, body copy
+
+=== Element 1435 (x=2096.0, y=3015.0) ===
+Social
+
+=== Element 1436 (x=92.0, y=3016.0) ===
+Draft (2)
+
+=== Element 1437 (x=561.0, y=3016.0) ===
+Active (5)
+
+=== Element 1438 (x=1030.0, y=3016.0) ===
+Under Review (3)
+
+=== Element 1439 (x=1499.0, y=3016.0) ===
+Completed (2)
+
+=== Element 1440 (x=2817.6, y=3021.4) ===
+Confirmed
+
+=== Element 1441 (x=2370.0, y=3028.0) ===
+IBM Plex Mono — every measured value
+(CO₂e, XP, scores, dates, references)
+
+=== Element 1442 (x=2096.0, y=3045.0) ===
+Governance
+
+=== Element 1443 (x=100.0, y=3052.0) ===
+Zero-Waste Desk Week
+
+=== Element 1444 (x=569.0, y=3052.0) ===
+Bike-to-Work Month
+
+=== Element 1445 (x=1038.0, y=3052.0) ===
+Plastic-Free Cafeteria Pledge
+
+=== Element 1446 (x=1507.0, y=3052.0) ===
+Diversity Training Sprint
+
+=== Element 1447 (x=2817.4, y=3053.4) ===
+Validated
+
+=== Element 1448 (x=2096.0, y=3075.0) ===
+Gamification
+
+=== Element 1449 (x=178.0, y=3085.0) ===
+150 XP
+
+=== Element 1450 (x=647.0, y=3085.0) ===
+300 XP
+
+=== Element 1451 (x=1116.0, y=3085.0) ===
+120 XP
+
+=== Element 1452 (x=1585.0, y=3085.0) ===
+200 XP
+
+=== Element 1453 (x=2808.0, y=3085.4) ===
+Needs review
+
+=== Element 1454 (x=131.5, y=3087.4) ===
+E
+
+=== Element 1455 (x=600.5, y=3087.4) ===
+E
+
+=== Element 1456 (x=1069.5, y=3087.4) ===
+E
+
+=== Element 1457 (x=1538.8, y=3087.4) ===
+S
+
+=== Element 1458 (x=2096.0, y=3105.0) ===
+Risk / Alert
+
+=== Element 1459 (x=2070.0, y=3110.0) ===
+Shared Components Library
+
+=== Element 1460 (x=2353.0, y=3110.0) ===
+Export PDF
+
+=== Element 1461 (x=2455.0, y=3110.0) ===
+Export Excel
+
+=== Element 1462 (x=2571.0, y=3110.0) ===
+Share Link
+
+=== Element 1463 (x=2673.0, y=3110.0) ===
+Schedule Email
+
+=== Element 1464 (x=100.0, y=3120.0) ===
+0% complete
+
+=== Element 1465 (x=569.0, y=3120.0) ===
+62% complete
+
+=== Element 1466 (x=1038.0, y=3120.0) ===
+100% complete
+
+=== Element 1467 (x=1507.0, y=3120.0) ===
+100% complete
+
+=== Element 1468 (x=2070.0, y=3130.0) ===
+•  KPI Card — accent border, mono value, delta indicator; used on every dashboard and department scorecard
+•  Status Pill — colour-coded lifecycle/risk state; used in list rows, form ribbons and kanban cards
+•  Smart Button — clickable stat that drills into a related record; used across all Form Views
+•  Chatter Panel — log note + activity feed; attached to every record form (transactions, audits, policies, challenges)
+•  Filter Chip — quick single-field filter with an “active” state; used on every List View toolbar
+•  Rank Badge — numbered square marking table position; used in rankings and leaderboards
+•  Progress Bar — track + fill, used for goal progress, challenge completion and policy acknowledgement rate
+•  Avatar / Avatar Stack — circular initials, overflow “+N”; used in leaderboard, chatter and kanban cards
+•  Stepper / Ribbon — horizontal workflow stage indicator on record forms (Draft → Confirmed → Validated → Posted)
+•  Pagination Footer — selection count + “x–y / total” with prev/next; used on every List View
+
+=== Element 1469 (x=569.0, y=3160.0) ===
+Mentor a New Hire
+
+=== Element 1470 (x=647.0, y=3193.0) ===
+220 XP
+
+=== Element 1471 (x=600.8, y=3195.4) ===
+S
+
+=== Element 1472 (x=569.0, y=3228.0) ===
+40% complete
+
+=== Element 1473 (x=80.0, y=3450.0) ===
+Kanban Features
+
+=== Element 1474 (x=80.0, y=3470.0) ===
+•  Columns represent the challenge lifecycle: Draft → Active → Under Review → Completed; drag-and-drop moves cards
+•  Card shows pillar tag (Environmental / Social / Governance colour), XP reward and completion progress bar
+•  Avatar stack (not shown at this scale) lists enrolled participants with a “+N” overflow count
+•  Clicking a card opens the Challenge Form (title, description, XP, difficulty, evidence required, deadline)
+•  “Under Review” column feeds directly into the Admin Approvals queue for proof validation
+•  Completed cards trigger XP payout, Leaderboard refresh and Badge-unlock checks
+
+=== Element 1475 (x=2070.0, y=3530.0) ===
+Note: this file is a low-fidelity structural wireframe (Excalidraw). Colours/fonts approximate the shipped HTML prototype; drag any element in Excalidraw to restyle or extend with new screens (e.g. Environmental Goals, Compliance Issues, CSR Activities).
+
+=== Element 1476 (x=20.0, y=3616.0) ===
+EcoSphere — Settings
+
+=== Element 1477 (x=1354.0, y=3620.0) ===
+🔍 Search
+
+=== Element 1478 (x=36.0, y=3675.0) ===
+Dashboard
+
+=== Element 1479 (x=504.0, y=3684.0) ===
+Departments
+
+=== Element 1480 (x=226.0, y=3686.0) ===
+Settings Menu
+
+=== Element 1481 (x=504.0, y=3712.0) ===
+Name  |  Head  |  Employee Count  |  Linked Env. Goal  |  Status
+
+=== Element 1482 (x=36.0, y=3715.0) ===
+Environmental
+
+=== Element 1483 (x=36.0, y=3755.0) ===
+Social
+
+=== Element 1484 (x=36.0, y=3795.0) ===
+Governance
+
+=== Element 1485 (x=1068.5, y=4194.4) ===
+• General
+• Users & Roles
+• Departments
+• Emission Factor Sources
+• Notifications
+• Integrations
+• Branding
+
+=== Element 1486 (x=878.5, y=4313.4) ===
+Gamification
+
+=== Element 1487 (x=878.5, y=4353.4) ===
+Reports
+
+=== Element 1488 (x=878.5, y=4393.4) ===
+Settings
+
+=== Element 1489 (x=1348.5, y=4584.4) ===
+Department Form
+
+=== Element 1490 (x=1348.5, y=4614.4) ===
+• Name, Head, Parent Department
+• Employee list (linked)
+• Add / Edit / Archive actions
+• Linked Environmental Goals for this dept
+

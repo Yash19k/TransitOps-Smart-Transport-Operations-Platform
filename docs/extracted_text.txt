@@ -1,0 +1,4627 @@
+--- Element 0 ---
+EcoSphere ESG Platform — Full UI Wireframe & Feature Spec
+
+--- Element 1 ---
+EcoSphere — UI / Screen Map (ERP-style structure)
+
+--- Element 2 ---
+EcoSphere Challenge — ESG Engagement Platform: End-to-End Workflow
+
+--- Element 3 ---
+Shared shell (icon rail + module sidebar + topbar) wraps every screen below. Screens are reached via the view-tab bar under the topbar.
+
+--- Element 4 ---
+Color key:  Blue = Administrator   Green = Employee   Orange = System / Automation   Yellow = Decision
+
+--- Element 5 ---
+Low-fidelity wireframes of every core screen, wired together the way the app actually navigates.
+
+--- Element 6 ---
+0. Authentication (RBAC)
+
+--- Element 7 ---
+EcoSphere — Dashboard
+
+--- Element 8 ---
+ADMIN
+Create Sustainability Challenge
+(title, category, difficulty, XP, duration,
+evidence requirement)
+
+--- Element 9 ---
+🔍 Search
+
+--- Element 10 ---
+TransitOps
+
+--- Element 11 ---
+BONUS: AI-Generated
+Challenge Ideas & Suggestions
+
+--- Element 12 ---
+Shared Shell — Navigation & Topbar
+
+--- Element 13 ---
+Smart Transport Operations Platform
+
+--- Element 14 ---
+Present on every screen; only the canvas area below it changes
+
+--- Element 15 ---
+One login, four roles:
+
+--- Element 16 ---
+ICON RAIL (64px, dark) — app switcher
+
+--- Element 17 ---
+EcoSphere — Sign In
+
+--- Element 18 ---
+Dashboard
+
+--- Element 19 ---
+EMPLOYEE
+Browse Active Challenges & Join
+
+--- Element 20 ---
+Fleet Manager
+
+--- Element 21 ---
+DA
+
+--- Element 22 ---
+🌱
+
+--- Element 23 ---
+Environmental
+
+--- Element 24 ---
+Dispatcher
+
+--- Element 25 ---
+Dashboard
+
+--- Element 26 ---
+Welcome to EcoSphere
+
+--- Element 27 ---
+BONUS: Personalized
+Sustainability Recommendations
+
+--- Element 28 ---
+Social
+
+--- Element 29 ---
+Sign in to continue your ESG journey
+
+--- Element 30 ---
+Safety Officer
+
+--- Element 31 ---
+EN
+
+--- Element 32 ---
+Email
+
+--- Element 33 ---
+Governance
+
+--- Element 34 ---
+Environmental
+
+--- Element 35 ---
+EMPLOYEE
+Complete Activity & Upload Proof
+(photo / document / QR check-in)
+
+--- Element 36 ---
+Financial Analyst
+
+--- Element 37 ---
+you@company.com
+
+--- Element 38 ---
+TRANSITOPS © 2026 
+
+--- Element 39 ---
+SO
+
+--- Element 40 ---
+Gamification
+
+--- Element 41 ---
+Password
+
+--- Element 42 ---
+Social
+
+--- Element 43 ---
+BONUS: QR-Based
+Event Check-in
+
+--- Element 44 ---
+Sign in to your account
+
+--- Element 45 ---
+Reports
+
+--- Element 46 ---
+••••••••
+
+--- Element 47 ---
+Enter your credentials to continue
+
+--- Element 48 ---
+GO
+
+--- Element 49 ---
+EMAIL
+
+--- Element 50 ---
+SYSTEM
+Submission Queued for Review
+(status: pending)
+
+--- Element 51 ---
+Governance
+
+--- Element 52 ---
+Settings
+
+--- Element 53 ---
+Sign In
+
+--- Element 54 ---
+Forgot password?
+
+--- Element 55 ---
+raven.k@transitops.in
+
+--- Element 56 ---
+GA
+
+--- Element 57 ---
+PASSWORD
+
+--- Element 58 ---
+Gamification
+
+--- Element 59 ---
+ESG Score Gauge
+
+--- Element 60 ---
+Role auto-detected: Admin / Employee
+
+--- Element 61 ---
+ADMIN
+Review Submission
+Approve or Reject?
+
+--- Element 62 ---
+• Concentric E / S / G ring chart
+• Center: overall ESG score
+• Legend: E, S, G sub-scores
+
+--- Element 63 ---
+••••••••
+
+--- Element 64 ---
+RE
+
+--- Element 65 ---
+ROLE (RBAC)
+
+--- Element 66 ---
+Total CO₂ (MTD)
+
+--- Element 67 ---
+Reports
+
+--- Element 68 ---
+Reject → notify employee, request resubmission
+
+--- Element 69 ---
+• Value + unit
+• Delta vs goal pace
+
+--- Element 70 ---
+Dispatcher
+
+--- Element 71 ---
+SE
+
+--- Element 72 ---
+▾
+
+--- Element 73 ---
+Active Challenges
+
+--- Element 74 ---
+Settings
+
+--- Element 75 ---
+MODULE SIDEBAR (232px) — scoped to selected app
+
+--- Element 76 ---
+• Count
+• Closing this week
+
+--- Element 77 ---
+EcoSphere — Dashboard
+
+--- Element 78 ---
+SYSTEM
+Award XP → Check Level-Up &
+Badge / Streak Unlock
+
+--- Element 79 ---
+EcoSphere
+
+--- Element 80 ---
+EcoSphere · ESG Management
+
+--- Element 81 ---
+Compliance Alerts
+
+--- Element 82 ---
+Approve
+
+--- Element 83 ---
+Remember me
+
+--- Element 84 ---
+DASHBOARD
+
+--- Element 85 ---
+• Count
+• High-severity flag
+
+--- Element 86 ---
+Forgot password?
+
+--- Element 87 ---
+ENVIRONMENTAL
+
+--- Element 88 ---
+■ Dashboard
+
+--- Element 89 ---
+Dept. Rank Leader
+
+--- Element 90 ---
+• Emission Factors
+
+--- Element 91 ---
+□ Challenges
+
+--- Element 92 ---
+Sign In
+
+--- Element 93 ---
+• Product ESG Profiles
+
+--- Element 94 ---
+□ My Challenges
+
+--- Element 95 ---
+• Department name
+• Score
+
+--- Element 96 ---
+• Carbon Transactions  214
+
+--- Element 97 ---
+□ Submissions
+
+--- Element 98 ---
+Access is scoped by role after login:
+
+--- Element 99 ---
+Carbon Transactions
+
+--- Element 100 ---
+• Environmental Goals
+
+--- Element 101 ---
+□ Leaderboard
+
+--- Element 102 ---
+• Fleet Manager → Fleet, Maintenance
+
+--- Element 103 ---
+□ Badges
+
+--- Element 104 ---
+SOCIAL
+
+--- Element 105 ---
+Reference  |  Module  |  Product  |  Dept  |  Date  |  CO₂  |  Status
+
+--- Element 106 ---
+• Dispatcher → Dashboard, Trips
+
+--- Element 107 ---
+□ Rewards
+
+--- Element 108 ---
+• CSR Activities
+
+--- Element 109 ---
+• Safety Officer → Drivers, Compliance
+
+--- Element 110 ---
+• Employee Participation
+
+--- Element 111 ---
+• Financial Analyst → Fuel & Expenses, Analytics
+
+--- Element 112 ---
+• Diversity Dashboard
+
+--- Element 113 ---
+GOVERNANCE
+
+--- Element 114 ---
+Error state
+
+--- Element 115 ---
+• Policies
+
+--- Element 116 ---
+❌ Invalid credentials.
+
+--- Element 117 ---
+• Policy Acknowledgements
+
+--- Element 118 ---
+Organization ESG Overview
+
+--- Element 119 ---
+Account locked after 5
+
+--- Element 120 ---
+• Audits
+
+--- Element 121 ---
+failed attempts.
+
+--- Element 122 ---
+This Month ▾
+
+--- Element 123 ---
+• Compliance Issues  3
+
+--- Element 124 ---
+Environmental Goals
+
+--- Element 125 ---
+GAMIFICATION
+
+--- Element 126 ---
+1. Dashboard
+
+--- Element 127 ---
+Overall ESG Score
+
+--- Element 128 ---
+• Challenges  12
+
+--- Element 129 ---
+• Target vs current CO₂ per dept
+• Progress bar per goal
+• Deadline & status
+
+--- Element 130 ---
+• Badges
+
+--- Element 131 ---
+78 / 100
+
+--- Element 132 ---
+TransitOps
+
+--- Element 133 ---
+• Leaderboard
+
+--- Element 134 ---
+Compliance Alerts
+
+--- Element 135 ---
+SYSTEM
+
+--- Element 136 ---
+Dashboard
+
+--- Element 137 ---
+Active Participants
+
+--- Element 138 ---
+Fleet
+
+--- Element 139 ---
+• Reports
+
+--- Element 140 ---
+• Severity dot + title
+• Source ref (audit/policy/txn)
+• Sorted by severity
+
+--- Element 141 ---
+1,248
+
+--- Element 142 ---
+• Settings
+
+--- Element 143 ---
+Drivers
+
+--- Element 144 ---
+CO₂ Saved (mo.)
+
+--- Element 145 ---
+TOPBAR
+
+--- Element 146 ---
+Trips
+
+--- Element 147 ---
+Leaderboard
+
+--- Element 148 ---
+3.6 t
+
+--- Element 149 ---
+Maintenance
+
+--- Element 150 ---
+• Rank, avatar, name, dept
+• XP total
+• Top 3 highlighted
+
+--- Element 151 ---
+Fuel & Expenses
+
+--- Element 152 ---
+EcoSphere › Dashboard
+
+--- Element 153 ---
+Challenges Live
+
+--- Element 154 ---
+Analytics
+
+--- Element 155 ---
+14
+
+--- Element 156 ---
+Settings
+
+--- Element 157 ---
+🔍  Search records, references, employees…
+
+--- Element 158 ---
+Open Challenges
+
+--- Element 159 ---
+Participation Trend (30 days)
+
+--- Element 160 ---
+• Category tag (E/S/G)
+• Title + deadline
+• XP reward
+
+--- Element 161 ---
+🔔
+
+--- Element 162 ---
+Search...
+
+--- Element 163 ---
+Raven K.
+
+--- Element 164 ---
+EcoSphere — Environmental
+
+--- Element 165 ---
+⚙
+
+--- Element 166 ---
+Dispatcher
+
+--- Element 167 ---
+🔍 Search
+
+--- Element 168 ---
+RS
+
+--- Element 169 ---
+VIEW TABS (per app, e.g. Environmental → Carbon Transactions)
+
+--- Element 170 ---
+RK
+
+--- Element 171 ---
+FILTERS
+
+--- Element 172 ---
+Dashboard
+
+--- Element 173 ---
+Dashboard
+
+--- Element 174 ---
+Vehicle Type: All
+
+--- Element 175 ---
+Carbon Transactions
+
+--- Element 176 ---
+▾
+
+--- Element 177 ---
+Environmental
+
+--- Element 178 ---
+Transaction · CT-00842
+
+--- Element 179 ---
+Status: All
+
+--- Element 180 ---
+Social
+
+--- Element 181 ---
+▾
+
+--- Element 182 ---
+Challenges Board
+
+--- Element 183 ---
+Governance
+
+--- Element 184 ---
+Shell Features
+
+--- Element 185 ---
+Region: All
+
+--- Element 186 ---
+•  Icon rail = primary app switcher; active app highlighted with left accent bar
+•  Module sidebar tree is scoped to the selected app and shows live record/alert counts (e.g. 214, 3)
+•  Breadcrumb reads App › current view/record; always reflects the active tab
+•  Global search queries across references, products, employees and policies at once
+•  Notification bell badges unread approvals, compliance alerts and mentions
+•  Avatar opens account menu: profile, company switch, log out
+•  View-tab bar lets a user jump between an app's Dashboard, List, Form and Kanban without leaving the module
+
+--- Element 187 ---
+▾
+
+--- Element 188 ---
+Top Contributors
+
+--- Element 189 ---
+Gamification
+
+--- Element 190 ---
+1. A. Sharma — 2,140 XP
+
+--- Element 191 ---
+2. R. Iyer — 1,980 XP
+
+--- Element 192 ---
+Reports
+
+--- Element 193 ---
+3. M. Chen — 1,875 XP
+
+--- Element 194 ---
+ACTIVE VEHICLES
+
+--- Element 195 ---
+Screen 1 — Dashboard
+
+--- Element 196 ---
+4. P. Fernandes — 1,690 XP
+
+--- Element 197 ---
+53
+
+--- Element 198 ---
+ESG Overview: live KPIs, trend, alerts, rankings
+
+--- Element 199 ---
+Settings
+
+--- Element 200 ---
+ESG Overview
+
+--- Element 201 ---
+Live figures across environmental, social, governance and engagement data
+
+--- Element 202 ---
+AVAILABLE VEHICLES
+
+--- Element 203 ---
+Search
+
+--- Element 204 ---
+42
+
+--- Element 205 ---
+Total CO₂e
+482.6 t
+↓ 6.2% vs last month
+
+--- Element 206 ---
+Filter
+
+--- Element 207 ---
+ESG Score
+78 / 100
+↑ 4 pts this quarter
+
+--- Element 208 ---
+VEHICLES IN
+MAINTENANCE
+
+--- Element 209 ---
+Group By
+
+--- Element 210 ---
+Generate Report
+
+--- Element 211 ---
+05
+
+--- Element 212 ---
+Goal Progress
+63%
+Target 900t by Mar
+
+--- Element 213 ---
+Create
+
+--- Element 214 ---
+Active Challenges
+12
+340 participating
+
+--- Element 215 ---
+ACTIVE TRIPS
+
+--- Element 216 ---
+Import
+
+--- Element 217 ---
+18
+
+--- Element 218 ---
+Compliance Alerts
+3
+1 high-risk, due 4d
+
+--- Element 219 ---
+Export
+
+--- Element 220 ---
+Sign in success
+
+--- Element 221 ---
+CO₂ vs Target — 6-month bar chart
+(Jan-Jun bars + target line overlay)
+
+--- Element 222 ---
+PENDING TRIPS
+
+--- Element 223 ---
+List/Kanban
+
+--- Element 224 ---
+09
+
+--- Element 225 ---
+Compliance Alerts
+
+--- Element 226 ---
+Emission Factors
+
+--- Element 227 ---
+Fleet fuel-card data missing — Logistics
+
+--- Element 228 ---
+DRIVERS ON DUTY
+
+--- Element 229 ---
+High · Audit A-114 · due Jul 12
+
+--- Element 230 ---
+Products
+
+--- Element 231 ---
+26
+
+--- Element 232 ---
+Policy v3.2 acknowledgement < 80%
+
+--- Element 233 ---
+Carbon Transactions
+
+--- Element 234 ---
+Medium · Governance · due Jul 18
+
+--- Element 235 ---
+FLEET UTILIZATION
+
+--- Element 236 ---
+Environmental Goals
+
+--- Element 237 ---
+81%
+
+--- Element 238 ---
+Manufacturing emission factor outdated
+
+--- Element 239 ---
+RECENT TRIPS
+
+--- Element 240 ---
+TRIP
+
+--- Element 241 ---
+Medium · Environmental · due Jul 22
+
+--- Element 242 ---
+Carbon Transactions
+
+--- Element 243 ---
+Reference  |  Module  |  Product  |  Qty  |  Emission Factor  |  CO₂  |  Dept  |  Date  |  Status
+
+--- Element 244 ---
+VEHICLE
+
+--- Element 245 ---
+Department ESG Ranking — table
+Rank | Dept | Env | Social | Gov | Total
+1  R&D            88  81  90  86
+2  HQ Operations  79  85  88  84
+3  Sales           74  80  77  77
+4  Manufacturing   61  70  75  69
+5  Logistics       58  66  64  63
+
+--- Element 246 ---
+DRIVER
+
+--- Element 247 ---
+STATUS
+
+--- Element 248 ---
+Challenge Leaderboard — top 5
+1  Anita Nair     R&D            3,240 XP
+2  Rahul Khanna   HQ Operations  2,910 XP
+3  Sara Peters    Sales          2,705 XP
+4  Marcus Jain    Manufacturing  2,410 XP
+5  Lena Torres    Logistics      2,190 XP
+
+--- Element 249 ---
+ETA
+
+--- Element 250 ---
+Dashboard Features
+
+--- Element 251 ---
+•  KPI cards: colour-coded left border per pillar, mono-set numeric value, up/down delta with colour meaning (green=good, red=needs attention)
+•  Bar chart compares monthly CO₂e against the active environmental goal target line
+•  Alerts ranked by risk (red=high, amber=medium) each with owner module and due date; click-through to the Compliance Issue record
+•  Department ranking table sortable by any score column; rank badge highlights top performer
+•  Leaderboard pulls live XP totals from Challenge Participation; avatar + department shown per employee
+•  “View report / See all” links on every panel deep-link to the corresponding List View, filtered
+
+--- Element 252 ---
+TR001
+
+--- Element 253 ---
+VAN-05
+
+--- Element 254 ---
+Alex
+
+--- Element 255 ---
+On Trip
+
+--- Element 256 ---
+Environmental Goals
+
+--- Element 257 ---
+45 min
+
+--- Element 258 ---
+• Target vs current CO₂ per dept
+• Progress bars
+• Deadline & status flags
+• Compares against Carbon Transactions
+
+--- Element 259 ---
+TR002
+
+--- Element 260 ---
+TRK-12
+
+--- Element 261 ---
+Record Form (on row click)
+
+--- Element 262 ---
+John
+
+--- Element 263 ---
+• Smart buttons: Related Products, linked Transactions
+• Status ribbon: Draft / Validated / Archived
+• Chatter: activity log & internal notes
+
+--- Element 264 ---
+Completed
+
+--- Element 265 ---
+—
+
+--- Element 266 ---
+TR003
+
+--- Element 267 ---
+🔍 Search
+
+--- Element 268 ---
+MINI-08
+
+--- Element 269 ---
+Priya
+
+--- Element 270 ---
+Dispatched
+
+--- Element 271 ---
+1h 10m
+
+--- Element 272 ---
+TR006
+
+--- Element 273 ---
+—
+
+--- Element 274 ---
+—
+
+--- Element 275 ---
+Import
+
+--- Element 276 ---
+Draft
+
+--- Element 277 ---
+Awaiting vehicle
+
+--- Element 278 ---
+Export
+
+--- Element 279 ---
+VEHICLE STATUS
+
+--- Element 280 ---
++ Create
+
+--- Element 281 ---
+Available
+
+--- Element 282 ---
+On Trip
+
+--- Element 283 ---
+In Shop
+
+--- Element 284 ---
+Retired
+
+--- Element 285 ---
+2. Vehicle Registry
+
+--- Element 286 ---
+TransitOps
+
+--- Element 287 ---
+Dashboard
+
+--- Element 288 ---
+Fleet
+
+--- Element 289 ---
+Drivers
+
+--- Element 290 ---
+Employee  |  Activity/Challenge  |  Proof  |  Approval Status  |  Points Earned  |  Completion Date
+
+--- Element 291 ---
+Trips
+
+--- Element 292 ---
+Maintenance
+
+--- Element 293 ---
+Fuel & Expenses
+
+--- Element 294 ---
+Analytics
+
+--- Element 295 ---
+Settings
+
+--- Element 296 ---
+Search...
+
+--- Element 297 ---
+Raven K.
+
+--- Element 298 ---
+Submission Review
+
+--- Element 299 ---
+Dispatcher
+
+--- Element 300 ---
+RK
+
+--- Element 301 ---
+[ proof photo / document preview ]
+
+--- Element 302 ---
+EcoSphere — Governance
+
+--- Element 303 ---
++ Add Vehicle
+
+--- Element 304 ---
+Submitted by: S. Rao — Bike to Work Week
+
+--- Element 305 ---
+🔍 Search
+
+--- Element 306 ---
+Type: All
+
+--- Element 307 ---
+▾
+
+--- Element 308 ---
+Dashboard
+
+--- Element 309 ---
+Status: All
+
+--- Element 310 ---
+▾
+
+--- Element 311 ---
+Environmental
+
+--- Element 312 ---
+✗ Reject
+
+--- Element 313 ---
+Social
+
+--- Element 314 ---
+Search reg. no...
+
+--- Element 315 ---
+REG. NO. (UNIQUE)
+
+--- Element 316 ---
+NAME/MODEL
+
+--- Element 317 ---
+Governance
+
+--- Element 318 ---
+TYPE
+
+--- Element 319 ---
+CAPACITY
+
+--- Element 320 ---
+ODOMETER
+
+--- Element 321 ---
+Gamification
+
+--- Element 322 ---
+Leaderboard
+
+--- Element 323 ---
+ACQ. COST
+
+--- Element 324 ---
+Reports
+
+--- Element 325 ---
+STATUS
+
+--- Element 326 ---
+Individual
+
+--- Element 327 ---
+Settings
+
+--- Element 328 ---
+GJ01AB4521
+
+--- Element 329 ---
+VAN-05
+
+--- Element 330 ---
+Department
+
+--- Element 331 ---
+Van
+
+--- Element 332 ---
+Search
+
+--- Element 333 ---
+#1
+
+--- Element 334 ---
+500 kg
+
+--- Element 335 ---
+A. Sharma
+
+--- Element 336 ---
+74,000
+
+--- Element 337 ---
+Engineering
+
+--- Element 338 ---
+Filter
+
+--- Element 339 ---
+6,20,000
+
+--- Element 340 ---
+2,140 XP
+
+--- Element 341 ---
+Create
+
+--- Element 342 ---
+Available
+
+--- Element 343 ---
+#2
+
+--- Element 344 ---
+Export
+
+--- Element 345 ---
+R. Iyer
+
+--- Element 346 ---
+GJ01AB9981
+
+--- Element 347 ---
+Sales
+
+--- Element 348 ---
+TRUCK-11
+
+--- Element 349 ---
+Truck
+
+--- Element 350 ---
+Policies
+
+--- Element 351 ---
+1,980 XP
+
+--- Element 352 ---
+Title  |  Department  |  Version  |  Mandatory  |  Effective Date  |  Status
+
+--- Element 353 ---
+5 Ton
+
+--- Element 354 ---
+#3
+
+--- Element 355 ---
+182,000
+
+--- Element 356 ---
+M. Chen
+
+--- Element 357 ---
+24,50,000
+
+--- Element 358 ---
+Marketing
+
+--- Element 359 ---
+1,875 XP
+
+--- Element 360 ---
+On Trip
+
+--- Element 361 ---
+8 selected of 214 records
+
+--- Element 362 ---
+#4
+
+--- Element 363 ---
+GJ01AB1120
+
+--- Element 364 ---
+MINI-03
+
+--- Element 365 ---
+P. Fernandes
+
+--- Element 366 ---
+‹  1–8 / 214  ›
+
+--- Element 367 ---
+Engineering
+
+--- Element 368 ---
+Mini
+
+--- Element 369 ---
+1,690 XP
+
+--- Element 370 ---
+List View Features
+
+--- Element 371 ---
+1 Ton
+
+--- Element 372 ---
+Policy Acknowledgements
+
+--- Element 373 ---
+•  Checkbox column enables bulk actions: archive, export selection, bulk status change
+•  Filter chips scope the Module field instantly; “Filters” opens advanced criteria (date range, department, status, amount)
+•  “Group by” reorganizes rows into collapsible sections (e.g. by Department or Status)
+•  List / Kanban toggle (top right, not shown) renders the same filtered dataset as cards
+•  Status pill colour-codes lifecycle: Draft (grey) → Confirmed (green) → Validated (blue) → Needs review (red)
+•  Create opens a blank Form View record; Import/Export handle CSV/XLSX bulk operations
+•  Pagination footer shows selection count and “x–y / total” with prev/next controls
+
+--- Element 374 ---
+66,000
+
+--- Element 375 ---
+• % acknowledged per policy
+• Employee list + acknowledged date
+• Reminder action for pending employees
+
+--- Element 376 ---
+#5
+
+--- Element 377 ---
+4,10,000
+
+--- Element 378 ---
+K. Verma
+
+--- Element 379 ---
+In Shop
+
+--- Element 380 ---
+Audits
+
+--- Element 381 ---
+Ops
+
+--- Element 382 ---
+Title  |  Department  |  Auditor  |  Due Date  |  Risk Level  |  Status
+
+--- Element 383 ---
+Screen 3 — Form View
+
+--- Element 384 ---
+1,510 XP
+
+--- Element 385 ---
+Transaction record: ribbon, smart buttons, fields, chatter
+
+--- Element 386 ---
+GJ01AB0087
+
+--- Element 387 ---
+VAN-09
+
+--- Element 388 ---
+CT-00842
+
+--- Element 389 ---
+Van
+
+--- Element 390 ---
+750 kg
+
+--- Element 391 ---
+Draft
+
+--- Element 392 ---
+241,900
+
+--- Element 393 ---
+5,90,000
+
+--- Element 394 ---
+Badges & Rewards
+
+--- Element 395 ---
+Confirmed
+
+--- Element 396 ---
+My Badges
+
+--- Element 397 ---
+Retired
+
+--- Element 398 ---
+Validated
+
+--- Element 399 ---
+Water
+Guardian
+
+--- Element 400 ---
+Compliance Issues
+
+--- Element 401 ---
+Rule: Registration No. must be unique · Retired/In Shop vehicles are hidden from Trip Dispatcher
+
+--- Element 402 ---
+Posted
+
+--- Element 403 ---
+• Kanban by Severity: Low / Med / High / Critical
+• Owner + Due Date
+• Resolved issues update Governance Score
+
+--- Element 404 ---
+3. Drivers & Safety Profiles
+
+--- Element 405 ---
+Streak
+7-Day
+
+--- Element 406 ---
+Discard
+
+--- Element 407 ---
+Recycler
+Pro
+
+--- Element 408 ---
+EcoSphere — Gamification
+
+--- Element 409 ---
+TransitOps
+
+--- Element 410 ---
+Dashboard
+
+--- Element 411 ---
+Save
+
+--- Element 412 ---
+🔍 Search
+
+--- Element 413 ---
+Fleet
+
+--- Element 414 ---
+Bike
+Commuter
+
+--- Element 415 ---
+561.4 kg
+Calculated CO₂e
+
+--- Element 416 ---
+Reward Catalog
+
+--- Element 417 ---
+Drivers
+
+--- Element 418 ---
+Dashboard
+
+--- Element 419 ---
+Diesel, avg
+Emission Factor Used
+
+--- Element 420 ---
+Eco Tote Bag
+
+--- Element 421 ---
+Trips
+
+--- Element 422 ---
+Maintenance
+
+--- Element 423 ---
+300 pts
+
+--- Element 424 ---
+2
+Attachments
+
+--- Element 425 ---
+Environmental
+
+--- Element 426 ---
+Fuel & Expenses
+
+--- Element 427 ---
+Analytics
+
+--- Element 428 ---
+Social
+
+--- Element 429 ---
+Logistics
+Department Budget
+
+--- Element 430 ---
+Coffee Voucher
+
+--- Element 431 ---
+Settings
+
+--- Element 432 ---
+500 pts
+
+--- Element 433 ---
+General Info
+
+--- Element 434 ---
+Governance
+
+--- Element 435 ---
+Search...
+
+--- Element 436 ---
+Calculation Details
+
+--- Element 437 ---
+Source Document
+
+--- Element 438 ---
+Raven K.
+
+--- Element 439 ---
+Extra Day Off
+
+--- Element 440 ---
+Gamification
+
+--- Element 441 ---
+1500 pts
+
+--- Element 442 ---
+MODULE
+
+--- Element 443 ---
+Dispatcher
+
+--- Element 444 ---
+Reports
+
+--- Element 445 ---
+Redeem Selected
+
+--- Element 446 ---
+Fleet
+
+--- Element 447 ---
+RK
+
+--- Element 448 ---
+Settings
+
+--- Element 449 ---
+DEPARTMENT
+
+--- Element 450 ---
++ Add Driver
+
+--- Element 451 ---
+DRIVER
+
+--- Element 452 ---
+Logistics
+
+--- Element 453 ---
+Search
+
+--- Element 454 ---
+PRODUCT / ASSET
+
+--- Element 455 ---
+LICENSE NO.
+
+--- Element 456 ---
+CATEGORY
+
+--- Element 457 ---
+Filter
+
+--- Element 458 ---
+Diesel — Delivery Van #4
+
+--- Element 459 ---
+EXPIRY
+
+--- Element 460 ---
+QUANTITY
+
+--- Element 461 ---
+Reports
+
+--- Element 462 ---
+CONTACT
+
+--- Element 463 ---
+Create Challenge
+
+--- Element 464 ---
+TRIP COMPL.
+
+--- Element 465 ---
+210.00 L
+
+--- Element 466 ---
+📅 This Month ▾
+
+--- Element 467 ---
+SAFETY
+
+--- Element 468 ---
+Export
+
+--- Element 469 ---
+EMISSION FACTOR
+
+--- Element 470 ---
+STATUS
+
+--- Element 471 ---
+Export ⬇
+
+--- Element 472 ---
+Diesel, average (DEFRA 2025)
+
+--- Element 473 ---
+Alex
+
+--- Element 474 ---
+Challenges (card grid)
+
+--- Element 475 ---
+FACTOR VALUE
+
+--- Element 476 ---
+DL-88213
+
+--- Element 477 ---
+Dept. ESG Score Comparison
+
+--- Element 478 ---
+• Title, Category tag (E/S/G)
+• XP, Difficulty, Deadline
+• Evidence Required, Status
+
+--- Element 479 ---
+LMV
+
+--- Element 480 ---
+2.673 kg CO₂e / L
+
+--- Element 481 ---
+Engineering
+
+--- Element 482 ---
+12/2028
+
+--- Element 483 ---
+Challenge Participation
+
+--- Element 484 ---
+TRANSACTION DATE
+
+--- Element 485 ---
+98765xxxxx
+
+--- Element 486 ---
+Sales
+
+--- Element 487 ---
+Employee  |  Challenge  |  Progress  |  Proof  |  Approval  |  XP Awarded
+
+--- Element 488 ---
+96%
+
+--- Element 489 ---
+2026-07-06
+
+--- Element 490 ---
+Available
+
+--- Element 491 ---
+STATUS
+
+--- Element 492 ---
+Marketing
+
+--- Element 493 ---
+Ops
+
+--- Element 494 ---
+Validated
+
+--- Element 495 ---
+Available
+
+--- Element 496 ---
+NOTES
+
+--- Element 497 ---
+Monthly ESG Summary
+
+--- Element 498 ---
+Total CO₂ Saved
+
+--- Element 499 ---
+John
+
+--- Element 500 ---
+Refuel logged via fleet card; matched automatically to Van #4 mileage record.
+
+--- Element 501 ---
+3.6 t
+
+--- Element 502 ---
+DL-44120
+
+--- Element 503 ---
+Participation Rate
+
+--- Element 504 ---
+HMV
+
+--- Element 505 ---
+Activity
+
+--- Element 506 ---
+82%
+
+--- Element 507 ---
+03/2025 EXPIRED
+
+--- Element 508 ---
+New Badges Unlocked
+
+--- Element 509 ---
+Badges
+
+--- Element 510 ---
+98220xxxxx
+
+--- Element 511 ---
+214
+
+--- Element 512 ---
+Log a note or send a message…
+
+--- Element 513 ---
+• Icon grid: unlocked vs locked
+• Unlock rule shown on hover
+• Auto-assigned on milestone
+
+--- Element 514 ---
+81%
+
+--- Element 515 ---
+System  validated this transaction against fleet mileage data.
+
+--- Element 516 ---
+Suspended
+
+--- Element 517 ---
+Today, 09:14
+
+--- Element 518 ---
+Riya Shah  confirmed the emission factor mapping for Van #4.
+
+--- Element 519 ---
+Leaderboard
+
+--- Element 520 ---
+Yesterday, 17:02
+
+--- Element 521 ---
+• Rank, employee, department, total XP
+• Top 3 highlighted
+• Filter by department / time range
+
+--- Element 522 ---
+Suspended
+
+--- Element 523 ---
+System  created this record from Fleet Card Import — batch FC-0721.
+
+--- Element 524 ---
+Jul 06, 08:40
+
+--- Element 525 ---
+Priya
+
+--- Element 526 ---
+□ Submissions
+
+--- Element 527 ---
+Form View Features
+
+--- Element 528 ---
+EcoSphere — Reports
+
+--- Element 529 ---
+DL-77031
+
+--- Element 530 ---
+□ Leaderboard
+
+--- Element 531 ---
+•  Status stepper shows workflow stage; Save re-validates the emission calculation and can advance state
+•  Smart buttons are clickable shortcuts into related records (Emission Factor, Attachments, Department Budget)
+•  Tabs separate core fields from calculation trace (Calculation Details) and linked source document
+•  Measured values render in monospace (tabular figures); descriptive fields render in the UI sans font
+•  Chatter logs both system events and user notes, supports @mentions and internal-only notes
+•  Discard reverts unsaved edits without leaving the record
+
+--- Element 532 ---
+LMV
+
+--- Element 533 ---
+🔍 Search
+
+--- Element 534 ---
+08/2027
+
+--- Element 535 ---
+□ Badges / Rewards
+
+--- Element 536 ---
+99110xxxxx
+
+--- Element 537 ---
+99%
+
+--- Element 538 ---
+Screen 4 — Kanban Board
+
+--- Element 539 ---
+Dashboard
+
+--- Element 540 ---
+□ Reports
+
+--- Element 541 ---
+Challenges: lifecycle board with drag-and-drop stages
+
+--- Element 542 ---
+On Trip
+
+--- Element 543 ---
+Sustainability Challenges
+
+--- Element 544 ---
+Environmental
+
+--- Element 545 ---
+Gamified initiatives driving employee participation across E, S and G goals
+
+--- Element 546 ---
+On Trip
+
+--- Element 547 ---
+Social
+
+--- Element 548 ---
+Draft (2)
+
+--- Element 549 ---
+Suresh
+
+--- Element 550 ---
+XP awarded
+
+--- Element 551 ---
+Governance
+
+--- Element 552 ---
+DL-90045
+
+--- Element 553 ---
+Zero-Waste Desk Week
+
+--- Element 554 ---
+HMV
+
+--- Element 555 ---
+badge unlock
+
+--- Element 556 ---
+Gamification
+
+--- Element 557 ---
+01/2027
+
+--- Element 558 ---
+97440xxxxx
+
+--- Element 559 ---
+E
+
+--- Element 560 ---
+aggregate
+
+--- Element 561 ---
+150 XP
+
+--- Element 562 ---
+88%
+
+--- Element 563 ---
+Reports
+
+--- Element 564 ---
+Available
+
+--- Element 565 ---
+Legend
+
+--- Element 566 ---
+0% complete
+
+--- Element 567 ---
+Settings
+
+--- Element 568 ---
+Off Duty
+
+--- Element 569 ---
+Primary user flow / data flow
+
+--- Element 570 ---
+Active (5)
+
+--- Element 571 ---
+Report Selector
+
+--- Element 572 ---
+TOGGLE STATUS
+
+--- Element 573 ---
+Sidebar navigation (click to open screen)
+
+--- Element 574 ---
+• Environmental Report
+• Social Report
+• Governance Report
+• Full ESG Report
+• Custom Report Builder
+
+--- Element 575 ---
+Bike-to-Work Month
+
+--- Element 576 ---
+Each framed box = one screen / route. Sidebar (green shell) is persistent across all Employee & Admin views.
+
+--- Element 577 ---
+Available
+
+--- Element 578 ---
+Filters
+
+--- Element 579 ---
+E
+
+--- Element 580 ---
+• Date range
+• Department
+• Module (E / S / G / Gamification)
+
+--- Element 581 ---
+300 XP
+
+--- Element 582 ---
+On Trip
+
+--- Element 583 ---
+Off Duty
+
+--- Element 584 ---
+Report Preview
+
+--- Element 585 ---
+62% complete
+
+--- Element 586 ---
+• Charts: CO₂ trend, ESG score breakdown
+• Summary tables per module
+• Narrative auto-summary block
+
+--- Element 587 ---
+Suspended
+
+--- Element 588 ---
+Mentor a New Hire
+
+--- Element 589 ---
+Rule: Expired license or Suspended status → blocked from trip assignment
+
+--- Element 590 ---
+Export PDF
+
+--- Element 591 ---
+S
+
+--- Element 592 ---
+4. Trip Dispatcher
+
+--- Element 593 ---
+220 XP
+
+--- Element 594 ---
+Export Excel
+
+--- Element 595 ---
+TransitOps
+
+--- Element 596 ---
+Dashboard
+
+--- Element 597 ---
+Share Link
+
+--- Element 598 ---
+40% complete
+
+--- Element 599 ---
+Fleet
+
+--- Element 600 ---
+Drivers
+
+--- Element 601 ---
+Under Review (3)
+
+--- Element 602 ---
+Schedule Email
+
+--- Element 603 ---
+Trips
+
+--- Element 604 ---
+Maintenance
+
+--- Element 605 ---
+Fuel & Expenses
+
+--- Element 606 ---
+Plastic-Free Cafeteria Pledge
+
+--- Element 607 ---
+EcoSphere — Settings
+
+--- Element 608 ---
+Analytics
+
+--- Element 609 ---
+E
+
+--- Element 610 ---
+Settings
+
+--- Element 611 ---
+120 XP
+
+--- Element 612 ---
+🔍 Search
+
+--- Element 613 ---
+Search...
+
+--- Element 614 ---
+Dashboard
+
+--- Element 615 ---
+100% complete
+
+--- Element 616 ---
+Raven K.
+
+--- Element 617 ---
+Dispatcher
+
+--- Element 618 ---
+Completed (2)
+
+--- Element 619 ---
+Environmental
+
+--- Element 620 ---
+Social
+
+--- Element 621 ---
+Diversity Training Sprint
+
+--- Element 622 ---
+RK
+
+--- Element 623 ---
+TRIP LIFECYCLE
+
+--- Element 624 ---
+Governance
+
+--- Element 625 ---
+S
+
+--- Element 626 ---
+200 XP
+
+--- Element 627 ---
+Draft
+
+--- Element 628 ---
+Gamification
+
+--- Element 629 ---
+Reports
+
+--- Element 630 ---
+100% complete
+
+--- Element 631 ---
+Dispatched
+
+--- Element 632 ---
+Kanban Features
+
+--- Element 633 ---
+•  Columns represent the challenge lifecycle: Draft → Active → Under Review → Completed; drag-and-drop moves cards
+•  Card shows pillar tag (Environmental / Social / Governance colour), XP reward and completion progress bar
+•  Avatar stack (not shown at this scale) lists enrolled participants with a “+N” overflow count
+•  Clicking a card opens the Challenge Form (title, description, XP, difficulty, evidence required, deadline)
+•  “Under Review” column feeds directly into the Admin Approvals queue for proof validation
+•  Completed cards trigger XP payout, Leaderboard refresh and Badge-unlock checks
+
+--- Element 634 ---
+Completed
+
+--- Element 635 ---
+Settings
+
+--- Element 636 ---
+Settings Menu
+
+--- Element 637 ---
+Design System — Shared Components & Tokens
+
+--- Element 638 ---
+Cancelled
+
+--- Element 639 ---
+• General
+• Users & Roles
+• Departments
+• Emission Factor Sources
+• Notifications
+• Integrations
+• Branding
+
+--- Element 640 ---
+Reused across all four screens for consistency
+
+--- Element 641 ---
+CREATE TRIP
+
+--- Element 642 ---
+SOURCE
+
+--- Element 643 ---
+COLOUR PILLARS
+
+--- Element 644 ---
+Departments
+
+--- Element 645 ---
+Environmental
+
+--- Element 646 ---
+Name  |  Head  |  Employee Count  |  Linked Env. Goal  |  Status
+
+--- Element 647 ---
+Gandhinagar Depot
+
+--- Element 648 ---
+DESTINATION
+
+--- Element 649 ---
+Social
+
+--- Element 650 ---
+Ahmedabad Hub
+
+--- Element 651 ---
+Governance
+
+--- Element 652 ---
+VEHICLE (AVAILABLE ONLY)
+
+--- Element 653 ---
+VAN-05 - 500 kg capacity
+
+--- Element 654 ---
+Gamification
+
+--- Element 655 ---
+DRIVER (AVAILABLE ONLY)
+
+--- Element 656 ---
+Risk / Alert
+
+--- Element 657 ---
+Alex
+
+--- Element 658 ---
+TYPOGRAPHY
+
+--- Element 659 ---
+Department Form
+
+--- Element 660 ---
+Space Grotesk — headings & panel titles
+
+--- Element 661 ---
+CARGO WEIGHT (KG)
+
+--- Element 662 ---
+• Name, Head, Parent Department
+• Employee list (linked)
+• Add / Edit / Archive actions
+• Linked Environmental Goals for this dept
+
+--- Element 663 ---
+Inter — UI text, labels, body copy
+
+--- Element 664 ---
+EcoSphere — ESG Platform Wireframes
+
+--- Element 665 ---
+IBM Plex Mono — every measured value
+(CO₂e, XP, scores, dates, references)
+
+--- Element 666 ---
+700
+
+--- Element 667 ---
+PLANNED DISTANCE (KM)
+
+--- Element 668 ---
+STATUS PILLS
+
+--- Element 669 ---
+One frame per navigation tab — boxes are low-fidelity placeholders describing what each area shows.
+
+--- Element 670 ---
+Draft
+
+--- Element 671 ---
+38
+
+--- Element 672 ---
+Vehicle Capacity: 500 kg
+
+--- Element 673 ---
+Confirmed
+
+--- Element 674 ---
+Cargo Weight: 700 kg
+
+--- Element 675 ---
+❌ Capacity exceeded by 200 kg — dispatch blocked
+
+--- Element 676 ---
+Validated
+
+--- Element 677 ---
+Needs review
+
+--- Element 678 ---
+Dispatch (disabled)
+
+--- Element 679 ---
+Shared Components Library
+
+--- Element 680 ---
+•  KPI Card — accent border, mono value, delta indicator; used on every dashboard and department scorecard
+•  Status Pill — colour-coded lifecycle/risk state; used in list rows, form ribbons and kanban cards
+•  Smart Button — clickable stat that drills into a related record; used across all Form Views
+•  Chatter Panel — log note + activity feed; attached to every record form (transactions, audits, policies, challenges)
+•  Filter Chip — quick single-field filter with an “active” state; used on every List View toolbar
+•  Rank Badge — numbered square marking table position; used in rankings and leaderboards
+•  Progress Bar — track + fill, used for goal progress, challenge completion and policy acknowledgement rate
+•  Avatar / Avatar Stack — circular initials, overflow “+N”; used in leaderboard, chatter and kanban cards
+•  Stepper / Ribbon — horizontal workflow stage indicator on record forms (Draft → Confirmed → Validated → Posted)
+•  Pagination Footer — selection count + “x–y / total” with prev/next; used on every List View
+
+--- Element 681 ---
+Cancel
+
+--- Element 682 ---
+Note: this file is a low-fidelity structural wireframe (Excalidraw). Colours/fonts approximate the shipped HTML prototype; drag any element in Excalidraw to restyle or extend with new screens (e.g. Environmental Goals, Compliance Issues, CSR Activities).
+
+--- Element 683 ---
+LIVE BOARD
+
+--- Element 684 ---
+TR001
+
+--- Element 685 ---
+VAN-05 / ALEX
+
+--- Element 686 ---
+Gandhinagar Depot -> Ahmedabad Hub
+
+--- Element 687 ---
+Dispatched
+
+--- Element 688 ---
+45 min
+
+--- Element 689 ---
+TR004
+
+--- Element 690 ---
+TRUCK-04 / SURESH
+
+--- Element 691 ---
+Vatva Industrial Area -> Sanand Warehouse
+
+--- Element 692 ---
+Draft
+
+--- Element 693 ---
+Awaiting driver
+
+--- Element 694 ---
+TR006
+
+--- Element 695 ---
+Unassigned
+
+--- Element 696 ---
+Mansa -> Kalol Depot
+
+--- Element 697 ---
+Cancelled
+
+--- Element 698 ---
+Vehicle went to shop
+
+--- Element 699 ---
+On Complete: odometer -> fuel log -> expenses -> Vehicle & Driver Available
+
+--- Element 700 ---
+5. Maintenance
+
+--- Element 701 ---
+TransitOps
+
+--- Element 702 ---
+Dashboard
+
+--- Element 703 ---
+Fleet
+
+--- Element 704 ---
+Drivers
+
+--- Element 705 ---
+Trips
+
+--- Element 706 ---
+Maintenance
+
+--- Element 707 ---
+Fuel & Expenses
+
+--- Element 708 ---
+Analytics
+
+--- Element 709 ---
+Settings
+
+--- Element 710 ---
+Search...
+
+--- Element 711 ---
+Raven K.
+
+--- Element 712 ---
+Dispatcher
+
+--- Element 713 ---
+RK
+
+--- Element 714 ---
+LOG SERVICE RECORD
+
+--- Element 715 ---
+VEHICLE
+
+--- Element 716 ---
+VAN-05
+
+--- Element 717 ---
+SERVICE TYPE
+
+--- Element 718 ---
+Oil Change
+
+--- Element 719 ---
+COST
+
+--- Element 720 ---
+2500
+
+--- Element 721 ---
+DATE
+
+--- Element 722 ---
+07/07/2026
+
+--- Element 723 ---
+STATUS
+
+--- Element 724 ---
+Active
+
+--- Element 725 ---
+Save
+
+--- Element 726 ---
+Available
+
+--- Element 727 ---
+creating active record
+
+--- Element 728 ---
+In Shop
+
+--- Element 729 ---
+In Shop
+
+--- Element 730 ---
+closing record (not retired)
+
+--- Element 731 ---
+Available
+
+--- Element 732 ---
+
+
+--- Element 733 ---
+Note: In Shop vehicles are removed from the dispatch pool.
+
+--- Element 734 ---
+SERVICE LOG
+
+--- Element 735 ---
+VEHICLE
+
+--- Element 736 ---
+SERVICE
+
+--- Element 737 ---
+COST
+
+--- Element 738 ---
+STATUS
+
+--- Element 739 ---
+VAN-05
+
+--- Element 740 ---
+Oil Change
+
+--- Element 741 ---
+2,500
+
+--- Element 742 ---
+In Shop
+
+--- Element 743 ---
+TRUCK-11
+
+--- Element 744 ---
+Engine Repair
+
+--- Element 745 ---
+18,000
+
+--- Element 746 ---
+Completed
+
+--- Element 747 ---
+MINI-03
+
+--- Element 748 ---
+Tyre Replace
+
+--- Element 749 ---
+6,200
+
+--- Element 750 ---
+In Shop
+
+--- Element 751 ---
+6. Fuel & Expense Management
+
+--- Element 752 ---
+TransitOps
+
+--- Element 753 ---
+Dashboard
+
+--- Element 754 ---
+Fleet
+
+--- Element 755 ---
+Drivers
+
+--- Element 756 ---
+Trips
+
+--- Element 757 ---
+Maintenance
+
+--- Element 758 ---
+Fuel & Expenses
+
+--- Element 759 ---
+Analytics
+
+--- Element 760 ---
+Settings
+
+--- Element 761 ---
+Search...
+
+--- Element 762 ---
+Raven K.
+
+--- Element 763 ---
+Dispatcher
+
+--- Element 764 ---
+RK
+
+--- Element 765 ---
+FUEL LOGS
+
+--- Element 766 ---
++ Log Fuel
+
+--- Element 767 ---
++ Add Expense
+
+--- Element 768 ---
+VEHICLE
+
+--- Element 769 ---
+DATE
+
+--- Element 770 ---
+LITERS
+
+--- Element 771 ---
+FUEL COST
+
+--- Element 772 ---
+VAN-05
+
+--- Element 773 ---
+05 Jul 2026
+
+--- Element 774 ---
+42 L
+
+--- Element 775 ---
+3,150
+
+--- Element 776 ---
+TRUCK-11
+
+--- Element 777 ---
+06 Jul 2026
+
+--- Element 778 ---
+110 L
+
+--- Element 779 ---
+8,400
+
+--- Element 780 ---
+MINI-08
+
+--- Element 781 ---
+06 Jul 2026
+
+--- Element 782 ---
+28 L
+
+--- Element 783 ---
+2,050
+
+--- Element 784 ---
+OTHER EXPENSES (TOLL / MISC)
+
+--- Element 785 ---
+TRIP
+
+--- Element 786 ---
+VEHICLE
+
+--- Element 787 ---
+TOLL
+
+--- Element 788 ---
+OTHER
+
+--- Element 789 ---
+MAINT. (LINKED)
+
+--- Element 790 ---
+TOTAL
+
+--- Element 791 ---
+TR001
+
+--- Element 792 ---
+VAN-05
+
+--- Element 793 ---
+120
+
+--- Element 794 ---
+0
+
+--- Element 795 ---
+0
+
+--- Element 796 ---
+Available
+
+--- Element 797 ---
+TR002
+
+--- Element 798 ---
+TRK-12
+
+--- Element 799 ---
+340
+
+--- Element 800 ---
+150
+
+--- Element 801 ---
+18,000
+
+--- Element 802 ---
+Completed
+
+--- Element 803 ---
+TOTAL OPERATIONAL COST (AUTO)  =  FUEL + MAINTENANCE
+
+--- Element 804 ---
+34,070
+
+--- Element 805 ---
+SYSTEM
+Update Leaderboard, Department
+Ranking & Live Dashboard KPIs
+
+--- Element 806 ---
+BONUS: Carbon Savings Estimation +
+Dept vs Dept Competitions
+
+--- Element 807 ---
+BONUS: Achievement Animation +
+Email / In-App Notification
+
+--- Element 808 ---
+□ Employees
+
+--- Element 809 ---
+□ Departments
+
+--- Element 810 ---
+□ Reports
+
+--- Element 811 ---
+SYSTEM
+Aggregate into Reports:
+Org-wide ESG Score & CO₂ Impact
+
+--- Element 812 ---
+□ Settings
+
+--- Element 813 ---
+OUTCOME
+Measurable, gamified ESG participation
+across the organization
+
+--- Element 814 ---
+Quick Actions
+
+--- Element 815 ---
++ Create Challenge
+
+--- Element 816 ---
+Review Submissions
+
+--- Element 817 ---
+Recent Activity
+
+--- Element 818 ---
+• S. Rao submitted proof for 'Bike to Work'
+
+--- Element 819 ---
+• T. Nair unlocked badge 'Water Guardian'
+
+--- Element 820 ---
+• Dept. Engineering overtook Sales on leaderboard
+
+--- Element 821 ---
+Challenges
+
+--- Element 822 ---
+All Challenges
+
+--- Element 823 ---
++ New
+
+--- Element 824 ---
+🔍  Search challenges...
+
+--- Element 825 ---
+Title
+
+--- Element 826 ---
+Category
+
+--- Element 827 ---
+XP
+
+--- Element 828 ---
+Status
+
+--- Element 829 ---
+Bike to Work Week
+
+--- Element 830 ---
+Mobility
+
+--- Element 831 ---
+150
+
+--- Element 832 ---
+Screen 2 — List View
+
+--- Element 833 ---
+Live
+
+--- Element 834 ---
+Carbon Transactions: searchable, filterable record grid
+
+--- Element 835 ---
+Zero-Waste Lunch
+
+--- Element 836 ---
+Carbon Transactions
+
+--- Element 837 ---
+Auto-generated from Purchase, Expense, Fleet and Manufacturing records
+
+--- Element 838 ---
+Waste
+
+--- Element 839 ---
+80
+
+--- Element 840 ---
+Live
+
+--- Element 841 ---
+🔍 Search reference, product…
+
+--- Element 842 ---
+All modules
+
+--- Element 843 ---
+E-Waste Drive
+
+--- Element 844 ---
+Waste
+
+--- Element 845 ---
+200
+
+--- Element 846 ---
+Purchase
+
+--- Element 847 ---
+EcoSphere — Social
+
+--- Element 848 ---
+Draft
+
+--- Element 849 ---
+Expense
+
+--- Element 850 ---
+Water Audit Sprint
+
+--- Element 851 ---
+Water
+
+--- Element 852 ---
+Fleet
+
+--- Element 853 ---
+120
+
+--- Element 854 ---
+Dashboard
+
+--- Element 855 ---
+Live
+
+--- Element 856 ---
+Manufacturing
+
+--- Element 857 ---
+Environmental
+
+--- Element 858 ---
+Filters ▾
+
+--- Element 859 ---
+Group by: Department
+
+--- Element 860 ---
+Social
+
+--- Element 861 ---
+Governance
+
+--- Element 862 ---
+Create Challenge
+
+--- Element 863 ---
+Gamification
+
+--- Element 864 ---
+Title
+
+--- Element 865 ---
+Reports
+
+--- Element 866 ---
+e.g. Bike to Work Week
+
+--- Element 867 ---
+☐
+
+--- Element 868 ---
+Settings
+
+--- Element 869 ---
+Category
+
+--- Element 870 ---
+Reference
+
+--- Element 871 ---
+Module
+
+--- Element 872 ---
+Mobility
+
+--- Element 873 ---
+Difficulty
+
+--- Element 874 ---
+Product
+
+--- Element 875 ---
+Search
+
+--- Element 876 ---
+Qty
+
+--- Element 877 ---
+Medium
+
+--- Element 878 ---
+Emission Factor
+
+--- Element 879 ---
+Filter
+
+--- Element 880 ---
+CO₂e kg
+
+--- Element 881 ---
+XP Points
+
+--- Element 882 ---
+Create
+
+--- Element 883 ---
+Department
+
+--- Element 884 ---
+Date
+
+--- Element 885 ---
+150
+
+--- Element 886 ---
+Duration
+
+--- Element 887 ---
+Status
+
+--- Element 888 ---
+Export
+
+--- Element 889 ---
+☐
+
+--- Element 890 ---
+7 days
+
+--- Element 891 ---
+Description
+
+--- Element 892 ---
+CT-00842
+
+--- Element 893 ---
+CSR Activities (card grid)
+
+--- Element 894 ---
+Fleet
+
+--- Element 895 ---
+• Title, Category, Organizer, Date
+• Points, Max Participants
+• Register button + fill status
+
+--- Element 896 ---
+Diesel — Delivery Van #4
+
+--- Element 897 ---
+210L
+
+--- Element 898 ---
+Employee Participation
+
+--- Element 899 ---
+☑ Evidence Required
+
+--- Element 900 ---
+Diesel, avg
+
+--- Element 901 ---
+Discard
+
+--- Element 902 ---
+561.4
+
+--- Element 903 ---
+Logistics
+
+--- Element 904 ---
+Publish
+
+--- Element 905 ---
+Jul 06
+
+--- Element 906 ---
+Validated
+
+--- Element 907 ---
+☐
+
+--- Element 908 ---
+CT-00841
+
+--- Element 909 ---
+Purchase
+
+--- Element 910 ---
+Recycled Steel Coil
+
+--- Element 911 ---
+Diversity Dashboard
+
+--- Element 912 ---
+4.2t
+
+--- Element 913 ---
+• Gender / age / department distribution charts
+• Training completion %
+• Engagement trend over time
+
+--- Element 914 ---
+Steel, recycled
+
+--- Element 915 ---
+Pending Approvals (6)
+
+--- Element 916 ---
+922.0
+
+--- Element 917 ---
+Manufacturing
+
+--- Element 918 ---
+Jul 06
+
+--- Element 919 ---
+Confirmed
+
+--- Element 920 ---
+Remarks:
+
+--- Element 921 ---
+☐
+
+--- Element 922 ---
+CT-00840
+
+--- Element 923 ---
+Expense
+
+--- Element 924 ---
+✓ Approve
+
+--- Element 925 ---
+Domestic Flight DEL-BLR
+
+--- Element 926 ---
+1 trip
+
+--- Element 927 ---
+Queue: 5 more pending →
+
+--- Element 928 ---
+Air travel
+
+--- Element 929 ---
+118.5
+
+--- Element 930 ---
+Sales
+
+--- Element 931 ---
+Jul 05
+
+--- Element 932 ---
+Confirmed
+
+--- Element 933 ---
+☐
+
+--- Element 934 ---
+CT-00839
+
+--- Element 935 ---
+Manufacturing
+
+--- Element 936 ---
+Moulding Batch #221
+
+--- Element 937 ---
+860u
+
+--- Element 938 ---
+Electricity
+
+--- Element 939 ---
+304.7
+
+--- Element 940 ---
+Manufacturing
+
+--- Element 941 ---
+Jul 05
+
+--- Element 942 ---
+Draft
+
+--- Element 943 ---
+☐
+
+--- Element 944 ---
+CT-00838
+
+--- Element 945 ---
+Fleet
+
+--- Element 946 ---
+Petrol — Sales Fleet #2
+
+--- Element 947 ---
+96L
+
+--- Element 948 ---
+Petrol, avg
+
+--- Element 949 ---
+220.9
+
+--- Element 950 ---
+Sales
+
+--- Element 951 ---
+Jul 04
+
+--- Element 952 ---
+Validated
+
+--- Element 953 ---
+□ Challenges
+
+--- Element 954 ---
++ New (from Challenges)
+
+--- Element 955 ---
++ New
+
+--- Element 956 ---
+submit proof
+
+--- Element 957 ---
+7. Reports & Analytics
+
+--- Element 958 ---
+TransitOps
+
+--- Element 959 ---
+Dashboard
+
+--- Element 960 ---
+Fleet
+
+--- Element 961 ---
+Drivers
+
+--- Element 962 ---
+Trips
+
+--- Element 963 ---
+Maintenance
+
+--- Element 964 ---
+Fuel & Expenses
+
+--- Element 965 ---
+Analytics
+
+--- Element 966 ---
+Settings
+
+--- Element 967 ---
+Search...
+
+--- Element 968 ---
+Raven K.
+
+--- Element 969 ---
+Dispatcher
+
+--- Element 970 ---
+RK
+
+--- Element 971 ---
+Export CSV
+
+--- Element 972 ---
+FUEL EFFICIENCY
+
+--- Element 973 ---
+8.4 km/l
+
+--- Element 974 ---
+FLEET UTILIZATION
+
+--- Element 975 ---
+81%
+
+--- Element 976 ---
+OPERATIONAL COST
+
+--- Element 977 ---
+34,070
+
+--- Element 978 ---
+VEHICLE ROI
+
+--- Element 979 ---
+14.2%
+
+--- Element 980 ---
+ROI = (Revenue − (Maintenance + Fuel)) / Acquisition Cost
+
+--- Element 981 ---
+MONTHLY REVENUE
+
+--- Element 982 ---
+TOP COSTLIEST VEHICLES
+
+--- Element 983 ---
+TRUCK-11
+
+--- Element 984 ---
+MINI-03
+
+--- Element 985 ---
+VAN-05
+
+--- Element 986 ---
+
+
+--- Element 987 ---
+
+
+--- Element 988 ---
+
+
+--- Element 989 ---
+8. Settings & RBAC
+
+--- Element 990 ---
+TransitOps
+
+--- Element 991 ---
+Dashboard
+
+--- Element 992 ---
+Fleet
+
+--- Element 993 ---
+Drivers
+
+--- Element 994 ---
+Trips
+
+--- Element 995 ---
+Maintenance
+
+--- Element 996 ---
+Fuel & Expenses
+
+--- Element 997 ---
+Analytics
+
+--- Element 998 ---
+Settings
+
+--- Element 999 ---
+Search...
+
+--- Element 1000 ---
+Raven K.
+
+--- Element 1001 ---
+Dispatcher
+
+--- Element 1002 ---
+RK
+
+--- Element 1003 ---
+GENERAL
+
+--- Element 1004 ---
+DEPOT NAME
+
+--- Element 1005 ---
+Gandhinagar Depot GJ4
+
+--- Element 1006 ---
+CURRENCY
+
+--- Element 1007 ---
+INR (Rs)
+
+--- Element 1008 ---
+DISTANCE UNIT
+
+--- Element 1009 ---
+Kilometers
+
+--- Element 1010 ---
+Save changes
+
+--- Element 1011 ---
+ROLE-BASED ACCESS (RBAC)
+
+--- Element 1012 ---
+ROLE
+
+--- Element 1013 ---
+FLEET
+
+--- Element 1014 ---
+DRIVERS
+
+--- Element 1015 ---
+TRIPS
+
+--- Element 1016 ---
+FUEL/EXP.
+
+--- Element 1017 ---
+ANALYTICS
+
+--- Element 1018 ---
+Fleet Manager
+
+--- Element 1019 ---
+✓
+
+--- Element 1020 ---
+✓
+
+--- Element 1021 ---
+–
+
+--- Element 1022 ---
+–
+
+--- Element 1023 ---
+✓
+
+--- Element 1024 ---
+Dispatcher
+
+--- Element 1025 ---
+view
+
+--- Element 1026 ---
+–
+
+--- Element 1027 ---
+✓
+
+--- Element 1028 ---
+–
+
+--- Element 1029 ---
+–
+
+--- Element 1030 ---
+Safety Officer
+
+--- Element 1031 ---
+–
+
+--- Element 1032 ---
+✓
+
+--- Element 1033 ---
+view
+
+--- Element 1034 ---
+–
+
+--- Element 1035 ---
+–
+
+--- Element 1036 ---
+Financial Analyst
+
+--- Element 1037 ---
+view
+
+--- Element 1038 ---
+–
+
+--- Element 1039 ---
+–
+
+--- Element 1040 ---
+✓
+
+--- Element 1041 ---
+✓
+
+--- Element 1042 ---
+0. Authentication (RBAC)
+
+--- Element 1043 ---
+TransitOps
+
+--- Element 1044 ---
+Smart Transport Operations Platform
+
+--- Element 1045 ---
+One login, four roles:
+
+--- Element 1046 ---
+Fleet Manager
+
+--- Element 1047 ---
+Dispatcher
+
+--- Element 1048 ---
+Safety Officer
+
+--- Element 1049 ---
+Financial Analyst
+
+--- Element 1050 ---
+TRANSITOPS © 2026 · RBAC ENABLED
+
+--- Element 1051 ---
+Sign in to your account
+
+--- Element 1052 ---
+Enter your credentials to continue
+
+--- Element 1053 ---
+EMAIL
+
+--- Element 1054 ---
+Raven.k@transitops.in
+
+--- Element 1055 ---
+PASSWORD
+
+--- Element 1056 ---
+••••••••
+
+--- Element 1057 ---
+ROLE (RBAC)
+
+--- Element 1058 ---
+Dispatcher
+
+--- Element 1059 ---
+▾
+
+--- Element 1060 ---
+Remember me
+
+--- Element 1061 ---
+Forgot password?
+
+--- Element 1062 ---
+Sign In
+
+--- Element 1063 ---
+Access is scoped by role after login:
+
+--- Element 1064 ---
+• Fleet Manager → Fleet, Maintenance
+
+--- Element 1065 ---
+• Dispatcher → Dashboard, Trips
+
+--- Element 1066 ---
+• Safety Officer → Drivers, Compliance
+
+--- Element 1067 ---
+• Financial Analyst → Fuel & Expenses, Analytics
+
+--- Element 1068 ---
+Error state
+
+--- Element 1069 ---
+❌ Invalid credentials.
+
+--- Element 1070 ---
+Account locked after 5
+
+--- Element 1071 ---
+failed attempts.
+
+--- Element 1072 ---
+1. Dashboard
+
+--- Element 1073 ---
+TransitOps
+
+--- Element 1074 ---
+Dashboard
+
+--- Element 1075 ---
+Fleet
+
+--- Element 1076 ---
+Drivers
+
+--- Element 1077 ---
+Trips
+
+--- Element 1078 ---
+Maintenance
+
+--- Element 1079 ---
+Fuel & Expenses
+
+--- Element 1080 ---
+Analytics
+
+--- Element 1081 ---
+Settings
+
+--- Element 1082 ---
+Search...
+
+--- Element 1083 ---
+Raven K.
+
+--- Element 1084 ---
+Dispatcher
+
+--- Element 1085 ---
+RK
+
+--- Element 1086 ---
+FILTERS
+
+--- Element 1087 ---
+Vehicle Type: All
+
+--- Element 1088 ---
+▾
+
+--- Element 1089 ---
+Status: All
+
+--- Element 1090 ---
+▾
+
+--- Element 1091 ---
+Region: All
+
+--- Element 1092 ---
+▾
+
+--- Element 1093 ---
+ACTIVE VEHICLES
+
+--- Element 1094 ---
+53
+
+--- Element 1095 ---
+AVAILABLE VEHICLES
+
+--- Element 1096 ---
+42
+
+--- Element 1097 ---
+VEHICLES IN
+MAINTENANCE
+
+--- Element 1098 ---
+05
+
+--- Element 1099 ---
+ACTIVE TRIPS
+
+--- Element 1100 ---
+18
+
+--- Element 1101 ---
+PENDING TRIPS
+
+--- Element 1102 ---
+09
+
+--- Element 1103 ---
+DRIVERS ON DUTY
+
+--- Element 1104 ---
+26
+
+--- Element 1105 ---
+FLEET UTILIZATION
+
+--- Element 1106 ---
+81%
+
+--- Element 1107 ---
+RECENT TRIPS
+
+--- Element 1108 ---
+TRIP
+
+--- Element 1109 ---
+VEHICLE
+
+--- Element 1110 ---
+DRIVER
+
+--- Element 1111 ---
+STATUS
+
+--- Element 1112 ---
+ETA
+
+--- Element 1113 ---
+TR001
+
+--- Element 1114 ---
+VAN-05
+
+--- Element 1115 ---
+Alex
+
+--- Element 1116 ---
+On Trip
+
+--- Element 1117 ---
+45 min
+
+--- Element 1118 ---
+TR002
+
+--- Element 1119 ---
+TRK-12
+
+--- Element 1120 ---
+John
+
+--- Element 1121 ---
+Completed
+
+--- Element 1122 ---
+—
+
+--- Element 1123 ---
+TR003
+
+--- Element 1124 ---
+MINI-08
+
+--- Element 1125 ---
+Priya
+
+--- Element 1126 ---
+Dispatched
+
+--- Element 1127 ---
+1h 10m
+
+--- Element 1128 ---
+TR006
+
+--- Element 1129 ---
+—
+
+--- Element 1130 ---
+—
+
+--- Element 1131 ---
+Draft
+
+--- Element 1132 ---
+Awaiting vehicle
+
+--- Element 1133 ---
+VEHICLE STATUS
+
+--- Element 1134 ---
+Available
+
+--- Element 1135 ---
+On Trip
+
+--- Element 1136 ---
+In Shop
+
+--- Element 1137 ---
+Retired
+
+--- Element 1138 ---
+2. Vehicle Registry
+
+--- Element 1139 ---
+TransitOps
+
+--- Element 1140 ---
+Dashboard
+
+--- Element 1141 ---
+Fleet
+
+--- Element 1142 ---
+Drivers
+
+--- Element 1143 ---
+Trips
+
+--- Element 1144 ---
+Maintenance
+
+--- Element 1145 ---
+Fuel & Expenses
+
+--- Element 1146 ---
+Analytics
+
+--- Element 1147 ---
+Settings
+
+--- Element 1148 ---
+Search...
+
+--- Element 1149 ---
+Raven K.
+
+--- Element 1150 ---
+Dispatcher
+
+--- Element 1151 ---
+RK
+
+--- Element 1152 ---
++ Add Vehicle
+
+--- Element 1153 ---
+Type: All
+
+--- Element 1154 ---
+▾
+
+--- Element 1155 ---
+Status: All
+
+--- Element 1156 ---
+▾
+
+--- Element 1157 ---
+Search reg. no...
+
+--- Element 1158 ---
+REG. NO. (UNIQUE)
+
+--- Element 1159 ---
+NAME/MODEL
+
+--- Element 1160 ---
+TYPE
+
+--- Element 1161 ---
+CAPACITY
+
+--- Element 1162 ---
+ODOMETER
+
+--- Element 1163 ---
+ACQ. COST
+
+--- Element 1164 ---
+STATUS
+
+--- Element 1165 ---
+GJ01AB4521
+
+--- Element 1166 ---
+VAN-05
+
+--- Element 1167 ---
+Van
+
+--- Element 1168 ---
+500 kg
+
+--- Element 1169 ---
+74,000
+
+--- Element 1170 ---
+6,20,000
+
+--- Element 1171 ---
+Available
+
+--- Element 1172 ---
+GJ01AB9981
+
+--- Element 1173 ---
+TRUCK-11
+
+--- Element 1174 ---
+Truck
+
+--- Element 1175 ---
+5 Ton
+
+--- Element 1176 ---
+182,000
+
+--- Element 1177 ---
+24,50,000
+
+--- Element 1178 ---
+On Trip
+
+--- Element 1179 ---
+GJ01AB1120
+
+--- Element 1180 ---
+MINI-03
+
+--- Element 1181 ---
+Mini
+
+--- Element 1182 ---
+1 Ton
+
+--- Element 1183 ---
+66,000
+
+--- Element 1184 ---
+4,10,000
+
+--- Element 1185 ---
+In Shop
+
+--- Element 1186 ---
+GJ01AB0087
+
+--- Element 1187 ---
+VAN-09
+
+--- Element 1188 ---
+Van
+
+--- Element 1189 ---
+750 kg
+
+--- Element 1190 ---
+241,900
+
+--- Element 1191 ---
+5,90,000
+
+--- Element 1192 ---
+Retired
+
+--- Element 1193 ---
+Rule: Registration No. must be unique · Retired/In Shop vehicles are hidden from Trip Dispatcher
+
+--- Element 1194 ---
+3. Drivers & Safety Profiles
+
+--- Element 1195 ---
+TransitOps
+
+--- Element 1196 ---
+Dashboard
+
+--- Element 1197 ---
+Fleet
+
+--- Element 1198 ---
+Drivers
+
+--- Element 1199 ---
+Trips
+
+--- Element 1200 ---
+Maintenance
+
+--- Element 1201 ---
+Fuel & Expenses
+
+--- Element 1202 ---
+Analytics
+
+--- Element 1203 ---
+Settings
+
+--- Element 1204 ---
+Search...
+
+--- Element 1205 ---
+Raven K.
+
+--- Element 1206 ---
+Dispatcher
+
+--- Element 1207 ---
+RK
+
+--- Element 1208 ---
++ Add Driver
+
+--- Element 1209 ---
+DRIVER
+
+--- Element 1210 ---
+LICENSE NO.
+
+--- Element 1211 ---
+CATEGORY
+
+--- Element 1212 ---
+EXPIRY
+
+--- Element 1213 ---
+CONTACT
+
+--- Element 1214 ---
+TRIP COMPL.
+
+--- Element 1215 ---
+SAFETY
+
+--- Element 1216 ---
+STATUS
+
+--- Element 1217 ---
+Alex
+
+--- Element 1218 ---
+DL-88213
+
+--- Element 1219 ---
+LMV
+
+--- Element 1220 ---
+12/2028
+
+--- Element 1221 ---
+98765xxxxx
+
+--- Element 1222 ---
+96%
+
+--- Element 1223 ---
+Available
+
+--- Element 1224 ---
+Available
+
+--- Element 1225 ---
+John
+
+--- Element 1226 ---
+DL-44120
+
+--- Element 1227 ---
+HMV
+
+--- Element 1228 ---
+03/2025 EXPIRED
+
+--- Element 1229 ---
+98220xxxxx
+
+--- Element 1230 ---
+81%
+
+--- Element 1231 ---
+Suspended
+
+--- Element 1232 ---
+Suspended
+
+--- Element 1233 ---
+Priya
+
+--- Element 1234 ---
+DL-77031
+
+--- Element 1235 ---
+LMV
+
+--- Element 1236 ---
+08/2027
+
+--- Element 1237 ---
+99110xxxxx
+
+--- Element 1238 ---
+99%
+
+--- Element 1239 ---
+On Trip
+
+--- Element 1240 ---
+On Trip
+
+--- Element 1241 ---
+Suresh
+
+--- Element 1242 ---
+DL-90045
+
+--- Element 1243 ---
+HMV
+
+--- Element 1244 ---
+01/2027
+
+--- Element 1245 ---
+97440xxxxx
+
+--- Element 1246 ---
+88%
+
+--- Element 1247 ---
+Available
+
+--- Element 1248 ---
+Off Duty
+
+--- Element 1249 ---
+TOGGLE STATUS
+
+--- Element 1250 ---
+Available
+
+--- Element 1251 ---
+On Trip
+
+--- Element 1252 ---
+Off Duty
+
+--- Element 1253 ---
+Suspended
+
+--- Element 1254 ---
+Rule: Expired license or Suspended status → blocked from trip assignment
+
+--- Element 1255 ---
+4. Trip Dispatcher
+
+--- Element 1256 ---
+TransitOps
+
+--- Element 1257 ---
+Dashboard
+
+--- Element 1258 ---
+Fleet
+
+--- Element 1259 ---
+Drivers
+
+--- Element 1260 ---
+Trips
+
+--- Element 1261 ---
+Maintenance
+
+--- Element 1262 ---
+Fuel & Expenses
+
+--- Element 1263 ---
+Analytics
+
+--- Element 1264 ---
+Settings
+
+--- Element 1265 ---
+Search...
+
+--- Element 1266 ---
+Raven K.
+
+--- Element 1267 ---
+Dispatcher
+
+--- Element 1268 ---
+RK
+
+--- Element 1269 ---
+TRIP LIFECYCLE
+
+--- Element 1270 ---
+Draft
+
+--- Element 1271 ---
+Dispatched
+
+--- Element 1272 ---
+Completed
+
+--- Element 1273 ---
+Cancelled
+
+--- Element 1274 ---
+CREATE TRIP
+
+--- Element 1275 ---
+SOURCE
+
+--- Element 1276 ---
+Gandhinagar Depot
+
+--- Element 1277 ---
+DESTINATION
+
+--- Element 1278 ---
+Ahmedabad Hub
+
+--- Element 1279 ---
+VEHICLE (AVAILABLE ONLY)
+
+--- Element 1280 ---
+VAN-05 - 500 kg capacity
+
+--- Element 1281 ---
+DRIVER (AVAILABLE ONLY)
+
+--- Element 1282 ---
+Alex
+
+--- Element 1283 ---
+CARGO WEIGHT (KG)
+
+--- Element 1284 ---
+700
+
+--- Element 1285 ---
+PLANNED DISTANCE (KM)
+
+--- Element 1286 ---
+38
+
+--- Element 1287 ---
+Vehicle Capacity: 500 kg
+
+--- Element 1288 ---
+Cargo Weight: 700 kg
+
+--- Element 1289 ---
+❌ Capacity exceeded by 200 kg — dispatch blocked
+
+--- Element 1290 ---
+Dispatch (disabled)
+
+--- Element 1291 ---
+Cancel
+
+--- Element 1292 ---
+LIVE BOARD
+
+--- Element 1293 ---
+TR001
+
+--- Element 1294 ---
+VAN-05 / ALEX
+
+--- Element 1295 ---
+Gandhinagar Depot -> Ahmedabad Hub
+
+--- Element 1296 ---
+Dispatched
+
+--- Element 1297 ---
+45 min
+
+--- Element 1298 ---
+TR004
+
+--- Element 1299 ---
+TRUCK-04 / SURESH
+
+--- Element 1300 ---
+Vatva Industrial Area -> Sanand Warehouse
+
+--- Element 1301 ---
+Draft
+
+--- Element 1302 ---
+Awaiting driver
+
+--- Element 1303 ---
+TR006
+
+--- Element 1304 ---
+Unassigned
+
+--- Element 1305 ---
+Mansa -> Kalol Depot
+
+--- Element 1306 ---
+Cancelled
+
+--- Element 1307 ---
+Vehicle went to shop
+
+--- Element 1308 ---
+On Complete: odometer -> fuel log -> expenses -> Vehicle & Driver Available
+
+--- Element 1309 ---
+5. Maintenance
+
+--- Element 1310 ---
+TransitOps
+
+--- Element 1311 ---
+Dashboard
+
+--- Element 1312 ---
+Fleet
+
+--- Element 1313 ---
+Drivers
+
+--- Element 1314 ---
+Trips
+
+--- Element 1315 ---
+Maintenance
+
+--- Element 1316 ---
+Fuel & Expenses
+
+--- Element 1317 ---
+Analytics
+
+--- Element 1318 ---
+Settings
+
+--- Element 1319 ---
+Search...
+
+--- Element 1320 ---
+Raven K.
+
+--- Element 1321 ---
+Dispatcher
+
+--- Element 1322 ---
+RK
+
+--- Element 1323 ---
+LOG SERVICE RECORD
+
+--- Element 1324 ---
+VEHICLE
+
+--- Element 1325 ---
+VAN-05
+
+--- Element 1326 ---
+SERVICE TYPE
+
+--- Element 1327 ---
+Oil Change
+
+--- Element 1328 ---
+COST
+
+--- Element 1329 ---
+2500
+
+--- Element 1330 ---
+DATE
+
+--- Element 1331 ---
+07/07/2026
+
+--- Element 1332 ---
+STATUS
+
+--- Element 1333 ---
+Active
+
+--- Element 1334 ---
+Save
+
+--- Element 1335 ---
+Available
+
+--- Element 1336 ---
+creating active record
+
+--- Element 1337 ---
+In Shop
+
+--- Element 1338 ---
+In Shop
+
+--- Element 1339 ---
+closing record (not retired)
+
+--- Element 1340 ---
+Available
+
+--- Element 1341 ---
+Note: In Shop vehicles are removed from the dispatch pool.
+
+--- Element 1342 ---
+SERVICE LOG
+
+--- Element 1343 ---
+VEHICLE
+
+--- Element 1344 ---
+SERVICE
+
+--- Element 1345 ---
+COST
+
+--- Element 1346 ---
+STATUS
+
+--- Element 1347 ---
+VAN-05
+
+--- Element 1348 ---
+Oil Change
+
+--- Element 1349 ---
+2,500
+
+--- Element 1350 ---
+In Shop
+
+--- Element 1351 ---
+TRUCK-11
+
+--- Element 1352 ---
+Engine Repair
+
+--- Element 1353 ---
+18,000
+
+--- Element 1354 ---
+Completed
+
+--- Element 1355 ---
+MINI-03
+
+--- Element 1356 ---
+Tyre Replace
+
+--- Element 1357 ---
+6,200
+
+--- Element 1358 ---
+In Shop
+
+--- Element 1359 ---
+6. Fuel & Expense Management
+
+--- Element 1360 ---
+TransitOps
+
+--- Element 1361 ---
+Dashboard
+
+--- Element 1362 ---
+Fleet
+
+--- Element 1363 ---
+Drivers
+
+--- Element 1364 ---
+Trips
+
+--- Element 1365 ---
+Maintenance
+
+--- Element 1366 ---
+Fuel & Expenses
+
+--- Element 1367 ---
+Analytics
+
+--- Element 1368 ---
+Settings
+
+--- Element 1369 ---
+Search...
+
+--- Element 1370 ---
+Raven K.
+
+--- Element 1371 ---
+Dispatcher
+
+--- Element 1372 ---
+RK
+
+--- Element 1373 ---
+FUEL LOGS
+
+--- Element 1374 ---
++ Log Fuel
+
+--- Element 1375 ---
++ Add Expense
+
+--- Element 1376 ---
+VEHICLE
+
+--- Element 1377 ---
+DATE
+
+--- Element 1378 ---
+LITERS
+
+--- Element 1379 ---
+FUEL COST
+
+--- Element 1380 ---
+VAN-05
+
+--- Element 1381 ---
+05 Jul 2026
+
+--- Element 1382 ---
+42 L
+
+--- Element 1383 ---
+3,150
+
+--- Element 1384 ---
+TRUCK-11
+
+--- Element 1385 ---
+06 Jul 2026
+
+--- Element 1386 ---
+110 L
+
+--- Element 1387 ---
+8,400
+
+--- Element 1388 ---
+MINI-08
+
+--- Element 1389 ---
+06 Jul 2026
+
+--- Element 1390 ---
+28 L
+
+--- Element 1391 ---
+2,050
+
+--- Element 1392 ---
+OTHER EXPENSES (TOLL / MISC)
+
+--- Element 1393 ---
+TRIP
+
+--- Element 1394 ---
+VEHICLE
+
+--- Element 1395 ---
+TOLL
+
+--- Element 1396 ---
+OTHER
+
+--- Element 1397 ---
+MAINT. (LINKED)
+
+--- Element 1398 ---
+TOTAL
+
+--- Element 1399 ---
+TR001
+
+--- Element 1400 ---
+VAN-05
+
+--- Element 1401 ---
+120
+
+--- Element 1402 ---
+0
+
+--- Element 1403 ---
+0
+
+--- Element 1404 ---
+Available
+
+--- Element 1405 ---
+TR002
+
+--- Element 1406 ---
+TRK-12
+
+--- Element 1407 ---
+340
+
+--- Element 1408 ---
+150
+
+--- Element 1409 ---
+18,000
+
+--- Element 1410 ---
+Completed
+
+--- Element 1411 ---
+TOTAL OPERATIONAL COST (AUTO)  =  FUEL + MAINTENANCE
+
+--- Element 1412 ---
+34,070
+
+--- Element 1413 ---
+7. Reports & Analytics
+
+--- Element 1414 ---
+TransitOps
+
+--- Element 1415 ---
+Dashboard
+
+--- Element 1416 ---
+Fleet
+
+--- Element 1417 ---
+Drivers
+
+--- Element 1418 ---
+Trips
+
+--- Element 1419 ---
+Maintenance
+
+--- Element 1420 ---
+Fuel & Expenses
+
+--- Element 1421 ---
+Analytics
+
+--- Element 1422 ---
+Settings
+
+--- Element 1423 ---
+Search...
+
+--- Element 1424 ---
+Raven K.
+
+--- Element 1425 ---
+Dispatcher
+
+--- Element 1426 ---
+RK
+
+--- Element 1427 ---
+Export CSV
+
+--- Element 1428 ---
+FUEL EFFICIENCY
+
+--- Element 1429 ---
+8.4 km/l
+
+--- Element 1430 ---
+FLEET UTILIZATION
+
+--- Element 1431 ---
+81%
+
+--- Element 1432 ---
+OPERATIONAL COST
+
+--- Element 1433 ---
+34,070
+
+--- Element 1434 ---
+VEHICLE ROI
+
+--- Element 1435 ---
+14.2%
+
+--- Element 1436 ---
+ROI = (Revenue − (Maintenance + Fuel)) / Acquisition Cost
+
+--- Element 1437 ---
+MONTHLY REVENUE
+
+--- Element 1438 ---
+TOP COSTLIEST VEHICLES
+
+--- Element 1439 ---
+TRUCK-11
+
+--- Element 1440 ---
+MINI-03
+
+--- Element 1441 ---
+VAN-05
+
+--- Element 1442 ---
+8. Settings & RBAC
+
+--- Element 1443 ---
+TransitOps
+
+--- Element 1444 ---
+Dashboard
+
+--- Element 1445 ---
+Fleet
+
+--- Element 1446 ---
+Drivers
+
+--- Element 1447 ---
+Trips
+
+--- Element 1448 ---
+Maintenance
+
+--- Element 1449 ---
+Fuel & Expenses
+
+--- Element 1450 ---
+Analytics
+
+--- Element 1451 ---
+Settings
+
+--- Element 1452 ---
+Search...
+
+--- Element 1453 ---
+Raven K.
+
+--- Element 1454 ---
+Dispatcher
+
+--- Element 1455 ---
+RK
+
+--- Element 1456 ---
+GENERAL
+
+--- Element 1457 ---
+DEPOT NAME
+
+--- Element 1458 ---
+Gandhinagar Depot GJ4
+
+--- Element 1459 ---
+CURRENCY
+
+--- Element 1460 ---
+INR (Rs)
+
+--- Element 1461 ---
+DISTANCE UNIT
+
+--- Element 1462 ---
+Kilometers
+
+--- Element 1463 ---
+Save changes
+
+--- Element 1464 ---
+ROLE-BASED ACCESS (RBAC)
+
+--- Element 1465 ---
+ROLE
+
+--- Element 1466 ---
+FLEET
+
+--- Element 1467 ---
+DRIVERS
+
+--- Element 1468 ---
+TRIPS
+
+--- Element 1469 ---
+FUEL/EXP.
+
+--- Element 1470 ---
+ANALYTICS
+
+--- Element 1471 ---
+Fleet Manager
+
+--- Element 1472 ---
+✓
+
+--- Element 1473 ---
+✓
+
+--- Element 1474 ---
+–
+
+--- Element 1475 ---
+–
+
+--- Element 1476 ---
+✓
+
+--- Element 1477 ---
+Dispatcher
+
+--- Element 1478 ---
+view
+
+--- Element 1479 ---
+–
+
+--- Element 1480 ---
+✓
+
+--- Element 1481 ---
+–
+
+--- Element 1482 ---
+–
+
+--- Element 1483 ---
+Safety Officer
+
+--- Element 1484 ---
+–
+
+--- Element 1485 ---
+✓
+
+--- Element 1486 ---
+view
+
+--- Element 1487 ---
+–
+
+--- Element 1488 ---
+–
+
+--- Element 1489 ---
+Financial Analyst
+
+--- Element 1490 ---
+view
+
+--- Element 1491 ---
+–
+
+--- Element 1492 ---
+–
+
+--- Element 1493 ---
+✓
+
+--- Element 1494 ---
+✓
+

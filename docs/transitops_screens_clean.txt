@@ -1,0 +1,1922 @@
+================================================================================
+SCREEN 0: 0. Authentication (RBAC) (x=-1565.0, y=-964.7)
+================================================================================
+
+[x=-790.0, y=-854.7] Sign in to your account
+
+[x=-1505.0, y=-834.7] TransitOps
+
+[x=-790.0, y=-822.7] Enter your credentials to continue
+
+[x=-1505.0, y=-799.7] Smart Transport Operations Platform
+
+[x=-790.0, y=-784.7] EMAIL
+
+[x=-354.0, y=-770.7] Error state
+
+[x=-780.0, y=-760.7] Raven.k@transitops.in
+
+[x=-354.0, y=-750.7] ❌ Invalid credentials.
+
+[x=-354.0, y=-732.7] Account locked after 5
+
+[x=-790.0, y=-726.7] PASSWORD
+
+[x=-354.0, y=-716.7] failed attempts.
+
+[x=-689.5, y=-711.8] 0. Authentication (RBAC)
+
+[x=-780.0, y=-702.7] ••••••••
+
+[x=-790.0, y=-668.7] ROLE (RBAC)
+
+[x=-780.0, y=-645.7] Dispatcher
+
+[x=-430.0, y=-645.7] ▾
+
+[x=-1505.0, y=-644.7] One login, four roles:
+
+[x=-1487.0, y=-616.7] Fleet Manager
+
+[x=-520.0, y=-607.7] Forgot password?
+
+[x=-766.0, y=-605.7] Remember me
+
+[x=-1487.0, y=-588.7] Dispatcher
+
+[x=-1487.0, y=-560.7] Safety Officer
+
+[x=-622.4, y=-560.7] Sign In
+
+[x=-629.5, y=-547.8] TransitOps
+
+[x=-1487.0, y=-532.7] Financial Analyst
+
+[x=-629.5, y=-512.8] Smart Transport Operations Platform
+
+[x=-790.0, y=-498.7] Access is scoped by role after login:
+
+[x=-790.0, y=-478.7] • Fleet Manager → Fleet, Maintenance
+
+[x=-790.0, y=-460.7] • Dispatcher → Dashboard, Trips
+
+[x=-790.0, y=-442.7] • Safety Officer → Drivers, Compliance
+
+[x=-790.0, y=-424.7] • Financial Analyst → Fuel & Expenses, Analytics
+
+[x=-629.5, y=-357.8] One login, four roles:
+
+[x=-611.5, y=-329.8] Fleet Manager
+
+[x=-611.5, y=-301.8] Dispatcher
+
+[x=-611.5, y=-273.8] Safety Officer
+
+[x=-611.5, y=-245.8] Financial Analyst
+
+[x=-1505.0, y=-134.7] TRANSITOPS © 2026 · RBAC ENABLED
+
+
+================================================================================
+SCREEN 1: 1. Dashboard (x=-85.0, y=-964.7)
+================================================================================
+
+[x=1055.0, y=-946.7] Raven K.
+
+[x=1163.0, y=-945.7] Dispatcher
+
+[x=137.0, y=-944.7] Search...
+
+[x=1223.0, y=-943.7] RK
+
+[x=-67.0, y=-940.7] TransitOps
+
+[x=125.0, y=-888.7] FILTERS
+
+[x=-63.0, y=-884.7] Dashboard
+
+[x=135.0, y=-867.7] Vehicle Type: All
+
+[x=285.0, y=-867.7] ▾
+
+[x=331.0, y=-867.7] Status: All
+
+[x=461.0, y=-867.7] ▾
+
+[x=507.0, y=-867.7] Region: All
+
+[x=637.0, y=-867.7] ▾
+
+[x=-63.0, y=-840.7] Fleet
+
+[x=467.8, y=-814.7] VEHICLES IN
+MAINTENANCE
+
+[x=141.0, y=-812.7] ACTIVE VEHICLES
+
+[x=304.4, y=-812.7] AVAILABLE VEHICLES
+
+[x=631.3, y=-812.7] ACTIVE TRIPS
+
+[x=794.7, y=-812.7] PENDING TRIPS
+
+[x=958.1, y=-812.7] DRIVERS ON DUTY
+
+[x=1121.5, y=-812.7] FLEET UTILIZATION
+
+[x=-63.0, y=-796.7] Drivers
+
+[x=141.0, y=-790.7] 53
+
+[x=304.4, y=-790.7] 42
+
+[x=467.8, y=-790.7] 05
+
+[x=631.3, y=-790.7] 18
+
+[x=794.7, y=-790.7] 09
+
+[x=958.1, y=-790.7] 26
+
+[x=1121.5, y=-790.7] 81%
+
+[x=-63.0, y=-752.7] Trips
+
+[x=125.0, y=-714.7] RECENT TRIPS
+
+[x=849.6, y=-714.7] VEHICLE STATUS
+
+[x=790.5, y=-711.8] 1. Dashboard
+
+[x=-63.0, y=-708.7] Maintenance
+
+[x=133.0, y=-684.7] TRIP
+
+[x=231.0, y=-684.7] VEHICLE
+
+[x=357.0, y=-684.7] DRIVER
+
+[x=483.0, y=-684.7] STATUS
+
+[x=707.0, y=-684.7] ETA
+
+[x=849.6, y=-684.7] Available
+
+[x=-63.0, y=-664.7] Fuel & Expenses
+
+[x=1012.5, y=-657.8] Search...
+
+[x=849.6, y=-654.7] On Trip
+
+[x=808.5, y=-653.8] TransitOps
+
+[x=133.0, y=-650.7] TR001
+
+[x=231.0, y=-650.7] VAN-05
+
+[x=357.0, y=-650.7] Alex
+
+[x=707.0, y=-650.7] 45 min
+
+[x=493.0, y=-649.7] On Trip
+
+[x=849.6, y=-624.7] In Shop
+
+[x=-63.0, y=-620.7] Analytics
+
+[x=133.0, y=-616.7] TR002
+
+[x=231.0, y=-616.7] TRK-12
+
+[x=357.0, y=-616.7] John
+
+[x=707.0, y=-616.7] —
+
+[x=493.0, y=-615.7] Completed
+
+[x=1000.5, y=-601.8] FILTERS
+
+[x=812.5, y=-597.8] Dashboard
+
+[x=849.6, y=-594.7] Retired
+
+[x=133.0, y=-582.7] TR003
+
+[x=231.0, y=-582.7] MINI-08
+
+[x=357.0, y=-582.7] Priya
+
+[x=707.0, y=-582.7] 1h 10m
+
+[x=493.0, y=-581.7] Dispatched
+
+[x=1010.5, y=-580.8] Vehicle Type: All
+
+[x=1160.5, y=-580.8] ▾
+
+[x=1206.5, y=-580.8] Status: All
+
+[x=-63.0, y=-576.7] Settings
+
+[x=85.5, y=-567.8] Sign in to your account
+
+[x=812.5, y=-553.8] Fleet
+
+[x=133.0, y=-548.7] TR006
+
+[x=231.0, y=-548.7] —
+
+[x=357.0, y=-548.7] —
+
+[x=707.0, y=-548.7] Awaiting vehicle
+
+[x=493.0, y=-547.7] Draft
+
+[x=85.5, y=-535.8] Enter your credentials to continue
+
+[x=1016.5, y=-525.8] ACTIVE VEHICLES
+
+[x=1179.9, y=-525.8] AVAILABLE VEHICLES
+
+[x=812.5, y=-509.8] Drivers
+
+[x=1016.5, y=-503.8] 53
+
+[x=1179.9, y=-503.8] 42
+
+[x=85.5, y=-497.8] EMAIL
+
+[x=521.5, y=-483.8] Error state
+
+[x=95.5, y=-473.8] raven.k@transitops.in
+
+[x=812.5, y=-465.8] Trips
+
+[x=521.5, y=-463.8] ❌ Invalid credentials.
+
+[x=521.5, y=-445.8] Account locked after 5
+
+[x=85.5, y=-439.8] PASSWORD
+
+[x=521.5, y=-429.8] failed attempts.
+
+[x=1000.5, y=-427.8] RECENT TRIPS
+
+[x=812.5, y=-421.8] Maintenance
+
+[x=95.5, y=-415.8] ••••••••
+
+[x=1008.5, y=-397.8] TRIP
+
+[x=1106.5, y=-397.8] VEHICLE
+
+[x=1232.5, y=-397.8] DRIVER
+
+[x=85.5, y=-381.8] ROLE (RBAC)
+
+[x=812.5, y=-377.8] Fuel & Expenses
+
+[x=1008.5, y=-363.8] TR001
+
+[x=1106.5, y=-363.8] VAN-05
+
+[x=1232.5, y=-363.8] Alex
+
+[x=95.5, y=-358.8] Dispatcher
+
+[x=445.5, y=-358.8] ▾
+
+[x=812.5, y=-333.8] Analytics
+
+[x=1008.5, y=-329.8] TR002
+
+[x=1106.5, y=-329.8] TRK-12
+
+[x=1232.5, y=-329.8] John
+
+[x=355.5, y=-320.8] Forgot password?
+
+[x=109.5, y=-318.8] Remember me
+
+[x=1008.5, y=-295.8] TR003
+
+[x=1106.5, y=-295.8] MINI-08
+
+[x=1232.5, y=-295.8] Priya
+
+[x=812.5, y=-289.8] Settings
+
+[x=253.1, y=-273.8] Sign In
+
+[x=1008.5, y=-261.8] TR006
+
+[x=1106.5, y=-261.8] —
+
+[x=1232.5, y=-261.8] —
+
+[x=85.5, y=-211.8] Access is scoped by role after login:
+
+[x=85.5, y=-191.8] • Fleet Manager → Fleet, Maintenance
+
+[x=85.5, y=-173.8] • Dispatcher → Dashboard, Trips
+
+[x=85.5, y=-155.8] • Safety Officer → Drivers, Compliance
+
+[x=85.5, y=-137.8] • Financial Analyst → Fuel & Expenses, Analytics
+
+
+================================================================================
+SCREEN 2: 2. Vehicle Registry (x=1395.0, y=-964.7)
+================================================================================
+
+[x=2535.0, y=-946.7] Raven K.
+
+[x=2643.0, y=-945.7] Dispatcher
+
+[x=1617.0, y=-944.7] Search...
+
+[x=2703.0, y=-943.7] RK
+
+[x=1413.0, y=-940.7] TransitOps
+
+[x=1417.0, y=-884.7] Dashboard
+
+[x=1615.0, y=-881.7] Type: All
+
+[x=1745.0, y=-881.7] ▾
+
+[x=1791.0, y=-881.7] Status: All
+
+[x=1921.0, y=-881.7] ▾
+
+[x=1967.0, y=-881.7] Search reg. no...
+
+[x=2623.4, y=-878.7] + Add Vehicle
+
+[x=1417.0, y=-840.7] Fleet
+
+[x=1613.0, y=-832.7] REG. NO. (UNIQUE)
+
+[x=1816.0, y=-832.7] NAME/MODEL
+
+[x=1996.0, y=-832.7] TYPE
+
+[x=2120.0, y=-832.7] CAPACITY
+
+[x=2255.0, y=-832.7] ODOMETER
+
+[x=2401.0, y=-832.7] ACQ. COST
+
+[x=2559.0, y=-832.7] STATUS
+
+[x=1613.0, y=-798.7] GJ01AB4521
+
+[x=1816.0, y=-798.7] VAN-05
+
+[x=1996.0, y=-798.7] Van
+
+[x=2120.0, y=-798.7] 500 kg
+
+[x=2255.0, y=-798.7] 74,000
+
+[x=2401.0, y=-798.7] 6,20,000
+
+[x=2569.0, y=-797.7] Available
+
+[x=1417.0, y=-796.7] Drivers
+
+[x=1613.0, y=-764.7] GJ01AB9981
+
+[x=1816.0, y=-764.7] TRUCK-11
+
+[x=1996.0, y=-764.7] Truck
+
+[x=2120.0, y=-764.7] 5 Ton
+
+[x=2255.0, y=-764.7] 182,000
+
+[x=2401.0, y=-764.7] 24,50,000
+
+[x=2569.0, y=-763.7] On Trip
+
+[x=1417.0, y=-752.7] Trips
+
+[x=1613.0, y=-730.7] GJ01AB1120
+
+[x=1816.0, y=-730.7] MINI-03
+
+[x=1996.0, y=-730.7] Mini
+
+[x=2120.0, y=-730.7] 1 Ton
+
+[x=2255.0, y=-730.7] 66,000
+
+[x=2401.0, y=-730.7] 4,10,000
+
+[x=2569.0, y=-729.7] In Shop
+
+[x=2270.5, y=-711.8] 2. Vehicle Registry
+
+[x=1417.0, y=-708.7] Maintenance
+
+[x=1613.0, y=-696.7] GJ01AB0087
+
+[x=1816.0, y=-696.7] VAN-09
+
+[x=1996.0, y=-696.7] Van
+
+[x=2120.0, y=-696.7] 750 kg
+
+[x=2255.0, y=-696.7] 241,900
+
+[x=2401.0, y=-696.7] 5,90,000
+
+[x=2569.0, y=-695.7] Retired
+
+[x=1417.0, y=-664.7] Fuel & Expenses
+
+[x=1930.5, y=-659.8] Raven K.
+
+[x=2038.5, y=-658.8] Dispatcher
+
+[x=1605.0, y=-658.7] Rule: Registration No. must be unique · Retired/In Shop vehicles are hidden from Trip Dispatcher
+
+[x=2492.5, y=-657.8] Search...
+
+[x=2098.5, y=-656.8] RK
+
+[x=2288.5, y=-653.8] TransitOps
+
+[x=1417.0, y=-620.7] Analytics
+
+[x=2292.5, y=-597.8] Dashboard
+
+[x=2490.5, y=-594.8] Type: All
+
+[x=2620.5, y=-594.8] ▾
+
+[x=2666.5, y=-594.8] Status: All
+
+[x=1382.5, y=-580.8] Region: All
+
+[x=1512.5, y=-580.8] ▾
+
+[x=1417.0, y=-576.7] Settings
+
+[x=2292.5, y=-553.8] Fleet
+
+[x=2488.5, y=-545.8] REG. NO. (UNIQUE)
+
+[x=2691.5, y=-545.8] NAME/MODEL
+
+[x=1506.8, y=-525.8] ACTIVE TRIPS
+
+[x=1670.2, y=-525.8] PENDING TRIPS
+
+[x=1833.6, y=-525.8] DRIVERS ON DUTY
+
+[x=1997.0, y=-525.8] FLEET UTILIZATION
+
+[x=2488.5, y=-511.8] GJ01AB4521
+
+[x=2691.5, y=-511.8] VAN-05
+
+[x=2292.5, y=-509.8] Drivers
+
+[x=1506.8, y=-503.8] 18
+
+[x=1670.2, y=-503.8] 09
+
+[x=1833.6, y=-503.8] 26
+
+[x=1997.0, y=-503.8] 81%
+
+[x=2488.5, y=-477.8] GJ01AB9981
+
+[x=2691.5, y=-477.8] TRUCK-11
+
+[x=2292.5, y=-465.8] Trips
+
+[x=2488.5, y=-443.8] GJ01AB1120
+
+[x=2691.5, y=-443.8] MINI-03
+
+[x=1725.1, y=-427.8] VEHICLE STATUS
+
+[x=2292.5, y=-421.8] Maintenance
+
+[x=2488.5, y=-409.8] GJ01AB0087
+
+[x=2691.5, y=-409.8] VAN-09
+
+[x=1582.5, y=-397.8] ETA
+
+[x=1725.1, y=-397.8] Available
+
+[x=2292.5, y=-377.8] Fuel & Expenses
+
+[x=1725.1, y=-367.8] On Trip
+
+[x=1582.5, y=-363.8] 45 min
+
+[x=1725.1, y=-337.8] In Shop
+
+[x=2292.5, y=-333.8] Analytics
+
+[x=1582.5, y=-329.8] —
+
+[x=1368.5, y=-328.8] Completed
+
+[x=1725.1, y=-307.8] Retired
+
+[x=1582.5, y=-295.8] 1h 10m
+
+[x=1368.5, y=-294.8] Dispatched
+
+[x=2292.5, y=-289.8] Settings
+
+[x=1582.5, y=-261.8] Awaiting vehicle
+
+
+================================================================================
+SCREEN 3: 3. Drivers & Safety Profiles (x=-1565.0, y=115.3)
+================================================================================
+
+[x=-425.0, y=133.3] Raven K.
+
+[x=-317.0, y=134.3] Dispatcher
+
+[x=-1343.0, y=135.3] Search...
+
+[x=-257.0, y=136.3] RK
+
+[x=-1547.0, y=139.3] TransitOps
+
+[x=-629.5, y=152.2] TRANSITOPS © 2026 
+
+[x=-1543.0, y=195.3] Dashboard
+
+[x=-333.4, y=201.3] + Add Driver
+
+[x=-1543.0, y=239.3] Fleet
+
+[x=-1347.0, y=247.3] DRIVER
+
+[x=-1212.0, y=247.3] LICENSE NO.
+
+[x=-1066.0, y=247.3] CATEGORY
+
+[x=-953.0, y=247.3] EXPIRY
+
+[x=-784.0, y=247.3] CONTACT
+
+[x=-638.0, y=247.3] TRIP COMPL.
+
+[x=-503.0, y=247.3] SAFETY
+
+[x=-379.0, y=247.3] STATUS
+
+[x=-1347.0, y=281.3] Alex
+
+[x=-1212.0, y=281.3] DL-88213
+
+[x=-1066.0, y=281.3] LMV
+
+[x=-953.0, y=281.3] 12/2028
+
+[x=-784.0, y=281.3] 98765xxxxx
+
+[x=-638.0, y=281.3] 96%
+
+[x=-493.0, y=282.3] Available
+
+[x=-369.0, y=282.3] Available
+
+[x=-1543.0, y=283.3] Drivers
+
+[x=-1347.0, y=315.3] John
+
+[x=-1212.0, y=315.3] DL-44120
+
+[x=-1066.0, y=315.3] HMV
+
+[x=-953.0, y=315.3] 03/2025 EXPIRED
+
+[x=-784.0, y=315.3] 98220xxxxx
+
+[x=-638.0, y=315.3] 81%
+
+[x=-493.0, y=316.3] Suspended
+
+[x=-369.0, y=316.3] Suspended
+
+[x=-1543.0, y=327.3] Trips
+
+[x=-1347.0, y=349.3] Priya
+
+[x=-1212.0, y=349.3] DL-77031
+
+[x=-1066.0, y=349.3] LMV
+
+[x=-953.0, y=349.3] 08/2027
+
+[x=-784.0, y=349.3] 99110xxxxx
+
+[x=-638.0, y=349.3] 99%
+
+[x=-493.0, y=350.3] On Trip
+
+[x=-369.0, y=350.3] On Trip
+
+[x=-689.5, y=368.2] 3. Drivers & Safety Profiles
+
+[x=-1543.0, y=371.3] Maintenance
+
+[x=-1347.0, y=383.3] Suresh
+
+[x=-1212.0, y=383.3] DL-90045
+
+[x=-1066.0, y=383.3] HMV
+
+[x=-953.0, y=383.3] 01/2027
+
+[x=-784.0, y=383.3] 97440xxxxx
+
+[x=-638.0, y=383.3] 88%
+
+[x=-493.0, y=384.3] Available
+
+[x=-369.0, y=384.3] Off Duty
+
+[x=-1543.0, y=415.3] Fuel & Expenses
+
+[x=-467.5, y=422.2] Search...
+
+[x=-671.5, y=426.2] TransitOps
+
+[x=-1355.0, y=441.3] TOGGLE STATUS
+
+[x=-1543.0, y=459.3] Analytics
+
+[x=-1345.0, y=464.3] Available
+
+[x=-1215.0, y=464.3] On Trip
+
+[x=-1085.0, y=464.3] Off Duty
+
+[x=-955.0, y=464.3] Suspended
+
+[x=-667.5, y=482.2] Dashboard
+
+[x=-1355.0, y=501.3] Rule: Expired license or Suspended status → blocked from trip assignment
+
+[x=-1543.0, y=503.3] Settings
+
+[x=-667.5, y=526.2] Fleet
+
+[x=-471.5, y=534.2] DRIVER
+
+[x=-336.5, y=534.2] LICENSE NO.
+
+[x=-471.5, y=568.2] Alex
+
+[x=-336.5, y=568.2] DL-88213
+
+[x=-667.5, y=570.2] Drivers
+
+[x=-471.5, y=602.2] John
+
+[x=-336.5, y=602.2] DL-44120
+
+[x=-667.5, y=614.2] Trips
+
+[x=-471.5, y=636.2] Priya
+
+[x=-336.5, y=636.2] DL-77031
+
+[x=-667.5, y=658.2] Maintenance
+
+[x=-471.5, y=670.2] Suresh
+
+[x=-336.5, y=670.2] DL-90045
+
+[x=-667.5, y=702.2] Fuel & Expenses
+
+[x=-479.5, y=728.2] TOGGLE STATUS
+
+[x=-667.5, y=746.2] Analytics
+
+[x=-469.5, y=751.2] Available
+
+[x=-339.5, y=751.2] On Trip
+
+[x=-479.5, y=788.2] Rule: Expired license or Suspended status → blocked from trip assignment
+
+[x=-667.5, y=790.2] Settings
+
+
+================================================================================
+SCREEN 4: 4. Trip Dispatcher (x=-85.0, y=115.3)
+================================================================================
+
+[x=1055.0, y=133.3] Raven K.
+
+[x=1163.0, y=134.3] Dispatcher
+
+[x=137.0, y=135.3] Search...
+
+[x=1223.0, y=136.3] RK
+
+[x=-67.0, y=139.3] TransitOps
+
+[x=125.0, y=191.3] TRIP LIFECYCLE
+
+[x=545.0, y=191.3] LIVE BOARD
+
+[x=-63.0, y=195.3] Dashboard
+
+[x=559.0, y=225.3] TR001
+
+[x=1071.0, y=225.3] VAN-05 / ALEX
+
+[x=-63.0, y=239.3] Fleet
+
+[x=161.0, y=239.3] Draft
+
+[x=249.5, y=239.3] Dispatched
+
+[x=357.8, y=239.3] Completed
+
+[x=462.8, y=239.3] Cancelled
+
+[x=559.0, y=249.3] Gandhinagar Depot -> Ahmedabad Hub
+
+[x=125.0, y=271.3] CREATE TRIP
+
+[x=1091.0, y=277.3] 45 min
+
+[x=569.0, y=278.3] Dispatched
+
+[x=-63.0, y=283.3] Drivers
+
+[x=125.0, y=295.3] SOURCE
+
+[x=135.0, y=319.3] Gandhinagar Depot
+
+[x=-63.0, y=327.3] Trips
+
+[x=559.0, y=333.3] TR004
+
+[x=1071.0, y=333.3] TRUCK-04 / SURESH
+
+[x=125.0, y=353.3] DESTINATION
+
+[x=559.0, y=357.3] Vatva Industrial Area -> Sanand Warehouse
+
+[x=790.5, y=368.2] 4. Trip Dispatcher
+
+[x=842.5, y=368.4] One frame per navigation tab — boxes are low-fidelity placeholders describing what each area shows.
+
+[x=-63.0, y=371.3] Maintenance
+
+[x=135.0, y=377.3] Ahmedabad Hub
+
+[x=1091.0, y=385.3] Awaiting driver
+
+[x=569.0, y=386.3] Draft
+
+[x=125.0, y=411.3] VEHICLE (AVAILABLE ONLY)
+
+[x=-63.0, y=415.3] Fuel & Expenses
+
+[x=450.5, y=420.2] Raven K.
+
+[x=558.5, y=421.2] Dispatcher
+
+[x=1012.5, y=422.2] Search...
+
+[x=618.5, y=423.2] RK
+
+[x=808.5, y=426.2] TransitOps
+
+[x=135.0, y=435.3] VAN-05 - 500 kg capacity
+
+[x=559.0, y=441.3] TR006
+
+[x=1071.0, y=441.3] Unassigned
+
+[x=-63.0, y=459.3] Analytics
+
+[x=559.0, y=465.3] Mansa -> Kalol Depot
+
+[x=125.0, y=469.3] DRIVER (AVAILABLE ONLY)
+
+[x=1000.5, y=478.2] TRIP LIFECYCLE
+
+[x=812.5, y=482.2] Dashboard
+
+[x=542.1, y=488.2] + Add Driver
+
+[x=135.0, y=493.3] Alex
+
+[x=1091.0, y=493.3] Vehicle went to shop
+
+[x=569.0, y=494.3] Cancelled
+
+[x=-63.0, y=503.3] Settings
+
+[x=812.5, y=526.2] Fleet
+
+[x=1036.5, y=526.2] Draft
+
+[x=1125.0, y=526.2] Dispatched
+
+[x=1233.3, y=526.2] Completed
+
+[x=125.0, y=527.3] CARGO WEIGHT (KG)
+
+[x=-77.5, y=534.2] EXPIRY
+
+[x=91.5, y=534.2] CONTACT
+
+[x=237.5, y=534.2] TRIP COMPL.
+
+[x=372.5, y=534.2] SAFETY
+
+[x=496.5, y=534.2] STATUS
+
+[x=545.0, y=549.3] On Complete: odometer -> fuel log -> expenses -> Vehicle & Driver Available
+
+[x=135.0, y=551.3] 700
+
+[x=878.5, y=553.4] Dashboard
+
+[x=1000.5, y=558.2] CREATE TRIP
+
+[x=-77.5, y=568.2] 12/2028
+
+[x=91.5, y=568.2] 98765xxxxx
+
+[x=237.5, y=568.2] 96%
+
+[x=382.5, y=569.2] Available
+
+[x=506.5, y=569.2] Available
+
+[x=812.5, y=570.2] Drivers
+
+[x=1000.5, y=582.2] SOURCE
+
+[x=125.0, y=585.3] PLANNED DISTANCE (KM)
+
+[x=878.5, y=593.4] Environmental
+
+[x=-77.5, y=602.2] 03/2025 EXPIRED
+
+[x=91.5, y=602.2] 98220xxxxx
+
+[x=237.5, y=602.2] 81%
+
+[x=382.5, y=603.2] Suspended
+
+[x=506.5, y=603.2] Suspended
+
+[x=1010.5, y=606.2] Gandhinagar Depot
+
+[x=135.0, y=609.3] 38
+
+[x=812.5, y=614.2] Trips
+
+[x=948.8, y=632.1] BONUS: AI-Generated
+Challenge Ideas & Suggestions
+
+[x=878.5, y=633.4] Social
+
+[x=-77.5, y=636.2] 08/2027
+
+[x=91.5, y=636.2] 99110xxxxx
+
+[x=237.5, y=636.2] 99%
+
+[x=382.5, y=637.2] On Trip
+
+[x=506.5, y=637.2] On Trip
+
+[x=1000.5, y=640.2] DESTINATION
+
+[x=137.0, y=653.3] Vehicle Capacity: 500 kg
+
+[x=812.5, y=658.2] Maintenance
+
+[x=1010.5, y=664.2] Ahmedabad Hub
+
+[x=920.5, y=669.4] Shared Shell — Navigation & Topbar
+
+[x=-77.5, y=670.2] 01/2027
+
+[x=91.5, y=670.2] 97440xxxxx
+
+[x=237.5, y=670.2] 88%
+
+[x=382.5, y=671.2] Available
+
+[x=506.5, y=671.2] Off Duty
+
+[x=137.0, y=671.3] Cargo Weight: 700 kg
+
+[x=878.5, y=673.4] Governance
+
+[x=137.0, y=687.3] ❌ Capacity exceeded by 200 kg — dispatch blocked
+
+[x=1000.5, y=698.2] VEHICLE (AVAILABLE ONLY)
+
+[x=812.5, y=702.2] Fuel & Expenses
+
+[x=920.5, y=710.4] Present on every screen; only the canvas area below it changes
+
+[x=878.5, y=713.4] Gamification
+
+[x=1010.5, y=722.2] VAN-05 - 500 kg capacity
+
+[x=174.2, y=731.3] Dispatch (disabled)
+
+[x=413.8, y=731.3] Cancel
+
+[x=922.5, y=738.4] ICON RAIL (64px, dark) — app switcher
+
+[x=812.5, y=746.2] Analytics
+
+[x=-79.5, y=751.2] Suspended
+
+[x=878.5, y=753.4] Reports
+
+[x=1000.5, y=756.2] DRIVER (AVAILABLE ONLY)
+
+[x=945.2, y=767.1] BONUS: Personalized
+Sustainability Recommendations
+
+[x=1010.5, y=780.2] Alex
+
+[x=992.5, y=787.4] Dashboard
+
+[x=944.6, y=788.5] DA
+
+[x=812.5, y=790.2] Settings
+
+[x=878.5, y=793.4] Settings
+
+[x=1000.5, y=814.2] CARGO WEIGHT (KG)
+
+[x=1010.5, y=838.2] 700
+
+[x=992.5, y=843.4] Environmental
+
+[x=945.3, y=844.5] EN
+
+[x=546.0, y=868.8] SYSTEM
+Award XP → Check Level-Up &
+Badge / Streak Unlock
+
+[x=1000.5, y=872.2] PLANNED DISTANCE (KM)
+
+[x=1010.5, y=896.2] 38
+
+[x=992.5, y=899.4] Social
+
+[x=945.2, y=900.5] SO
+
+[x=640.0, y=902.0] □ Badges
+
+[x=998.8, y=902.1] BONUS: QR-Based
+Event Check-in
+
+[x=640.0, y=936.0] □ Rewards
+
+[x=1012.5, y=940.2] Vehicle Capacity: 500 kg
+
+[x=992.5, y=955.4] Governance
+
+[x=944.2, y=956.5] GO
+
+[x=1012.5, y=958.2] Cargo Weight: 700 kg
+
+[x=1012.5, y=974.2] ❌ Capacity exceeded by 200 kg — dispatch blocked
+
+
+================================================================================
+SCREEN 5: 5. Maintenance (x=1395.0, y=115.3)
+================================================================================
+
+[x=2535.0, y=133.3] Raven K.
+
+[x=2643.0, y=134.3] Dispatcher
+
+[x=1617.0, y=135.3] Search...
+
+[x=2703.0, y=136.3] RK
+
+[x=1413.0, y=139.3] TransitOps
+
+[x=1605.0, y=191.3] LOG SERVICE RECORD
+
+[x=2025.0, y=191.3] SERVICE LOG
+
+[x=1417.0, y=195.3] Dashboard
+
+[x=1605.0, y=215.3] VEHICLE
+
+[x=2033.0, y=221.3] VEHICLE
+
+[x=2230.0, y=221.3] SERVICE
+
+[x=2455.0, y=221.3] COST
+
+[x=2596.0, y=221.3] STATUS
+
+[x=1417.0, y=239.3] Fleet
+
+[x=1615.0, y=239.3] VAN-05
+
+[x=2033.0, y=255.3] VAN-05
+
+[x=2230.0, y=255.3] Oil Change
+
+[x=2455.0, y=255.3] 2,500
+
+[x=2606.0, y=256.3] In Shop
+
+[x=1605.0, y=273.3] SERVICE TYPE
+
+[x=1417.0, y=283.3] Drivers
+
+[x=2033.0, y=289.3] TRUCK-11
+
+[x=2230.0, y=289.3] Engine Repair
+
+[x=2455.0, y=289.3] 18,000
+
+[x=2606.0, y=290.3] Completed
+
+[x=1615.0, y=297.3] Oil Change
+
+[x=2033.0, y=323.3] MINI-03
+
+[x=2230.0, y=323.3] Tyre Replace
+
+[x=2455.0, y=323.3] 6,200
+
+[x=2606.0, y=324.3] In Shop
+
+[x=1417.0, y=327.3] Trips
+
+[x=1605.0, y=331.3] COST
+
+[x=1615.0, y=355.3] 2500
+
+[x=2270.5, y=368.2] 5. Maintenance
+
+[x=1417.0, y=371.3] Maintenance
+
+[x=1605.0, y=389.3] DATE
+
+[x=1615.0, y=413.3] 07/07/2026
+
+[x=1417.0, y=415.3] Fuel & Expenses
+
+[x=1930.5, y=420.2] Raven K.
+
+[x=2038.5, y=421.2] Dispatcher
+
+[x=2492.5, y=422.2] Search...
+
+[x=2098.5, y=423.2] RK
+
+[x=2288.5, y=426.2] TransitOps
+
+[x=1605.0, y=447.3] STATUS
+
+[x=1417.0, y=459.3] Analytics
+
+[x=1615.0, y=471.3] Active
+
+[x=1420.5, y=478.2] LIVE BOARD
+
+[x=2480.5, y=478.2] LOG SERVICE RECORD
+
+[x=2292.5, y=482.2] Dashboard
+
+[x=2196.5, y=498.4] 🔍 Search
+
+[x=2480.5, y=502.2] VEHICLE
+
+[x=1417.0, y=503.3] Settings
+
+[x=1434.5, y=512.2] TR001
+
+[x=1946.5, y=512.2] VAN-05 / ALEX
+
+[x=2292.5, y=526.2] Fleet
+
+[x=2490.5, y=526.2] VAN-05
+
+[x=1782.2, y=527.3] Save
+
+[x=1434.5, y=536.2] Gandhinagar Depot -> Ahmedabad Hub
+
+[x=2678.5, y=553.4] Dashboard
+
+[x=2480.5, y=560.2] SERVICE TYPE
+
+[x=902.5, y=560.4] Shared shell (icon rail + module sidebar + topbar) wraps every screen below. Screens are reached via the view-tab bar under the topbar.
+
+[x=1966.5, y=564.2] 45 min
+
+[x=1388.5, y=564.4] Total CO₂ (MTD)
+
+[x=1648.5, y=564.4] Active Challenges
+
+[x=1908.5, y=564.4] Compliance Alerts
+
+[x=2168.5, y=564.4] Dept. Rank Leader
+
+[x=1444.5, y=565.2] Dispatched
+
+[x=2292.5, y=570.2] Drivers
+
+[x=1605.0, y=575.3] Available
+
+[x=1745.0, y=575.3] creating active record
+
+[x=1945.0, y=575.3] In Shop
+
+[x=2490.5, y=584.2] Oil Change
+
+[x=2678.5, y=593.4] Environmental
+
+[x=1388.5, y=594.4] • Value + unit
+• Delta vs goal pace
+
+[x=1648.5, y=594.4] • Count
+• Closing this week
+
+[x=1908.5, y=594.4] • Count
+• High-severity flag
+
+[x=2168.5, y=594.4] • Department name
+• Score
+
+[x=1605.0, y=609.3] In Shop
+
+[x=1745.0, y=609.3] closing record (not retired)
+
+[x=1945.0, y=609.3] Available
+
+[x=1326.9, y=613.4] ADMIN
+Create Sustainability Challenge
+(title, category, difficulty, XP, duration,
+evidence requirement)
+
+[x=2292.5, y=614.2] Trips
+
+[x=2480.5, y=618.2] COST
+
+[x=1434.5, y=620.2] TR004
+
+[x=1946.5, y=620.2] TRUCK-04 / SURESH
+
+[x=2678.5, y=633.4] Social
+
+[x=1605.0, y=639.3] Note: In Shop vehicles are removed from the dispatch pool.
+
+[x=2490.5, y=642.2] 2500
+
+[x=1434.5, y=644.2] Vatva Industrial Area -> Sanand Warehouse
+
+[x=2292.5, y=658.2] Maintenance
+
+[x=2206.4, y=660.6] 🌱
+
+[x=1966.5, y=672.2] Awaiting driver
+
+[x=1444.5, y=673.2] Draft
+
+[x=2678.5, y=673.4] Governance
+
+[x=2480.5, y=676.2] DATE
+
+[x=2490.5, y=700.2] 07/07/2026
+
+[x=2292.5, y=702.2] Fuel & Expenses
+
+[x=2678.5, y=713.4] Gamification
+
+[x=1434.5, y=728.2] TR006
+
+[x=1946.5, y=728.2] Unassigned
+
+[x=2480.5, y=734.2] STATUS
+
+[x=1242.5, y=738.4] MODULE SIDEBAR (232px) — scoped to selected app
+
+[x=1802.5, y=738.4] TOPBAR
+
+[x=2292.5, y=746.2] Analytics
+
+[x=1434.5, y=752.2] Mansa -> Kalol Depot
+
+[x=2678.5, y=753.4] Reports
+
+[x=2490.5, y=758.2] Active
+
+[x=1373.1, y=765.9] EMPLOYEE
+Browse Active Challenges & Join
+
+[x=2052.5, y=767.4] Email
+
+[x=1966.5, y=780.2] Vehicle went to shop
+
+[x=1444.5, y=781.2] Cancelled
+
+[x=2514.5, y=782.2] 🔔
+
+[x=2564.7, y=782.2] ⚙
+
+[x=2614.7, y=782.9] RS
+
+[x=2067.5, y=783.2] 🔍  Search records, references, employees…
+
+[x=2292.5, y=790.2] Settings
+
+[x=2678.5, y=793.4] Settings
+
+[x=2062.5, y=794.4] you@company.com
+
+[x=2657.7, y=814.2] Save
+
+[x=2052.5, y=827.4] Password
+
+[x=1420.5, y=836.2] On Complete: odometer -> fuel log -> expenses -> Vehicle & Driver Available
+
+[x=1938.5, y=844.4] Environmental Goals
+
+[x=2613.2, y=852.2] creating active record
+
+[x=2062.5, y=854.4] ••••••••
+
+[x=2480.5, y=862.2] Available
+
+[x=1066.5, y=870.4] Reference  |  Module  |  Product  |  Dept  |  Date  |  CO₂  |  Status
+
+[x=1817.6, y=871.9] Dashboard
+
+[x=2094.9, y=871.9] Transaction · CT-00842
+
+[x=2293.0, y=871.9] Challenges Board
+
+[x=1938.5, y=874.4] • Target vs current CO₂ per dept
+• Progress bar per goal
+• Deadline & status
+
+[x=1655.8, y=882.0] 1. A. Sharma — 2,140 XP
+
+[x=2608.4, y=887.1] closing record (not retired)
+
+[x=1369.3, y=892.1] EMPLOYEE
+Complete Activity & Upload Proof
+(photo / document / QR check-in)
+
+[x=2187.4, y=893.2] Sign In
+
+[x=2480.5, y=896.2] In Shop
+
+[x=1655.8, y=914.0] 2. R. Iyer — 1,980 XP
+
+[x=2480.5, y=926.2] Note: In Shop vehicles are removed from the dispatch pool.
+
+[x=1802.5, y=928.4] Shell Features
+
+[x=2164.1, y=933.5] Forgot password?
+
+[x=1655.8, y=946.0] 3. M. Chen — 1,875 XP
+
+[x=1802.5, y=948.4] •  Icon rail = primary app switcher; active app highlighted with left accent bar
+•  Module sidebar tree is scoped to the selected app and shows live record/alert counts (e.g. 214, 3)
+•  Breadcrumb reads App › current view/record; always reflects the active tab
+•  Global search queries across references, products, employees and policies at once
+•  Notification bell badges unread approvals, compliance alerts and mentions
+•  Avatar opens account menu: profile, company switch, log out
+•  View-tab bar lets a user jump between an app's Dashboard, List, Form and Kanban without leaving the module
+
+[x=2113.5, y=974.1] Role auto-detected: Admin / Employee
+
+[x=1938.5, y=1004.9] Sign in success
+
+
+================================================================================
+SCREEN 6: 6. Fuel & Expense Management (x=-1565.0, y=1195.3)
+================================================================================
+
+[x=-425.0, y=1213.3] Raven K.
+
+[x=-317.0, y=1214.3] Dispatcher
+
+[x=-1343.0, y=1215.3] Search...
+
+[x=-257.0, y=1216.3] RK
+
+[x=-1547.0, y=1219.3] TransitOps
+
+[x=-1355.0, y=1271.3] FUEL LOGS
+
+[x=-1543.0, y=1275.3] Dashboard
+
+[x=-482.0, y=1281.3] + Log Fuel
+
+[x=-336.6, y=1281.3] + Add Expense
+
+[x=-1347.0, y=1301.3] VEHICLE
+
+[x=-1031.0, y=1301.3] DATE
+
+[x=-715.0, y=1301.3] LITERS
+
+[x=-467.0, y=1301.3] FUEL COST
+
+[x=-1543.0, y=1319.3] Fleet
+
+[x=-1347.0, y=1335.3] VAN-05
+
+[x=-1031.0, y=1335.3] 05 Jul 2026
+
+[x=-715.0, y=1335.3] 42 L
+
+[x=-467.0, y=1335.3] 3,150
+
+[x=-1543.0, y=1363.3] Drivers
+
+[x=-1347.0, y=1369.3] TRUCK-11
+
+[x=-1031.0, y=1369.3] 06 Jul 2026
+
+[x=-715.0, y=1369.3] 110 L
+
+[x=-467.0, y=1369.3] 8,400
+
+[x=-1347.0, y=1403.3] MINI-08
+
+[x=-1031.0, y=1403.3] 06 Jul 2026
+
+[x=-715.0, y=1403.3] 28 L
+
+[x=-467.0, y=1403.3] 2,050
+
+[x=-1543.0, y=1407.3] Trips
+
+[x=-706.2, y=1416.8] Raven K.
+
+[x=-598.2, y=1417.8] Dispatcher
+
+[x=-538.2, y=1419.8] RK
+
+[x=-466.2, y=1428.2] 7. Reports & Analytics
+
+[x=-1543.0, y=1451.3] Maintenance
+
+[x=-1355.0, y=1461.3] OTHER EXPENSES (TOLL / MISC)
+
+[x=-244.2, y=1482.2] Search...
+
+[x=-763.2, y=1484.8] + Log Fuel
+
+[x=-617.8, y=1484.8] + Add Expense
+
+[x=-448.2, y=1486.2] TransitOps
+
+[x=-1347.0, y=1491.3] TRIP
+
+[x=-1167.0, y=1491.3] VEHICLE
+
+[x=-987.0, y=1491.3] TOLL
+
+[x=-829.0, y=1491.3] OTHER
+
+[x=-671.0, y=1491.3] MAINT. (LINKED)
+
+[x=-445.0, y=1491.3] TOTAL
+
+[x=-1543.0, y=1495.3] Fuel & Expenses
+
+[x=-1312.2, y=1508.8] DATE
+
+[x=-996.2, y=1508.8] LITERS
+
+[x=-756.2, y=1512.8] FUEL COST
+
+[x=-1347.0, y=1525.3] TR001
+
+[x=-1167.0, y=1525.3] VAN-05
+
+[x=-987.0, y=1525.3] 120
+
+[x=-829.0, y=1525.3] 0
+
+[x=-671.0, y=1525.3] 0
+
+[x=-435.0, y=1526.3] Available
+
+[x=-1312.2, y=1538.8] 05 Jul 2026
+
+[x=-996.2, y=1538.8] 42 L
+
+[x=-748.2, y=1538.8] 3,150
+
+[x=-1543.0, y=1539.3] Analytics
+
+[x=-444.2, y=1542.2] Dashboard
+
+[x=-1347.0, y=1559.3] TR002
+
+[x=-1167.0, y=1559.3] TRK-12
+
+[x=-987.0, y=1559.3] 340
+
+[x=-829.0, y=1559.3] 150
+
+[x=-671.0, y=1559.3] 18,000
+
+[x=-435.0, y=1560.3] Completed
+
+[x=-1312.2, y=1572.8] 06 Jul 2026
+
+[x=-996.2, y=1572.8] 110 L
+
+[x=-748.2, y=1572.8] 8,400
+
+[x=-1543.0, y=1583.3] Settings
+
+[x=-444.2, y=1586.2] Fleet
+
+[x=-1347.0, y=1597.3] TOTAL OPERATIONAL COST (AUTO)  =  FUEL + MAINTENANCE
+
+[x=-335.0, y=1597.3] 34,070
+
+[x=-1312.2, y=1606.8] 06 Jul 2026
+
+[x=-996.2, y=1606.8] 28 L
+
+[x=-748.2, y=1606.8] 2,050
+
+[x=-444.2, y=1630.2] Drivers
+
+[x=-1636.2, y=1664.8] OTHER EXPENSES (TOLL / MISC)
+
+[x=-444.2, y=1674.2] Trips
+
+[x=-1448.2, y=1694.8] VEHICLE
+
+[x=-1268.2, y=1694.8] TOLL
+
+[x=-1110.2, y=1694.8] OTHER
+
+[x=-952.2, y=1694.8] MAINT. (LINKED)
+
+[x=-726.2, y=1694.8] TOTAL
+
+[x=-444.2, y=1718.2] Maintenance
+
+[x=-1448.2, y=1728.8] VAN-05
+
+[x=-1268.2, y=1728.8] 120
+
+[x=-1110.2, y=1728.8] 0
+
+[x=-952.2, y=1728.8] 0
+
+[x=-716.2, y=1729.8] Available
+
+[x=-378.2, y=1733.4] Dashboard
+
+[x=-444.2, y=1762.2] Fuel & Expenses
+
+[x=-1448.2, y=1762.8] TRK-12
+
+[x=-1268.2, y=1762.8] 340
+
+[x=-1110.2, y=1762.8] 150
+
+[x=-952.2, y=1762.8] 18,000
+
+[x=-716.2, y=1763.8] Completed
+
+[x=-378.2, y=1773.4] Environmental
+
+[x=-1628.2, y=1800.8] TOTAL OPERATIONAL COST (AUTO)  =  FUEL + MAINTENANCE
+
+[x=-616.2, y=1800.8] 34,070
+
+[x=-444.2, y=1806.2] Analytics
+
+[x=-378.2, y=1813.4] Social
+
+[x=-444.2, y=1850.2] Settings
+
+[x=-378.2, y=1853.4] Governance
+
+[x=-378.2, y=1893.4] Gamification
+
+[x=-378.2, y=1933.4] Reports
+
+[x=-378.2, y=1973.4] Settings
+
+[x=-336.2, y=1999.4] Screen 2 — List View
+
+[x=-358.2, y=2024.4] All Challenges
+
+[x=-348.2, y=2070.4] 🔍  Search challenges...
+
+
+================================================================================
+SCREEN 7: 7. Reports & Analytics (x=-85.0, y=1195.3)
+================================================================================
+
+[x=1068.5, y=1194.4] • Severity dot + title
+• Source ref (audit/policy/txn)
+• Sorted by severity
+
+[x=1055.0, y=1213.3] Raven K.
+
+[x=1163.0, y=1214.3] Dispatcher
+
+[x=137.0, y=1215.3] Search...
+
+[x=1223.0, y=1216.3] RK
+
+[x=-67.0, y=1219.3] TransitOps
+
+[x=-63.0, y=1275.3] Dashboard
+
+[x=1153.0, y=1281.3] Export CSV
+
+[x=141.0, y=1283.3] FUEL EFFICIENCY
+
+[x=427.5, y=1283.3] FLEET UTILIZATION
+
+[x=714.0, y=1283.3] OPERATIONAL COST
+
+[x=1000.5, y=1283.3] VEHICLE ROI
+
+[x=141.0, y=1305.3] 8.4 km/l
+
+[x=427.5, y=1305.3] 81%
+
+[x=714.0, y=1305.3] 34,070
+
+[x=1000.5, y=1305.3] 14.2%
+
+[x=-63.0, y=1319.3] Fleet
+
+[x=-63.0, y=1363.3] Drivers
+
+[x=125.0, y=1363.3] ROI = (Revenue − (Maintenance + Fuel)) / Acquisition Cost
+
+[x=125.0, y=1391.3] MONTHLY REVENUE
+
+[x=710.0, y=1391.3] TOP COSTLIEST VEHICLES
+
+[x=-63.0, y=1407.3] Trips
+
+[x=710.0, y=1421.3] TRUCK-11
+
+[x=225.8, y=1428.4] □ Employees
+
+[x=-63.0, y=1451.3] Maintenance
+
+[x=710.0, y=1455.3] MINI-03
+
+[x=120.3, y=1462.1] SYSTEM
+Update Leaderboard, Department
+Ranking & Live Dashboard KPIs
+
+[x=225.8, y=1462.4] □ Departments
+
+[x=508.6, y=1472.1] BONUS: Achievement Animation +
+Email / In-App Notification
+
+[x=673.8, y=1480.2] Raven K.
+
+[x=781.8, y=1481.2] Dispatcher
+
+[x=841.8, y=1483.2] RK
+
+[x=710.0, y=1489.3] VAN-05
+
+[x=-63.0, y=1495.3] Fuel & Expenses
+
+[x=225.8, y=1496.4] □ Reports
+
+[x=225.8, y=1530.4] □ Settings
+
+[x=-63.0, y=1539.3] Analytics
+
+[x=771.8, y=1548.2] Export CSV
+
+[x=46.3, y=1550.2] FLEET UTILIZATION
+
+[x=332.8, y=1550.2] OPERATIONAL COST
+
+[x=619.3, y=1550.2] VEHICLE ROI
+
+[x=461.8, y=1552.4] Quick Actions
+
+[x=46.3, y=1572.2] 81%
+
+[x=332.8, y=1572.2] 34,070
+
+[x=619.3, y=1572.2] 14.2%
+
+[x=-63.0, y=1583.3] Settings
+
+[x=492.5, y=1591.2] + Create Challenge
+
+[x=696.5, y=1591.2] Review Submissions
+
+[x=-256.2, y=1630.2] ROI = (Revenue − (Maintenance + Fuel)) / Acquisition Cost
+
+[x=461.8, y=1634.4] Recent Activity
+
+[x=328.8, y=1658.2] TOP COSTLIEST VEHICLES
+
+[x=461.8, y=1658.4] • S. Rao submitted proof for 'Bike to Work'
+
+[x=461.8, y=1682.4] • T. Nair unlocked badge 'Water Guardian'
+
+[x=328.8, y=1688.2] TRUCK-11
+
+[x=461.8, y=1706.4] • Dept. Engineering overtook Sales on leaderboard
+
+[x=328.8, y=1722.2] MINI-03
+
+[x=-33.2, y=1748.4] Create
+
+[x=40.8, y=1748.4] Export
+
+[x=328.8, y=1756.2] VAN-05
+
+[x=479.8, y=1794.4] Employee Participation
+
+[x=-188.2, y=1796.4] CSR Activities (card grid)
+
+[x=-188.2, y=1826.4] • Title, Category, Organizer, Date
+• Points, Max Participants
+• Register button + fill status
+
+[x=411.8, y=1902.4] + New (from Challenges)
+
+[x=348.6, y=1987.2] Create Challenge
+
+[x=146.8, y=1992.4] + New
+
+[x=56.0, y=2012.0] Legend
+
+[x=721.8, y=2024.4] Pending Approvals (6)
+
+[x=11.3, y=2027.9] + New
+
+[x=185.8, y=2028.4] Title
+
+[x=130.0, y=2038.0] Primary user flow / data flow
+
+[x=195.8, y=2055.4] e.g. Bike to Work Week
+
+[x=130.0, y=2068.0] Sidebar navigation (click to open screen)
+
+[x=185.8, y=2086.4] Category
+
+[x=411.8, y=2086.4] Difficulty
+
+
+================================================================================
+SCREEN 8: 8. Settings & RBAC (x=1395.0, y=1195.3)
+================================================================================
+
+[x=1377.5, y=1178.4] ADMIN
+Review Submission
+Approve or Reject?
+
+[x=1528.5, y=1194.4] • Rank, avatar, name, dept
+• XP total
+• Top 3 highlighted
+
+[x=1988.5, y=1194.4] • Category tag (E/S/G)
+• Title + deadline
+• XP reward
+
+[x=1798.5, y=1195.4] Reject → notify employee, request resubmission
+
+[x=1482.5, y=1210.4] ■ Dashboard
+
+[x=2535.0, y=1213.3] Raven K.
+
+[x=2643.0, y=1214.3] Dispatcher
+
+[x=1617.0, y=1215.3] Search...
+
+[x=2703.0, y=1216.3] RK
+
+[x=2030.5, y=1218.4] Active Participants
+
+[x=2342.5, y=1218.4] CO₂ Saved (mo.)
+
+[x=2654.5, y=1218.4] Challenges Live
+
+[x=1413.0, y=1219.3] TransitOps
+
+[x=1718.5, y=1238.4] 78 / 100
+
+[x=2030.5, y=1238.4] 1,248
+
+[x=2342.5, y=1238.4] 3.6 t
+
+[x=1482.5, y=1244.4] □ Challenges
+
+[x=1605.0, y=1271.3] GENERAL
+
+[x=2025.0, y=1271.3] ROLE-BASED ACCESS (RBAC)
+
+[x=1417.0, y=1275.3] Dashboard
+
+[x=1482.5, y=1278.4] □ My Challenges
+
+[x=1498.5, y=1287.9] Approve
+
+[x=1605.0, y=1295.3] DEPOT NAME
+
+[x=2033.0, y=1301.3] ROLE
+
+[x=2230.0, y=1301.3] FLEET
+
+[x=2342.0, y=1301.3] DRIVERS
+
+[x=2454.0, y=1301.3] TRIPS
+
+[x=2552.0, y=1301.3] FUEL/EXP.
+
+[x=2650.0, y=1301.3] ANALYTICS
+
+[x=1482.5, y=1312.4] □ Submissions
+
+[x=1417.0, y=1319.3] Fleet
+
+[x=1615.0, y=1319.3] Gandhinagar Depot GJ4
+
+[x=1718.5, y=1328.4] Participation Trend (30 days)
+
+[x=2498.3, y=1328.4] Top Contributors
+
+[x=2033.0, y=1335.3] Fleet Manager
+
+[x=2230.0, y=1335.3] ✓
+
+[x=2342.0, y=1335.3] ✓
+
+[x=2454.0, y=1335.3] –
+
+[x=2552.0, y=1335.3] –
+
+[x=2650.0, y=1335.3] ✓
+
+[x=1482.5, y=1346.4] □ Leaderboard
+
+[x=1605.0, y=1353.3] CURRENCY
+
+[x=1417.0, y=1363.3] Drivers
+
+[x=2033.0, y=1369.3] Dispatcher
+
+[x=2230.0, y=1369.3] view
+
+[x=2342.0, y=1369.3] –
+
+[x=2454.0, y=1369.3] ✓
+
+[x=2552.0, y=1369.3] –
+
+[x=2650.0, y=1369.3] –
+
+[x=1615.0, y=1377.3] INR (Rs)
+
+[x=2033.0, y=1403.3] Safety Officer
+
+[x=2230.0, y=1403.3] –
+
+[x=2342.0, y=1403.3] ✓
+
+[x=2454.0, y=1403.3] view
+
+[x=2552.0, y=1403.3] –
+
+[x=2650.0, y=1403.3] –
+
+[x=1417.0, y=1407.3] Trips
+
+[x=1605.0, y=1411.3] DISTANCE UNIT
+
+[x=1615.0, y=1435.3] Kilometers
+
+[x=2033.0, y=1437.3] Financial Analyst
+
+[x=2230.0, y=1437.3] view
+
+[x=2342.0, y=1437.3] –
+
+[x=2454.0, y=1437.3] –
+
+[x=2552.0, y=1437.3] ✓
+
+[x=2650.0, y=1437.3] ✓
+
+[x=2270.5, y=1448.2] 8. Settings & RBAC
+
+[x=1417.0, y=1451.3] Maintenance
+
+[x=2498.3, y=1456.4] 4. P. Fernandes — 1,690 XP
+
+[x=1656.6, y=1491.3] Save changes
+
+[x=1417.0, y=1495.3] Fuel & Expenses
+
+[x=2492.5, y=1502.2] Search...
+
+[x=2288.5, y=1506.2] TransitOps
+
+[x=1417.0, y=1539.3] Analytics
+
+[x=2480.5, y=1558.2] GENERAL
+
+[x=2292.5, y=1562.2] Dashboard
+
+[x=2480.5, y=1582.2] DEPOT NAME
+
+[x=1417.0, y=1583.3] Settings
+
+[x=2292.5, y=1606.2] Fleet
+
+[x=2490.5, y=1606.2] Gandhinagar Depot GJ4
+
+[x=2167.8, y=1611.2] Generate Report
+
+[x=2480.5, y=1640.2] CURRENCY
+
+[x=2292.5, y=1650.2] Drivers
+
+[x=2490.5, y=1664.2] INR (Rs)
+
+[x=2292.5, y=1694.2] Trips
+
+[x=2480.5, y=1698.2] DISTANCE UNIT
+
+[x=2196.5, y=1698.4] 🔍 Search
+
+[x=2490.5, y=1722.2] Kilometers
+
+[x=2292.5, y=1738.2] Maintenance
+
+[x=2678.5, y=1753.4] Dashboard
+
+[x=2532.1, y=1778.2] Save changes
+
+[x=2292.5, y=1782.2] Fuel & Expenses
+
+[x=2678.5, y=1793.4] Environmental
+
+[x=2292.5, y=1826.2] Analytics
+
+[x=2678.5, y=1833.4] Social
+
+[x=1736.5, y=1842.4] Employee  |  Activity/Challenge  |  Proof  |  Approval Status  |  Points Earned  |  Completion Date
+
+[x=2292.5, y=1870.2] Settings
+
+[x=2678.5, y=1873.4] Governance
+
+[x=2678.5, y=1913.4] Gamification
+
+[x=2208.5, y=1922.4] □ Submissions
+
+[x=2678.5, y=1953.4] Reports
+
+[x=2678.5, y=1993.4] Settings
+
+[x=2141.7, y=2007.2] Submission Review
+
+[x=2703.1, y=2007.2] Leaderboard
+
+[x=2085.0, y=2024.8] 2026-07-06
+
+[x=2543.2, y=2050.5] Individual
+
+[x=2661.2, y=2050.5] Department
+
+[x=2080.0, y=2072.0] NOTES
+
+
