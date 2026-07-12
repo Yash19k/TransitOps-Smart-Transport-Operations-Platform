@@ -34,115 +34,137 @@ export default function Login() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-950 flex flex-col md:flex-row items-center justify-center p-6 gap-12 font-sans text-slate-100">
-      {/* Left side brand intro */}
-      <div className="flex flex-col space-y-6 max-w-lg text-center md:text-left">
-        <div>
-          <h1 className="text-5xl font-extrabold tracking-tight text-emerald-400">TransitOps</h1>
-          <p className="text-xl text-slate-400 font-medium mt-2">Smart Transport Operations Platform</p>
+    <div className="min-h-screen flex flex-col md:flex-row font-sans text-slate-800" style={{ background: 'linear-gradient(135deg, #E5F4FF, #F3FAFF)' }}>
+      {/* Left side brand intro (Visual Panel) */}
+      <div className="hidden md:flex flex-col justify-between p-12 w-1/2 relative overflow-hidden" style={{ background: 'linear-gradient(135deg, #2494FF, #0878E8)' }}>
+        {/* Soft Radial Glow Effect */}
+        <div className="absolute inset-0 pointer-events-none" style={{
+          background: 'radial-gradient(circle at 30% 30%, rgba(221, 241, 255, 0.25) 0%, transparent 60%)'
+        }} />
+        
+        {/* Top Header */}
+        <div className="relative z-10 flex items-center space-x-2">
+          <div className="h-9 w-9 rounded-lg bg-white flex items-center justify-center text-blue-600 text-base font-black shadow-md">T</div>
+          <span className="text-xl font-bold tracking-tight text-white">TransitOps</span>
         </div>
 
-        <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-4 shadow-xl">
-          <p className="text-sm font-semibold tracking-wider text-slate-400 uppercase">One login, four roles:</p>
-          <ul className="grid grid-cols-2 gap-3 text-sm text-slate-300">
-            <li className="flex items-center space-x-2 bg-slate-950 p-3 rounded-lg border border-slate-800/50">
-              <span className="h-2 w-2 rounded-full bg-blue-500"></span>
-              <span>Fleet Manager</span>
-            </li>
-            <li className="flex items-center space-x-2 bg-slate-950 p-3 rounded-lg border border-slate-800/50">
-              <span className="h-2 w-2 rounded-full bg-emerald-500"></span>
-              <span>Dispatcher</span>
-            </li>
-            <li className="flex items-center space-x-2 bg-slate-950 p-3 rounded-lg border border-slate-800/50">
-              <span className="h-2 w-2 rounded-full bg-amber-500"></span>
-              <span>Safety Officer</span>
-            </li>
-            <li className="flex items-center space-x-2 bg-slate-950 p-3 rounded-lg border border-slate-800/50">
-              <span className="h-2 w-2 rounded-full bg-indigo-500"></span>
-              <span>Financial Analyst</span>
-            </li>
-          </ul>
+        {/* Hero Content */}
+        <div className="relative z-10 my-auto max-w-md space-y-6">
+          <h1 className="text-4xl font-extrabold tracking-tight text-white leading-tight">
+            Smart Transport & Fleet Operations Platform
+          </h1>
+          <p className="text-blue-100 text-base leading-relaxed">
+            One platform to manage your fleet, drivers, trips, and operational performance. Seamlessly schedule dispatch pipelines, track servicing events, and monitor real-time business health.
+          </p>
+
+          <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-5 space-y-3.5 shadow-xl mt-8">
+            <p className="text-xs font-bold tracking-wider text-blue-100 uppercase">Interactive Roles Included:</p>
+            <div className="grid grid-cols-2 gap-2 text-xs text-white">
+              <div className="flex items-center space-x-2 bg-white/5 border border-white/10 p-2.5 rounded-xl">
+                <span className="h-1.5 w-1.5 rounded-full bg-white"></span>
+                <span>Fleet Manager</span>
+              </div>
+              <div className="flex items-center space-x-2 bg-white/5 border border-white/10 p-2.5 rounded-xl">
+                <span className="h-1.5 w-1.5 rounded-full bg-white"></span>
+                <span>Dispatcher</span>
+              </div>
+              <div className="flex items-center space-x-2 bg-white/5 border border-white/10 p-2.5 rounded-xl">
+                <span className="h-1.5 w-1.5 rounded-full bg-white"></span>
+                <span>Safety Officer</span>
+              </div>
+              <div className="flex items-center space-x-2 bg-white/5 border border-white/10 p-2.5 rounded-xl">
+                <span className="h-1.5 w-1.5 rounded-full bg-white"></span>
+                <span>Financial Analyst</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Footer info */}
+        <div className="relative z-10 text-xs text-blue-200">
+          © 2026 TransitOps Operations System. All rights reserved.
         </div>
       </div>
 
       {/* Right side form */}
-      <div className="w-full max-w-md bg-slate-900 border border-slate-800 rounded-2xl p-8 shadow-2xl space-y-6">
-        <div className="space-y-1">
-          <h2 className="text-2xl font-bold">Sign in to your account</h2>
-          <p className="text-slate-400 text-sm">Enter your credentials to continue</p>
-        </div>
-
-        {error && (
-          <div className="bg-red-950/50 border border-red-500/50 text-red-200 text-sm p-4 rounded-xl">
-            {error}
-          </div>
-        )}
-
-        <form onSubmit={handleSubmit} className="space-y-4">
-          <div>
-            <label className="block text-xs font-semibold tracking-wider text-slate-400 uppercase mb-2">Email</label>
-            <input
-              type="email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              className="w-full bg-slate-950 border border-slate-800 focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 rounded-xl px-4 py-3 text-sm transition outline-none"
-              required
-            />
+      <div className="flex-1 flex items-center justify-center p-6 md:p-12">
+        <div className="w-full max-w-md bg-white border border-slate-200/80 rounded-3xl p-8 md:p-10 shadow-2xl shadow-blue-100/50 space-y-6">
+          <div className="space-y-1">
+            <h2 className="text-2xl font-extrabold text-slate-800">Welcome Back</h2>
+            <p className="text-slate-500 text-sm">Enter operational credentials to gain access</p>
           </div>
 
-          <div>
-            <label className="block text-xs font-semibold tracking-wider text-slate-400 uppercase mb-2">Password</label>
-            <input
-              type="password"
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-              className="w-full bg-slate-950 border border-slate-800 focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 rounded-xl px-4 py-3 text-sm transition outline-none"
-              required
-            />
-          </div>
+          {error && (
+            <div className="bg-rose-50 border border-rose-200 text-rose-700 text-xs p-3.5 rounded-xl font-semibold">
+              {error}
+            </div>
+          )}
 
-          <div>
-            <label className="block text-xs font-semibold tracking-wider text-slate-400 uppercase mb-2">Role (RBAC)</label>
-            <div className="relative">
-              <select
-                value={role}
-                onChange={(e) => setRole(e.target.value)}
-                className="w-full bg-slate-950 border border-slate-800 focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 rounded-xl px-4 py-3 text-sm transition outline-none appearance-none"
-              >
-                <option value="Fleet Manager">Fleet Manager</option>
-                <option value="Dispatcher">Dispatcher</option>
-                <option value="Safety Officer">Safety Officer</option>
-                <option value="Financial Analyst">Financial Analyst</option>
-              </select>
-              <div className="absolute inset-y-0 right-0 flex items-center pr-4 pointer-events-none text-slate-500">
-                ▾
+          <form onSubmit={handleSubmit} className="space-y-4">
+            <div>
+              <label className="block text-xs font-bold text-slate-500 uppercase tracking-wide mb-1.5">Email Address</label>
+              <input
+                type="email"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                className="input-field"
+                placeholder="operator@transitops.in"
+                required
+              />
+            </div>
+
+            <div>
+              <label className="block text-xs font-bold text-slate-500 uppercase tracking-wide mb-1.5">Security Password</label>
+              <input
+                type="password"
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+                className="input-field"
+                placeholder="••••••••"
+                required
+              />
+            </div>
+
+            <div>
+              <label className="block text-xs font-bold text-slate-500 uppercase tracking-wide mb-1.5">Cosmetic Role (RBAC Selection)</label>
+              <div className="relative">
+                <select
+                  value={role}
+                  onChange={(e) => setRole(e.target.value)}
+                  className="select-field"
+                >
+                  <option value="Fleet Manager">Fleet Manager</option>
+                  <option value="Dispatcher">Dispatcher</option>
+                  <option value="Safety Officer">Safety Officer</option>
+                  <option value="Financial Analyst">Financial Analyst</option>
+                </select>
               </div>
             </div>
-          </div>
 
-          <div className="flex items-center justify-between text-sm pt-2">
-            <label className="flex items-center space-x-2 cursor-pointer select-none">
-              <input
-                type="checkbox"
-                checked={rememberMe}
-                onChange={(e) => setRememberMe(e.target.checked)}
-                className="rounded border-slate-800 bg-slate-950 text-emerald-500 focus:ring-0 focus:ring-offset-0"
-              />
-              <span className="text-slate-300">Remember me</span>
-            </label>
-            <a href="#forgot" onClick={(e) => e.preventDefault()} className="text-emerald-400 hover:text-emerald-300 transition">
-              Forgot password?
-            </a>
-          </div>
+            <div className="flex items-center justify-between text-xs pt-1">
+              <label className="flex items-center space-x-2 cursor-pointer select-none">
+                <input
+                  type="checkbox"
+                  checked={rememberMe}
+                  onChange={(e) => setRememberMe(e.target.checked)}
+                  className="rounded border-slate-300 text-blue-600 focus:ring-0 focus:ring-offset-0 h-4 w-4"
+                />
+                <span className="text-slate-600 font-semibold">Remember this device</span>
+              </label>
+              <a href="#forgot" onClick={(e) => e.preventDefault()} className="text-blue-500 hover:text-blue-600 font-bold transition">
+                Forgot password?
+              </a>
+            </div>
 
-          <button
-            type="submit"
-            disabled={submitting}
-            className="w-full bg-emerald-500 hover:bg-emerald-600 active:bg-emerald-700 disabled:bg-emerald-800 text-slate-950 font-bold py-3 rounded-xl transition shadow-lg shadow-emerald-500/10 mt-6 cursor-pointer"
-          >
-            {submitting ? 'Signing In...' : 'Sign In'}
-          </button>
-        </form>
+            <button
+              type="submit"
+              disabled={submitting}
+              className="btn-primary w-full py-3 mt-6 text-sm font-bold shadow-lg shadow-blue-500/20"
+            >
+              {submitting ? 'Authenticating...' : 'Sign In to Dashboard'}
+            </button>
+          </form>
+        </div>
       </div>
     </div>
   );
